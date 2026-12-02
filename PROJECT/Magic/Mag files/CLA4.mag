@@ -1,0 +1,221 @@
+magic
+tech scmos
+timestamp 1796132074
+<< metal1 >>
+rect -31 63 -30 67
+rect -21 63 26 67
+rect 35 63 86 67
+rect 125 63 176 67
+rect 217 63 268 67
+rect 303 63 313 67
+rect 8 56 12 59
+rect 35 56 58 59
+rect -5 5 32 9
+rect 49 5 100 9
+rect 138 5 189 9
+rect 225 5 276 9
+rect 315 5 353 9
+rect 363 5 366 9
+rect -21 -49 -5 -46
+rect 10 -49 253 -46
+rect -4 -93 0 -89
+rect -4 -96 3 -93
+rect 16 -94 20 -88
+rect 67 -90 75 -85
+rect 90 -94 94 -89
+rect 143 -89 150 -86
+rect 165 -94 169 -89
+rect 219 -90 225 -86
+rect 240 -94 244 -89
+rect 16 -98 351 -94
+rect 283 -99 351 -98
+rect 361 -99 367 -94
+rect -19 -131 -4 -127
+rect 24 -130 306 -126
+rect 114 -147 118 -130
+rect 302 -147 306 -130
+rect 46 -190 50 -185
+rect 116 -190 120 -185
+rect 227 -190 231 -184
+rect 302 -190 306 -183
+rect 46 -195 351 -190
+rect -20 -236 -3 -231
+rect 28 -236 308 -232
+rect 115 -253 118 -236
+rect 305 -253 308 -236
+rect 41 -298 44 -284
+rect 116 -298 120 -291
+rect 236 -298 240 -292
+rect 302 -298 306 -291
+rect 41 -303 352 -298
+rect 362 -303 365 -298
+rect -21 -341 -1 -336
+rect 34 -340 387 -336
+rect 53 -398 407 -394
+rect -21 -442 -4 -438
+rect 57 -442 383 -437
+rect 48 -511 407 -507
+rect 417 -511 423 -507
+<< m2contact >>
+rect -30 62 -21 68
+rect 58 55 63 60
+rect 353 -2 363 15
+rect -30 -50 -21 -44
+rect 3 -97 8 -92
+rect 62 -90 67 -85
+rect 138 -90 143 -85
+rect 214 -91 219 -86
+rect 351 -105 361 -88
+rect -28 -132 -19 -126
+rect 351 -200 361 -183
+rect -29 -236 -20 -230
+rect 352 -306 362 -289
+rect -28 -346 -21 -332
+rect 407 -405 417 -388
+rect -28 -447 -21 -433
+rect 407 -514 417 -497
+<< metal2 >>
+rect -28 68 -21 85
+rect -28 -44 -21 62
+rect 26 29 28 31
+rect 26 -21 29 29
+rect -28 -126 -21 -50
+rect -4 -25 29 -21
+rect -4 -78 0 -25
+rect 58 -26 63 55
+rect 114 -23 118 32
+rect 71 -28 118 -23
+rect 203 -26 207 32
+rect 71 -75 75 -28
+rect 114 -29 118 -28
+rect 63 -78 75 -75
+rect 146 -30 207 -26
+rect -4 -81 6 -78
+rect 3 -92 6 -81
+rect 63 -85 66 -78
+rect 146 -82 150 -30
+rect 291 -34 296 31
+rect 221 -38 296 -34
+rect 353 15 360 67
+rect 221 -82 225 -38
+rect 139 -85 150 -82
+rect 215 -85 225 -82
+rect 215 -86 219 -85
+rect 353 -88 360 -2
+rect -28 -230 -21 -132
+rect 353 -183 360 -105
+rect -28 -332 -21 -236
+rect 353 -289 360 -200
+rect 351 -306 352 -294
+rect 362 -306 417 -294
+rect -29 -341 -28 -335
+rect -28 -433 -21 -346
+rect 408 -388 417 -306
+rect -28 -514 -21 -447
+rect 408 -445 417 -405
+rect 408 -497 418 -445
+rect 417 -510 418 -497
+use and2  and2_0
+timestamp 1796117220
+transform 1 0 98 0 1 -72
+box -37 -18 18 27
+use and2  and2_1
+timestamp 1796117220
+transform 1 0 173 0 1 -72
+box -37 -18 18 27
+use and2  and2_2
+timestamp 1796117220
+transform 1 0 248 0 1 -72
+box -37 -18 18 27
+use and2  and2_3
+timestamp 1796117220
+transform 1 0 124 0 1 -169
+box -37 -18 18 27
+use and2  and2_4
+timestamp 1796117220
+transform 1 0 310 0 1 -169
+box -37 -18 18 27
+use and2  and2_5
+timestamp 1796117220
+transform 1 0 124 0 1 -274
+box -37 -18 18 27
+use and2  and2_6
+timestamp 1796117220
+transform 1 0 310 0 1 -274
+box -37 -18 18 27
+use ao21  ao21_0
+timestamp 1796063841
+transform 1 0 187 0 1 -153
+box -15 -34 71 31
+use ao21  ao21_1
+timestamp 1796063841
+transform 1 0 1 0 1 -258
+box -15 -34 71 31
+use ao21  ao21_2
+timestamp 1796063841
+transform 1 0 187 0 1 -258
+box -15 -34 71 31
+use ao21  ao21_3
+timestamp 1796063841
+transform 1 0 1 0 1 -363
+box -15 -34 71 31
+use ao21  ao21_4
+timestamp 1796063841
+transform 1 0 112 0 1 -363
+box -15 -34 71 31
+use ao21  ao21_5
+timestamp 1796063841
+transform 1 0 223 0 1 -363
+box -15 -34 71 31
+use ao21  ao21_6
+timestamp 1796063841
+transform 1 0 334 0 1 -363
+box -15 -34 71 31
+use ao21_sized  ao21_sized_0
+timestamp 1796064742
+transform 1 0 1 0 1 -153
+box -15 -34 71 31
+use generate_sized  generate_sized_0
+timestamp 1796057434
+transform 1 0 23 0 1 -72
+box -37 -18 18 29
+use propagate  propagate_0
+timestamp 1795971254
+transform 1 0 49 0 1 43
+box -63 -38 6 27
+use propagate  propagate_1
+timestamp 1795971254
+transform 1 0 138 0 1 43
+box -63 -38 6 27
+use propagate  propagate_2
+timestamp 1795971254
+transform 1 0 227 0 1 43
+box -63 -38 6 27
+use propagate  propagate_3
+timestamp 1795971254
+transform 1 0 316 0 1 43
+box -63 -38 6 27
+use sum_post  sum_post_0
+timestamp 1796113641
+transform 1 0 49 0 1 -471
+box -63 -41 25 36
+use sum_post  sum_post_1
+timestamp 1796113641
+transform 1 0 157 0 1 -471
+box -63 -41 25 36
+use sum_post  sum_post_2
+timestamp 1796113641
+transform 1 0 265 0 1 -471
+box -63 -41 25 36
+use sum_post  sum_post_3
+timestamp 1796113641
+transform 1 0 373 0 1 -471
+box -63 -41 25 36
+<< labels >>
+rlabel metal2 9 -25 14 -22 0 A0
+rlabel space 7 -7 12 -2 0 B0
+rlabel metal2 112 -27 116 -23 0 A1
+rlabel space 87 -8 92 -3 0 B1
+rlabel metal2 177 -30 181 -26 0 A2
+rlabel metal2 251 -38 260 -34 0 A3
+<< end >>

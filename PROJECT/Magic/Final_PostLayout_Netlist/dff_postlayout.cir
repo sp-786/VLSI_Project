@@ -1,0 +1,105 @@
+* SPICE3 file dff_post
+.include TSMC_180nm.txt
+.param SUPPLY = 1.8
+.option scale=90n
+.global gnd
+
+.subckt dff_post Q vdd gnd D Clk
+M1000 v47 Clk v14 Vdd CMOSP w=8 l=2
++  ad=64p pd=32u as=40p ps=26u
+M1001 v69 Clk v36 gnd CMOSN w=4 l=2
++  ad=20p pd=18u as=28p ps=22u
+M1002 v25 v47 v58 gnd CMOSN w=4 l=2
++  ad=32p pd=24u as=20p ps=18u
+M1003 v14 D vdd Vdd CMOSP w=8 l=2
++  ad=64p pd=32u as=40p ps=26u
+M1004 v25 Clk vdd Vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=28p ps=22u
+M1005 gnd v25 v69 gnd CMOSN w=4 l=2
++  ad=20p pd=18u as=32p ps=24u
+M1006 v36 v25 vdd Vdd CMOSP w=4 l=2
++  ad=28p pd=22u as=32p ps=24u
+M1007 v47 D gnd gnd CMOSN w=3 l=2
++  ad=31p pd=26u as=19p ps=18u
+M1008 v58 Clk gnd gnd CMOSN w=4 l=2
++  ad=28p pd=22u as=20p ps=18u
+M1009 Q v36 gnd gnd CMOSN w=3 l=2
++  ad=25p pd=22u as=19p ps=18u
+M1010 Q v36 vdd Vdd CMOSP w=4 l=2
++  ad=28p pd=22u as=20p ps=18u
+C0 Clk v25 0.01809f
+C1 v25 v36 0.28823f
+C2 gnd v58 0.01384f
+C3 vdd v25 0.06364f
+C4 gnd v69 0.0119f
+C5 Clk v58 0
+C6 v47 v14 0.02379f
+C7 Clk v69 0
+C8 v25 v58 0.0119f
+C9 v36 v69 0.09643f
+C10 v47 gnd 0
+C11 v25 v69 0
+C12 v47 Clk 0.09916f
+C13 v47 D 0.00913f
+C14 v47 v25 0.03063f
+C15 Clk v14 0.02648f
+C16 gnd Q 0.01381f
+C17 vdd v14 0.02379f
+C18 v47 v58 0
+C19 D v14 0
+C20 gnd Clk 0.00266f
+C21 gnd v36 0.02897f
+C22 gnd D 0.00266f
+C23 Q v36 0.03293f
+C24 vdd Q 0.01384f
+C25 gnd v25 0.0017f
+C26 Clk v36 0.00857f
+C27 vdd Clk 0.14335f
+C28 vdd v36 0.03296f
+C29 vdd D 0.01046f
+C30 gnd 0 0.43522f
+C31 Q 0 0.08321f
+C32 D 0 0.2299f
+C33 Clk 0 1.02785f
+C34 vdd 0 0.59471f
+C35 v58 0 0.03379f  
+C36 v69 0 0.01722f  
+C37 v36 0 0.34838f  
+C38 v25 0 0.34769f  
+C39 v47 0 0.2927f  
+C40 v14 0 0.03418f  
+.ends
+
+XDFF Q VDD gnd Vin CLK dff_post
+
+VDD VDD gnd 1.8
+V1 Clk gnd PULSE(0 1.8 2n 50p 50p 1n 4n)
+* VD Vin gnd PULSE(0 1.8 5.920n 50p 50p 4n 8n) rising
+VD Vin gnd PULSE(1.8 0 5.950n 50p 50p 4n 8n)
+
+Cload Q gnd 5f
+
+.tran 1p 12n
+
+.control
+    set hcopypscolor=1
+    set color0=white
+    set color1=black
+    run
+    plot v(Clk) v(Vin)+2 v(Q)+4
+
+    * meas tran tcq_rise TRIG v(Clk) VAL=0.9 RISE=2 TARG v(Q) VAL=0.9 RISE=1
+   
+    *  meas tran tsetup_rise TRIG v(Vin) VAL=0.9 RISE=1 TARG v(Clk) VAL=0.9 RISE=2
+
+    * print tcq_rise tsetup_rise
+
+    meas tran tcq_fall TRIG v(Clk) VAL=0.9 RISE=2 TARG v(Q) VAL=0.9 FALL=1 TD=5n
+
+    meas tran tsetup_fall TRIG v(Vin) VAL=0.9 FALL=1 TARG v(Clk) VAL=0.9 RISE=2
+
+    print tcq_fall tsetup_fall
+
+.endc
+
+.end

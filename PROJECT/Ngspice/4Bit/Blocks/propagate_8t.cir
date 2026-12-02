@@ -1,0 +1,54 @@
+Netlist for propagate 8t XOR 
+
+.include TSMC_180nm.txt
+.param SUPPLY= 1.8
+.param LAMBDA = 0.09u
+.param width_N = 180n
+.param width_P = 2*width_N
+.global gnd
+
+.subckt propagate_8t A B Pi VDD
+M1invB     B_bar       B     VDD    VDD  CMOSP   W={width_P}   L= 0.18u
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P} AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+M2invB      B_bar       B      gnd    gnd  CMOSN   W={width_N}   L= 0.18u
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N} AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+
+MPinvA    A_bar       A     VDD    VDD  CMOSP   W={width_P}   L= 0.18u
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P} AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+MNinvA      A_bar       A      gnd    gnd  CMOSN   W={width_N}   L= 0.18u
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N} AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+
+
+M1_TG1P Pi B A VDD CMOSP W={width_P} L=0.18u
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P} AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+
+M2_TG1N Pi B_bar A gnd CMOSN W={width_N} L=0.18u
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N} AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+
+
+M_TG2P Pi B_bar A_bar VDD CMOSP W={width_P} L=0.18u
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P} AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+
+M_TG2N Pi B A_bar gnd CMOSN W={width_N} L=0.18u
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N} AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+.ends propagate_8t
+
+VDD VDD gnd 1.8
+VA A gnd PULSE(0 1.8 0.5n 50p 50p 2n 4n)
+VB B gnd PULSE(0 1.8 2n 50p 50p 4n 8n)
+
+XP1 A B Pi VDD propagate_8t
+
+Cload Pi gnd 5f
+
+.tran 10p 20n
+
+.control
+    set hcopypscolor = 1 
+    set color0 = white 
+    set color1 = black
+    run
+    plot v(A) v(B)+2 v(Pi)+4
+.endc
+.end
+

@@ -1,0 +1,66 @@
+Netlist Dflipflop
+
+.include TSMC_180nm.txt
+.param SUPPLY =1.8
+.param LAMBDA = 0.09u
+.param width_N = 180n
+.param width_P = 2*width_N
+.global gnd
+
+.subckt dflipflop Vin CLK Q VDD
+M1  v14 Vin VDD VDD CMOSP W={2*width_P} L=0.18u
++ AS={5*2*width_P*LAMBDA} PS={10*LAMBDA+2*2*width_P} AD={5*2*width_P*LAMBDA} PD={10*LAMBDA+2*2*width_P}
+
+M2  v25 CLK VDD VDD CMOSP W={width_P} L=0.18u
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P} AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+
+M3  v36 v25 VDD VDD CMOSP W={width_P} L=0.18u
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P} AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+
+M4  v47 CLK v14 VDD CMOSP W={2*width_P} L=0.18u
++ AS={5*2*width_P*LAMBDA} PS={10*LAMBDA+2*2*width_P} AD={5*2*width_P*LAMBDA} PD={10*LAMBDA+2*2*width_P}
+
+M5  v25 v47 v58 gnd CMOSN W={2*width_N} L=0.18u
++ AS={5*2*width_N*LAMBDA} PS={10*LAMBDA+2*2*width_N} AD={5*2*width_N*LAMBDA} PD={10*LAMBDA+2*2*width_N}
+
+M6  v36 CLK v69 gnd CMOSN W={2*width_N} L=0.18u
++ AS={5*2*width_N*LAMBDA} PS={10*LAMBDA+2*2*width_N} AD={5*2*width_N*LAMBDA} PD={10*LAMBDA+2*2*width_N}
+
+M7  v47 Vin gnd gnd CMOSN W={width_N} L=0.18u
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N} AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+
+M8  v58 CLK gnd gnd CMOSN W={2*width_N} L=0.18u
++ AS={5*2*width_N*LAMBDA} PS={10*LAMBDA+2*2*width_N} AD={5*2*width_N*LAMBDA} PD={10*LAMBDA+2*2*width_N}
+
+M9  v69 v25 gnd gnd CMOSN W={2*width_N} L=0.18u
++ AS={5*2*width_N*LAMBDA} PS={10*LAMBDA+2*2*width_N} AD={5*2*width_N*LAMBDA} PD={10*LAMBDA+2*2*width_N}
+
+M10 Q   v36 gnd gnd CMOSN W={width_N} L=0.18u
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N} AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+
+M11 Q   v36 VDD VDD CMOSP W={width_P} L=0.18u
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P} AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+.ends dflipflop
+VDD VDD gnd 1.8
+V1 Clk gnd PULSE(0 1.8 2n 50p 50p 1n 4n)
+VD Vin gnd PULSE(0 1.8 6.011n 50p 50p 4n 8n)
+XDFF Vin Clk Q VDD dflipflop
+Cload Q gnd 5f
+
+.tran 1p 12n
+
+.control
+    set hcopypscolor=1
+    set color0=white
+    set color1=black
+    run
+
+    plot v(Clk) v(Vin)+2 v(Q)+4
+
+    meas tran thold TRIG v(Clk) VAL=0.9 RISE=2 TARG v(Vin) VAL=0.9 FALL=1
+
+
+    print thold
+.endc
+
+.end

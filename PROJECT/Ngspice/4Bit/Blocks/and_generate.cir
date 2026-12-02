@@ -1,0 +1,50 @@
+Netlist for generate
+
+.include TSMC_180nm.txt
+.param SUPPLY =1.8
+.param LAMBDA = 0.09u
+.param width_N = 180n
+.param width_P = 2*width_N
+.global gnd
+
+.subckt generate_and A B Gi VDD
+
+M_PUN1 out A VDD VDD CMOSP W={width_P} L=0.18u
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P} AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+M_PUN2 out B VDD VDD CMOSP W={width_P} L=0.18u
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P} AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+
+M_PDN1 out A n1 gnd CMOSN W={2*width_N} L=0.18u
++ AS={5*2*width_N*LAMBDA} PS={10*LAMBDA+2*2*width_N} AD={5*2*width_N*LAMBDA} PD={10*LAMBDA+2*2*width_N}
+M_PDN2 n1 B gnd gnd CMOSN W={2*width_N} L=0.18u
++ AS={5*2*width_N*LAMBDA} PS={10*LAMBDA+2*2*width_N} AD={5*2*width_N*LAMBDA} PD={10*LAMBDA+2*2*width_N}
+
+
+M1P Gi out VDD VDD CMOSP W={width_P} L=0.18u
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P} AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+M1N Gi out gnd gnd CMOSN W={width_N} L=0.18u
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N} AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+
+.ends generate_and
+
+
+Vdd VDD gnd 1.8
+VA A gnd PULSE(0 1.8 1n 50ps 50ps 4n 8n)
+VB B gnd PULSE(0 1.8 1n 50ps 50ps 8n 16n)
+
+XG1 A B Gi VDD generate_and
+Cload Gi gnd 5f
+
+.tran 10ps 40ns
+.control
+    set hcopypscolor = 1 
+    set color0 = white 
+    set color1 = black
+    set color2 = magenta
+    set color3 = blue
+    set color4 = red
+run
+plot v(A) v(B)+2 v(Gi)+4 title "Pre-Layout AND"
+.endc
+
+.end
