@@ -1,0 +1,296 @@
+timestamp 1796128950
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use sum_post sum_post_0 1 0 49 0 1 -471
+use sum_post sum_post_1 1 0 157 0 1 -471
+use sum_post sum_post_2 1 0 265 0 1 -471
+use sum_post sum_post_3 1 0 373 0 1 -471
+use ao21 ao21_3 1 0 1 0 1 -363
+use ao21 ao21_4 1 0 112 0 1 -363
+use ao21 ao21_5 1 0 223 0 1 -363
+use ao21 ao21_6 1 0 334 0 1 -363
+use ao21 ao21_1 1 0 1 0 1 -258
+use and2 and2_5 1 0 124 0 1 -274
+use ao21 ao21_2 1 0 187 0 1 -258
+use and2 and2_6 1 0 310 0 1 -274
+use ao21_sized ao21_sized_0 1 0 1 0 1 -153
+use and2 and2_3 1 0 124 0 1 -169
+use ao21 ao21_0 1 0 187 0 1 -153
+use and2 and2_4 1 0 310 0 1 -169
+use and2 and2_0 1 0 98 0 1 -72
+use generate_sized generate_sized_0 1 0 23 0 1 -72
+use and2 and2_1 1 0 173 0 1 -72
+use and2 and2_2 1 0 248 0 1 -72
+use propagate propagate_0 1 0 49 0 1 43
+use propagate propagate_1 1 0 138 0 1 43
+use propagate propagate_2 1 0 227 0 1 43
+use propagate propagate_3 1 0 316 0 1 43
+node "m1_57_n442#" 5 1178.24 57 -442 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1630 662 0 0 0 0 0 0 0 0 0 0
+node "m1_34_n340#" 7 1161.48 34 -340 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1412 714 0 0 0 0 0 0 0 0 0 0
+node "m1_28_n236#" 6 1023.3 28 -236 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1222 636 0 0 0 0 0 0 0 0 0 0
+node "m1_24_n130#" 6 1040.58 24 -130 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1264 640 0 0 0 0 0 0 0 0 0 0
+node "B3" 4 294.695 233 -89 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16 16 25 20 811 392 0 0 0 0 0 0
+node "A3" 4 2138.79 221 -89 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16 16 829 390 0 0 0 0 0 0 0 0
+node "B2" 4 274.117 158 -89 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16 16 25 20 685 364 0 0 0 0 0 0
+node "A2" 4 1985.07 146 -89 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16 16 712 364 0 0 0 0 0 0 0 0
+node "m1_83_n89#" 4 254.989 83 -89 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16 16 25 20 582 330 0 0 0 0 0 0
+node "A1" 3 1847.96 71 -89 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16 16 703 338 0 0 0 0 0 0 0 0
+node "m1_8_n89#" 3 253.464 8 -89 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16 16 25 20 597 306 0 0 0 0 0 0
+node "A0" 3 1696.85 -4 -89 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16 16 542 306 0 0 0 0 0 0 0 0
+node "m1_10_n49#" 6 723.275 10 -49 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 729 492 0 0 0 0 0 0 0 0 0 0
+node "m1_16_n98#" 41 14268.5 16 -98 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 8891 3920 5458 1318 0 0 0 0 0 0 0 0
+node "m1_225_5#" 1 174.664 225 5 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 204 110 0 0 0 0 0 0 0 0 0 0
+node "m1_138_5#" 1 174.664 138 5 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 204 110 0 0 0 0 0 0 0 0 0 0
+node "m1_49_5#" 1 174.664 49 5 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 204 110 0 0 0 0 0 0 0 0 0 0
+node "m1_n5_5#" 1 128.917 -5 5 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 148 82 0 0 0 0 0 0 0 0 0 0
+node "m1_303_63#" 0 40.692 303 63 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 40 28 0 0 0 0 0 0 0 0 0 0
+node "m1_217_63#" 1 174.664 217 63 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 204 110 0 0 0 0 0 0 0 0 0 0
+node "m1_125_63#" 1 174.664 125 63 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 204 110 0 0 0 0 0 0 0 0 0 0
+node "m1_35_63#" 1 174.664 35 63 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 204 110 0 0 0 0 0 0 0 0 0 0
+node "m1_n31_63#" 11 7784.5 -31 63 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 965 470 4247 1230 0 0 0 0 0 0 0 0
+cap "m1_16_n98#" "A2" 16.7256
+cap "m1_8_n89#" "m1_10_n49#" 0.970403
+cap "A1" "m1_83_n89#" 11.7565
+cap "m1_83_n89#" "m1_10_n49#" 1.88467
+cap "m1_n31_63#" "m1_8_n89#" 0.149665
+cap "A3" "B3" 10.2547
+cap "m1_16_n98#" "m1_8_n89#" 5.26954
+cap "m1_16_n98#" "m1_83_n89#" 17.3182
+cap "m1_10_n49#" "A3" 5.74868
+cap "m1_225_5#" "B3" 0.734251
+cap "m1_n31_63#" "A0" 0.634202
+cap "m1_16_n98#" "A3" 16.7256
+cap "m1_8_n89#" "A0" 7.09005
+cap "m1_n5_5#" "m1_8_n89#" 2.41311
+cap "m1_n5_5#" "A0" 5.3645
+cap "m1_10_n49#" "B2" 1.88467
+cap "A2" "B2" 10.2547
+cap "m1_10_n49#" "B3" 1.88467
+cap "A1" "m1_10_n49#" 5.74868
+cap "m1_16_n98#" "B2" 17.3182
+cap "m1_16_n98#" "B3" 17.3182
+cap "A2" "m1_10_n49#" 5.74868
+cap "m1_138_5#" "B2" 1.75371
+cap "m1_16_n98#" "A1" 16.7256
+cap "m1_49_5#" "m1_83_n89#" 1.77242
+cap "sum_post_0/vdd" "sum_post_0/load" 10.3095
+cap "sum_post_0/S" "sum_post_0/gnd" 0.80631
+cap "sum_post_0/vdd" "sum_post_0/S" 0.0804653
+cap "sum_post_1/S" "sum_post_0/vdd" 0.0402326
+cap "sum_post_1/C" "sum_post_1/C_bar" -3.55271e-15
+cap "sum_post_1/S" "sum_post_1/gnd" 0.403155
+cap "sum_post_1/C" "sum_post_0/vdd" 0.321365
+cap "sum_post_1/vdd" "sum_post_1/S" 0.0402326
+cap "sum_post_1/gnd" "sum_post_1/S" 0.403155
+cap "sum_post_1/load" "sum_post_1/vdd" 10.3095
+cap "sum_post_2/C" "sum_post_2/C_bar" -3.55271e-15
+cap "sum_post_2/C" "sum_post_1/vdd" 0.321365
+cap "sum_post_2/vdd" "sum_post_2/load" 10.3095
+cap "sum_post_2/gnd" "sum_post_2/S" 0.80631
+cap "sum_post_3/C_bar" "sum_post_3/C" -3.55271e-15
+cap "sum_post_2/vdd" "sum_post_2/vdd" 0.311871
+cap "sum_post_2/vdd" "sum_post_2/S" 0.0804653
+cap "sum_post_2/vdd" "sum_post_3/C" 0.321365
+cap "sum_post_3/vdd" "sum_post_3/vdd" 2.80684
+cap "sum_post_3/S" "sum_post_3/gnd" 0.80631
+cap "ao21_3/a_n9_n20#" "ao21_3/vdd" 0.482757
+cap "ao21_3/gnd" "ao21_3/a_n9_n20#" 0.36221
+cap "ao21_4/a_n9_n20#" "ao21_4/gnd" 0.36221
+cap "ao21_4/B" "ao21_4/gnd" 0.160806
+cap "ao21_4/C" "ao21_4/gnd" 0.0804653
+cap "ao21_4/A" "ao21_4/gnd" 62.5019
+cap "ao21_4/a_n9_n20#" "ao21_4/vdd" 0.482757
+cap "ao21_5/B" "ao21_4/gnd" 0.160806
+cap "ao21_5/C" "ao21_4/gnd" 0.0804653
+cap "ao21_5/A" "ao21_4/gnd" 62.5019
+cap "ao21_5/gnd" "ao21_6/B" 0.160806
+cap "ao21_5/gnd" "ao21_6/A" 62.5019
+cap "ao21_5/a_n9_n20#" "ao21_5/gnd" 0.36221
+cap "ao21_5/a_n9_n20#" "ao21_5/vdd" 0.482757
+cap "ao21_6/C" "ao21_5/gnd" 0.0402326
+cap "ao21_6/gnd" "ao21_6/C" 0.0402326
+cap "ao21_6/vdd" "ao21_6/gnd" 0.613415
+cap "ao21_6/gnd" "ao21_6/Y" 0.960461
+cap "ao21_6/gnd" "ao21_6/a_n9_n20#" 0.36221
+cap "ao21_1/vdd" "ao21_1/a_n9_n20#" 0.644079
+cap "and2_5/A" "and2_5/gnd" 11.943
+cap "and2_5/gnd" "and2_5/B" 11.943
+cap "ao21_2/vdd" "ao21_2/a_n9_n20#" 0.644079
+cap "and2_6/B" "and2_6/gnd" 11.943
+cap "and2_6/A" "and2_6/gnd" 11.943
+cap "ao21_sized_0/a_n9_n21#" "ao21_sized_0/vdd" 0.482757
+cap "and2_3/B" "and2_3/gnd" 21.2631
+cap "and2_3/A" "and2_3/gnd" 21.2631
+cap "ao21_0/vdd" "ao21_0/a_n9_n20#" 0.482757
+cap "and2_4/gnd" "and2_4/A" 21.2631
+cap "and2_4/gnd" "and2_4/B" 21.3033
+cap "generate_sized_0/out" "m1_8_n89#" 2.85304
+cap "generate_sized_0/B" "generate_sized_0/vdd" -0.970403
+cap "generate_sized_0/A" "generate_sized_0/out" 10.6066
+cap "generate_sized_0/Gi" "generate_sized_0/vdd" 20.6057
+cap "generate_sized_0/n1" "m1_8_n89#" 0.43283
+cap "generate_sized_0/A" "generate_sized_0/n1" 0.639587
+cap "generate_sized_0/vdd" "and2_0/vdd" 7.12697
+cap "generate_sized_0/B" "generate_sized_0/gnd" -5.26954
+cap "m1_8_n89#" "generate_sized_0/vdd" 5.66494
+cap "generate_sized_0/B" "m1_8_n89#" 9.64316
+cap "generate_sized_0/A" "generate_sized_0/vdd" 15.8193
+cap "generate_sized_0/A" "generate_sized_0/B" -5.04688
+cap "generate_sized_0/out" "generate_sized_0/vdd" 0.887669
+cap "generate_sized_0/gnd" "m1_8_n89#" 1.31953
+cap "generate_sized_0/A" "m1_8_n89#" 5.04688
+cap "and2_0/B" "and2_0/gnd" -0.340201
+cap "and2_0/gnd" "m1_83_n89#" 1.90238
+cap "and2_1/A" "and2_1/B" -9.91649
+cap "and2_1/n1" "B2" 0.437013
+cap "and2_0/B" "m1_83_n89#" 9.28288
+cap "and2_1/A" "and2_1/out" 10.2991
+cap "and2_0/vdd" "and2_1/A" 11.387
+cap "and2_0/vdd" "and2_0/Gi" 11.7719
+cap "and2_0/A" "and2_0/out" 10.2991
+cap "and2_1/A" "and2_0/gnd" 0.482757
+cap "and2_0/vdd" "and2_0/A" 11.387
+cap "and2_1/B" "B2" 9.28288
+cap "and2_0/n1" "m1_83_n89#" 0.437013
+cap "and2_0/vdd" "B2" 5.85812
+cap "and2_0/A" "and2_0/gnd" 0.482757
+cap "and2_1/out" "B2" 2.7782
+cap "and2_0/A" "and2_0/B" -11.2152
+cap "and2_0/A" "m1_83_n89#" 11.2192
+cap "and2_0/gnd" "B2" 1.90238
+cap "and2_0/vdd" "and2_0/out" 0.563738
+cap "and2_0/vdd" "and2_1/B" -1.72363
+cap "and2_1/A" "and2_1/n1" 0.639587
+cap "and2_1/B" "and2_0/gnd" -0.340201
+cap "and2_0/out" "m1_83_n89#" 2.7782
+cap "and2_1/A" "B2" 9.92043
+cap "and2_0/A" "and2_0/n1" 0.639587
+cap "and2_0/vdd" "m1_83_n89#" 5.85812
+cap "and2_0/vdd" "and2_0/B" -1.72363
+cap "and2_2/B" "B3" 9.28288
+cap "and2_1/vdd" "and2_1/Gi" 11.7879
+cap "and2_2/out" "B3" 2.7782
+cap "and2_1/vdd" "and2_1/vdd" 19.0288
+cap "and2_2/n1" "B3" 0.437013
+cap "and2_1/vdd" "B3" 5.85812
+cap "and2_2/A" "and2_1/gnd" 0.482757
+cap "and2_1/vdd" "and2_1/out" 0.563738
+cap "and2_1/vdd" "and2_2/B" -1.72363
+cap "and2_2/A" "B3" 10.2586
+cap "and2_2/A" "and2_2/B" -10.2547
+cap "and2_1/vdd" "and2_1/Gi" -0.0160842
+cap "and2_2/A" "and2_2/out" 10.2991
+cap "and2_1/gnd" "B3" 1.90238
+cap "and2_2/A" "and2_2/n1" 0.639587
+cap "and2_2/B" "and2_1/gnd" -0.340201
+cap "and2_1/vdd" "and2_2/A" 11.8062
+cap "propagate_0/P" "propagate_0/A" 1.07901
+cap "propagate_0/vdd" "m1_8_n89#" 3.63742
+cap "propagate_0/B" "m1_8_n89#" 1.77337
+cap "m1_8_n89#" "propagate_0/A" 2.04014
+cap "propagate_0/gnd" "propagate_0/A" 0.0960461
+cap "propagate_0/gnd" "m1_8_n89#" -0.0935433
+cap "propagate_0/B_bar" "propagate_0/A" 6.83517
+cap "propagate_0/B_bar" "m1_8_n89#" 3.67415
+cap "propagate_1/P" "propagate_1/A" 3.246
+cap "m1_83_n89#" "propagate_1/A" 1.29331
+cap "propagate_1/B_bar" "m1_83_n89#" 6.76096
+cap "m1_83_n89#" "propagate_1/B" 1.35225
+cap "propagate_1/gnd" "m1_83_n89#" 0.131878
+cap "m1_83_n89#" "propagate_1/vdd" 2.1437
+cap "propagate_2/vdd" "propagate_1/vdd" 6.53951
+cap "propagate_1/B_bar" "propagate_1/A" 8.26857
+cap "propagate_1/gnd" "propagate_1/A" 6.87077
+cap "propagate_2/vdd" "propagate_3/vdd" 7.75074
+cap "B2" "propagate_2/A" 2.04014
+cap "propagate_2/B_bar" "B2" 3.67415
+cap "propagate_2/P" "propagate_2/A" 3.246
+cap "B2" "propagate_2/vdd" 3.78709
+cap "propagate_2/gnd" "propagate_2/A" 6.87077
+cap "B2" "propagate_2/B" 1.77337
+cap "propagate_2/B_bar" "propagate_2/A" 8.26857
+cap "propagate_2/gnd" "B2" 0.565862
+cap "propagate_3/A" "propagate_3/P" 5.41296
+cap "B3" "propagate_3/gnd" 1.58532
+cap "propagate_3/A" "propagate_3/gnd" 8.28099
+cap "propagate_3/vdd" "B3" 3.78709
+cap "propagate_3/B_bar" "B3" 3.67415
+cap "propagate_3/A" "B3" 2.04014
+cap "propagate_3/B_bar" "propagate_3/A" 9.6252
+cap "B3" "propagate_3/B" 1.75995
+merge "propagate_3/gnd" "propagate_2/gnd" -1709.53 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1401 -959 0 0 0 0 0 0 0 0 0 0
+merge "propagate_2/gnd" "m1_225_5#"
+merge "m1_225_5#" "propagate_1/gnd"
+merge "propagate_1/gnd" "m1_138_5#"
+merge "m1_138_5#" "propagate_0/gnd"
+merge "propagate_0/gnd" "m1_49_5#"
+merge "m1_49_5#" "m1_n5_5#"
+merge "m1_n5_5#" "and2_2/gnd"
+merge "and2_2/gnd" "and2_1/gnd"
+merge "and2_1/gnd" "and2_0/gnd"
+merge "and2_0/gnd" "generate_sized_0/gnd"
+merge "generate_sized_0/gnd" "and2_4/gnd"
+merge "and2_4/gnd" "ao21_0/gnd"
+merge "ao21_0/gnd" "and2_3/gnd"
+merge "and2_3/gnd" "ao21_sized_0/gnd"
+merge "ao21_sized_0/gnd" "and2_6/gnd"
+merge "and2_6/gnd" "ao21_2/gnd"
+merge "ao21_2/gnd" "and2_5/gnd"
+merge "and2_5/gnd" "ao21_1/gnd"
+merge "ao21_1/gnd" "ao21_6/gnd"
+merge "ao21_6/gnd" "ao21_5/gnd"
+merge "ao21_5/gnd" "ao21_4/gnd"
+merge "ao21_4/gnd" "ao21_3/gnd"
+merge "ao21_3/gnd" "sum_post_3/gnd"
+merge "sum_post_3/gnd" "sum_post_2/gnd"
+merge "sum_post_2/gnd" "sum_post_1/gnd"
+merge "sum_post_1/gnd" "sum_post_0/gnd"
+merge "sum_post_0/gnd" "m1_16_n98#"
+merge "propagate_1/A" "and2_0/A" -138.915 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 -16 -16 0 0 0 0 0 0 0 0
+merge "and2_0/A" "A1"
+merge "propagate_3/vdd" "m1_303_63#" -3404.14 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2965 -1884 0 0 0 0 0 0 0 0 0 0
+merge "m1_303_63#" "propagate_2/vdd"
+merge "propagate_2/vdd" "m1_217_63#"
+merge "m1_217_63#" "propagate_1/vdd"
+merge "propagate_1/vdd" "m1_125_63#"
+merge "m1_125_63#" "propagate_0/vdd"
+merge "propagate_0/vdd" "m1_35_63#"
+merge "m1_35_63#" "and2_2/vdd"
+merge "and2_2/vdd" "and2_1/vdd"
+merge "and2_1/vdd" "generate_sized_0/vdd"
+merge "generate_sized_0/vdd" "and2_0/vdd"
+merge "and2_0/vdd" "m1_10_n49#"
+merge "m1_10_n49#" "and2_4/vdd"
+merge "and2_4/vdd" "ao21_0/vdd"
+merge "ao21_0/vdd" "and2_3/vdd"
+merge "and2_3/vdd" "ao21_sized_0/vdd"
+merge "ao21_sized_0/vdd" "m1_24_n130#"
+merge "m1_24_n130#" "and2_6/vdd"
+merge "and2_6/vdd" "ao21_2/vdd"
+merge "ao21_2/vdd" "and2_5/vdd"
+merge "and2_5/vdd" "ao21_1/vdd"
+merge "ao21_1/vdd" "m1_28_n236#"
+merge "m1_28_n236#" "ao21_6/vdd"
+merge "ao21_6/vdd" "ao21_5/vdd"
+merge "ao21_5/vdd" "ao21_4/vdd"
+merge "ao21_4/vdd" "ao21_3/vdd"
+merge "ao21_3/vdd" "m1_34_n340#"
+merge "m1_34_n340#" "sum_post_3/vdd"
+merge "sum_post_3/vdd" "sum_post_2/vdd"
+merge "sum_post_2/vdd" "sum_post_1/vdd"
+merge "sum_post_1/vdd" "sum_post_0/vdd"
+merge "sum_post_0/vdd" "m1_57_n442#"
+merge "m1_57_n442#" "m1_n31_63#"
+merge "and2_0/B" "m1_83_n89#" -247.516 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 -25 -20 -522 -308 0 0 0 0 0 0
+merge "and2_1/B" "B2" -261.811 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 -25 -20 -612 -327 0 0 0 0 0 0
+merge "propagate_2/A" "and2_1/A" -579.907 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 -168 -96 0 0 0 0 0 0 0 0
+merge "and2_1/A" "A2"
+merge "generate_sized_0/B" "m1_8_n89#" -242.49 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 -25 -20 -537 -284 0 0 0 0 0 0
+merge "propagate_0/A" "generate_sized_0/A" -115.613 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 -7 -12 0 0 0 0 0 0 0 0
+merge "generate_sized_0/A" "A0"
+merge "and2_2/B" "B3" -278.914 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 -25 -20 -705 -355 0 0 0 0 0 0
+merge "propagate_3/A" "and2_2/A" -216.528 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16 -16 -27 -30 0 0 0 0 0 0 0 0
+merge "and2_2/A" "A3"

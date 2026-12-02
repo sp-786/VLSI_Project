@@ -1,0 +1,346 @@
+* SPICE3 file created from CLA4.ext - technology: scmos
+
+.option scale=90n
+
+M1000 ao21_0/a_n2_n20# ao21_0/A ao21_0/a_n9_n20# Gnd nfet w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1001 ao21_0/a_n2_7# ao21_0/B ao21_6/vdd ao21_6/vdd pfet w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1002 ao21_0/Y ao21_0/a_n9_n20# ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=28p pd=22u as=20p ps=18u
+M1003 ao21_0/a_n9_n20# ao21_0/C ao21_0/a_n2_7# ao21_6/vdd pfet w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1004 ao21_6/gnd ao21_0/C ao21_0/a_n9_n20# Gnd nfet w=3 l=2
++  ad=28p pd=24u as=19p ps=18u
+M1005 ao21_6/gnd ao21_0/B ao21_0/a_n2_n20# Gnd nfet w=4 l=2
++  ad=28p pd=22u as=20p ps=18u
+M1006 ao21_0/Y ao21_0/a_n9_n20# ao21_6/gnd Gnd nfet w=3 l=2
++  ad=25p pd=22u as=19p ps=18u
+M1007 ao21_0/a_n2_7# ao21_0/A ao21_6/vdd ao21_6/vdd pfet w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1008 ao21_1/a_n2_n20# ao21_1/A ao21_1/a_n9_n20# Gnd nfet w=4 l=2
++  ad=40p pd=36u as=39p ps=36u
+M1009 ao21_1/a_n2_7# ao21_1/B ao21_6/vdd ao21_6/vdd pfet w=8 l=2
++  ad=0.12n pd=78u as=2.252n ps=1.472m
+M1010 ao21_1/Y ao21_1/a_n9_n20# ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=28p pd=22u as=0 ps=0
+M1011 ao21_1/a_n9_n20# ao21_1/C ao21_1/a_n2_7# ao21_6/vdd pfet w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1012 ao21_6/gnd ao21_1/C ao21_1/a_n9_n20# Gnd nfet w=3 l=2
++  ad=1.383n pd=1.116m as=0 ps=0
+M1013 ao21_6/gnd ao21_1/B ao21_1/a_n2_n20# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1014 ao21_1/Y ao21_1/a_n9_n20# ao21_6/gnd Gnd nfet w=3 l=2
++  ad=25p pd=22u as=0 ps=0
+M1015 ao21_1/a_n2_7# ao21_1/A ao21_6/vdd ao21_6/vdd pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1016 ao21_2/a_n2_n20# ao21_2/A ao21_2/a_n9_n20# Gnd nfet w=4 l=2
++  ad=40p pd=36u as=39p ps=36u
+M1017 ao21_2/a_n2_7# ao21_2/B ao21_6/vdd ao21_6/vdd pfet w=8 l=2
++  ad=0.12n pd=78u as=0 ps=0
+M1018 ao21_2/Y ao21_2/a_n9_n20# ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=28p pd=22u as=0 ps=0
+M1019 ao21_2/a_n9_n20# ao21_2/C ao21_2/a_n2_7# ao21_6/vdd pfet w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1020 ao21_6/gnd ao21_2/C ao21_2/a_n9_n20# Gnd nfet w=3 l=2
++  ad=0 pd=0 as=0 ps=0
+M1021 ao21_6/gnd ao21_2/B ao21_2/a_n2_n20# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1022 ao21_2/Y ao21_2/a_n9_n20# ao21_6/gnd Gnd nfet w=3 l=2
++  ad=25p pd=22u as=0 ps=0
+M1023 ao21_2/a_n2_7# ao21_2/A ao21_6/vdd ao21_6/vdd pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1024 ao21_3/a_n2_n20# ao21_3/A ao21_3/a_n9_n20# Gnd nfet w=4 l=2
++  ad=40p pd=36u as=39p ps=36u
+M1025 ao21_3/a_n2_7# ao21_3/B ao21_6/vdd ao21_6/vdd pfet w=8 l=2
++  ad=0.12n pd=78u as=0 ps=0
+M1026 ao21_3/Y ao21_3/a_n9_n20# ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=28p pd=22u as=0 ps=0
+M1027 ao21_3/a_n9_n20# ao21_3/C ao21_3/a_n2_7# ao21_6/vdd pfet w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1028 ao21_6/gnd ao21_3/C ao21_3/a_n9_n20# Gnd nfet w=3 l=2
++  ad=0 pd=0 as=0 ps=0
+M1029 ao21_6/gnd ao21_3/B ao21_3/a_n2_n20# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1030 ao21_3/Y ao21_3/a_n9_n20# ao21_6/gnd Gnd nfet w=3 l=2
++  ad=25p pd=22u as=0 ps=0
+M1031 ao21_3/a_n2_7# ao21_3/A ao21_6/vdd ao21_6/vdd pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1032 ao21_4/a_n2_n20# ao21_4/A ao21_4/a_n9_n20# Gnd nfet w=4 l=2
++  ad=40p pd=36u as=39p ps=36u
+M1033 ao21_4/a_n2_7# ao21_4/B ao21_6/vdd ao21_6/vdd pfet w=8 l=2
++  ad=0.12n pd=78u as=0 ps=0
+M1034 ao21_4/Y ao21_4/a_n9_n20# ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=28p pd=22u as=0 ps=0
+M1035 ao21_4/a_n9_n20# ao21_4/C ao21_4/a_n2_7# ao21_6/vdd pfet w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1036 ao21_6/gnd ao21_4/C ao21_4/a_n9_n20# Gnd nfet w=3 l=2
++  ad=0 pd=0 as=0 ps=0
+M1037 ao21_6/gnd ao21_4/B ao21_4/a_n2_n20# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1038 ao21_4/Y ao21_4/a_n9_n20# ao21_6/gnd Gnd nfet w=3 l=2
++  ad=25p pd=22u as=0 ps=0
+M1039 ao21_4/a_n2_7# ao21_4/A ao21_6/vdd ao21_6/vdd pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1040 ao21_5/a_n2_n20# ao21_5/A ao21_5/a_n9_n20# Gnd nfet w=4 l=2
++  ad=40p pd=36u as=39p ps=36u
+M1041 ao21_5/a_n2_7# ao21_5/B ao21_6/vdd ao21_6/vdd pfet w=8 l=2
++  ad=0.12n pd=78u as=0 ps=0
+M1042 ao21_5/Y ao21_5/a_n9_n20# ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=28p pd=22u as=0 ps=0
+M1043 ao21_5/a_n9_n20# ao21_5/C ao21_5/a_n2_7# ao21_6/vdd pfet w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1044 ao21_6/gnd ao21_5/C ao21_5/a_n9_n20# Gnd nfet w=3 l=2
++  ad=0 pd=0 as=0 ps=0
+M1045 ao21_6/gnd ao21_5/B ao21_5/a_n2_n20# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1046 ao21_5/Y ao21_5/a_n9_n20# ao21_6/gnd Gnd nfet w=3 l=2
++  ad=25p pd=22u as=0 ps=0
+M1047 ao21_5/a_n2_7# ao21_5/A ao21_6/vdd ao21_6/vdd pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1048 ao21_6/a_n2_n20# ao21_6/A ao21_6/a_n9_n20# Gnd nfet w=4 l=2
++  ad=40p pd=36u as=39p ps=36u
+M1049 ao21_6/a_n2_7# ao21_6/B ao21_6/vdd ao21_6/vdd pfet w=8 l=2
++  ad=0.12n pd=78u as=0 ps=0
+M1050 ao21_6/Y ao21_6/a_n9_n20# ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=28p pd=22u as=0 ps=0
+M1051 ao21_6/a_n9_n20# ao21_6/C ao21_6/a_n2_7# ao21_6/vdd pfet w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1052 ao21_6/gnd ao21_6/C ao21_6/a_n9_n20# Gnd nfet w=3 l=2
++  ad=0 pd=0 as=0 ps=0
+M1053 ao21_6/gnd ao21_6/B ao21_6/a_n2_n20# Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1054 ao21_6/Y ao21_6/a_n9_n20# ao21_6/gnd Gnd nfet w=3 l=2
++  ad=25p pd=22u as=0 ps=0
+M1055 ao21_6/a_n2_7# ao21_6/A ao21_6/vdd ao21_6/vdd pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1056 ao21_sized_0/a_n2_7# ao21_sized_0/B ao21_6/vdd ao21_6/vdd pfet w=11 l=2
++  ad=55p pd=32u as=55p ps=32u
+M1057 ao21_sized_0/Y ao21_sized_0/a_n9_n21# ao21_6/vdd ao21_6/vdd pfet w=6 l=2
++  ad=42p pd=26u as=30p ps=22u
+M1058 ao21_sized_0/a_n9_n21# ao21_sized_0/C ao21_sized_0/a_n2_7# ao21_6/vdd pfet w=11 l=2
++  ad=55p pd=32u as=55p ps=32u
+M1059 ao21_6/gnd ao21_sized_0/C ao21_sized_0/a_n9_n21# Gnd nfet w=3 l=2
++  ad=28p pd=24u as=19p ps=18u
+M1060 ao21_6/gnd ao21_sized_0/B ao21_sized_0/a_n2_n21# Gnd nfet w=6 l=2
++  ad=38p pd=26u as=30p ps=22u
+M1061 ao21_sized_0/Y ao21_sized_0/a_n9_n21# ao21_6/gnd Gnd nfet w=3 l=2
++  ad=25p pd=22u as=19p ps=18u
+M1062 ao21_sized_0/a_n2_n21# ao21_sized_0/A ao21_sized_0/a_n9_n21# Gnd nfet w=6 l=2
++  ad=30p pd=22u as=30p ps=22u
+M1063 ao21_sized_0/a_n2_7# ao21_sized_0/A ao21_6/vdd ao21_6/vdd pfet w=11 l=2
++  ad=55p pd=32u as=55p ps=32u
+M1064 propagate_0/P A0 propagate_0/B_bar Gnd nfet w=3 l=2
++  ad=28p pd=24u as=19p ps=18u
+M1065 propagate_0/P A0 propagate_0/B ao21_6/vdd pfet w=4 l=2
++  ad=32p pd=24u as=20p ps=18u
+M1066 propagate_0/P propagate_0/B_bar A0 Gnd nfet w=3 l=2
++  ad=19p pd=18u as=19p ps=18u
+M1067 propagate_0/P propagate_0/B A0 ao21_6/vdd pfet w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1068 propagate_0/B_bar propagate_0/B ao21_6/gnd Gnd nfet w=3 l=2
++  ad=19p pd=18u as=19p ps=18u
+M1069 propagate_0/B_bar propagate_0/B ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=20p pd=18u as=32p ps=24u
+M1070 propagate_1/P A1 propagate_1/B_bar Gnd nfet w=3 l=2
++  ad=47p pd=42u as=38p ps=36u
+M1071 propagate_1/P A1 propagate_1/B ao21_6/vdd pfet w=4 l=2
++  ad=52p pd=42u as=20p ps=18u
+M1072 propagate_1/P propagate_1/B_bar A1 Gnd nfet w=3 l=2
++  ad=0 pd=0 as=19p ps=18u
+M1073 propagate_1/P propagate_1/B A1 ao21_6/vdd pfet w=4 l=2
++  ad=0 pd=0 as=20p ps=18u
+M1074 propagate_1/B_bar propagate_1/B ao21_6/gnd Gnd nfet w=3 l=2
++  ad=0 pd=0 as=0 ps=0
+M1075 propagate_1/B_bar propagate_1/B ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1076 propagate_3/P A3 propagate_3/B_bar Gnd nfet w=3 l=2
++  ad=47p pd=42u as=38p ps=36u
+M1077 propagate_3/P A3 propagate_3/B ao21_6/vdd pfet w=4 l=2
++  ad=52p pd=42u as=20p ps=18u
+M1078 propagate_3/P propagate_3/B_bar A3 Gnd nfet w=3 l=2
++  ad=0 pd=0 as=19p ps=18u
+M1079 propagate_3/P propagate_3/B A3 ao21_6/vdd pfet w=4 l=2
++  ad=0 pd=0 as=20p ps=18u
+M1080 propagate_3/B_bar propagate_3/B ao21_6/gnd Gnd nfet w=3 l=2
++  ad=0 pd=0 as=0 ps=0
+M1081 propagate_3/B_bar propagate_3/B ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1082 propagate_2/P A2 propagate_2/B_bar Gnd nfet w=3 l=2
++  ad=47p pd=42u as=38p ps=36u
+M1083 propagate_2/P A2 propagate_2/B ao21_6/vdd pfet w=4 l=2
++  ad=52p pd=42u as=20p ps=18u
+M1084 propagate_2/P propagate_2/B_bar A2 Gnd nfet w=3 l=2
++  ad=0 pd=0 as=19p ps=18u
+M1085 propagate_2/P propagate_2/B A2 ao21_6/vdd pfet w=4 l=2
++  ad=0 pd=0 as=20p ps=18u
+M1086 propagate_2/B_bar propagate_2/B ao21_6/gnd Gnd nfet w=3 l=2
++  ad=0 pd=0 as=0 ps=0
+M1087 propagate_2/B_bar propagate_2/B ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1088 ao21_6/gnd generate_sized_0/B generate_sized_0/n1 Gnd nfet w=4 l=2
++  ad=28p pd=22u as=20p ps=14u
+M1089 ao21_6/vdd generate_sized_0/B generate_sized_0/out ao21_6/vdd pfet w=4 l=2
++  ad=20p pd=18u as=20p ps=14u
+M1090 generate_sized_0/Gi generate_sized_0/out ao21_6/vdd ao21_6/vdd pfet w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1091 generate_sized_0/n1 A0 generate_sized_0/out Gnd nfet w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1092 generate_sized_0/out A0 ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1093 generate_sized_0/Gi generate_sized_0/out ao21_6/gnd Gnd nfet w=4 l=2
++  ad=24p pd=20u as=20p ps=18u
+M1094 sum_post_0/load sum_post_0/S ao21_6/vdd Vdd pfet w=20 l=2
++  ad=0.14n pd=54u as=100p ps=50u
+M1095 sum_post_0/load sum_post_0/S ao21_6/gnd Gnd nfet w=10 l=2
++  ad=70p pd=34u as=50p ps=30u
+M1096 sum_post_0/S sum_post_0/C_bar sum_post_0/P Gnd nfet w=6 l=2
++  ad=38p pd=26u as=38p ps=26u
+M1097 sum_post_0/S sum_post_0/P sum_post_0/C ao21_6/vdd pfet w=12 l=2
++  ad=96p pd=40u as=60p ps=34u
+M1098 sum_post_0/C_bar sum_post_0/C ao21_6/gnd Gnd nfet w=6 l=2
++  ad=30p pd=22u as=30p ps=22u
+M1099 sum_post_0/S sum_post_0/C sum_post_0/P ao21_6/vdd pfet w=12 l=2
++  ad=60p pd=34u as=60p ps=34u
+M1100 sum_post_0/S sum_post_0/P sum_post_0/C_bar Gnd nfet w=6 l=2
++  ad=48p pd=28u as=30p ps=22u
+M1101 sum_post_0/C_bar sum_post_0/C ao21_6/vdd ao21_6/vdd pfet w=12 l=2
++  ad=60p pd=34u as=96p ps=40u
+M1102 ao21_6/gnd and2_0/B and2_0/n1 Gnd nfet w=4 l=2
++  ad=28p pd=22u as=20p ps=14u
+M1103 and2_0/Gi and2_0/out ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1104 and2_0/n1 A1 and2_0/out Gnd nfet w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1105 and2_0/Gi and2_0/out ao21_6/gnd Gnd nfet w=3 l=2
++  ad=22p pd=20u as=19p ps=18u
+M1106 ao21_6/vdd and2_0/B and2_0/out ao21_6/vdd pfet w=4 l=2
++  ad=20p pd=18u as=20p ps=14u
+M1107 and2_0/out A1 ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1108 sum_post_2/load sum_post_2/S ao21_6/vdd Vdd pfet w=20 l=2
++  ad=0.14n pd=54u as=0 ps=0
+M1109 sum_post_2/load sum_post_2/S ao21_6/gnd Gnd nfet w=10 l=2
++  ad=70p pd=34u as=0 ps=0
+M1110 sum_post_2/S sum_post_2/C_bar sum_post_2/P Gnd nfet w=6 l=2
++  ad=86p pd=54u as=38p ps=26u
+M1111 sum_post_2/S sum_post_2/P sum_post_2/C ao21_6/vdd pfet w=12 l=2
++  ad=0.156n pd=74u as=60p ps=34u
+M1112 sum_post_2/C_bar sum_post_2/C ao21_6/gnd Gnd nfet w=6 l=2
++  ad=60p pd=44u as=0 ps=0
+M1113 sum_post_2/S sum_post_2/C sum_post_2/P ao21_6/vdd pfet w=12 l=2
++  ad=0 pd=0 as=60p ps=34u
+M1114 sum_post_2/S sum_post_2/P sum_post_2/C_bar Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1115 sum_post_2/C_bar sum_post_2/C ao21_6/vdd ao21_6/vdd pfet w=12 l=2
++  ad=60p pd=34u as=0 ps=0
+M1116 sum_post_1/load sum_post_1/S ao21_6/vdd Vdd pfet w=20 l=2
++  ad=0.14n pd=54u as=0 ps=0
+M1117 sum_post_1/load sum_post_1/S ao21_6/gnd Gnd nfet w=10 l=2
++  ad=70p pd=34u as=0 ps=0
+M1118 sum_post_1/S sum_post_1/C_bar sum_post_1/P Gnd nfet w=6 l=2
++  ad=86p pd=54u as=38p ps=26u
+M1119 sum_post_1/S sum_post_1/P sum_post_1/C ao21_6/vdd pfet w=12 l=2
++  ad=0.156n pd=74u as=60p ps=34u
+M1120 sum_post_1/C_bar sum_post_1/C ao21_6/gnd Gnd nfet w=6 l=2
++  ad=60p pd=44u as=0 ps=0
+M1121 sum_post_1/S sum_post_1/C sum_post_1/P ao21_6/vdd pfet w=12 l=2
++  ad=0 pd=0 as=60p ps=34u
+M1122 sum_post_1/S sum_post_1/P sum_post_1/C_bar Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1123 sum_post_1/C_bar sum_post_1/C ao21_6/vdd ao21_6/vdd pfet w=12 l=2
++  ad=60p pd=34u as=0 ps=0
+M1124 ao21_6/gnd B2 and2_1/n1 Gnd nfet w=4 l=2
++  ad=0 pd=0 as=40p ps=28u
+M1125 and2_1/Gi and2_1/out ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1126 and2_1/n1 A2 and2_1/out Gnd nfet w=4 l=2
++  ad=0 pd=0 as=20p ps=18u
+M1127 and2_1/Gi and2_1/out ao21_6/gnd Gnd nfet w=3 l=2
++  ad=22p pd=20u as=0 ps=0
+M1128 ao21_6/vdd B2 and2_1/out ao21_6/vdd pfet w=4 l=2
++  ad=0 pd=0 as=40p ps=28u
+M1129 and2_1/out A2 ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1130 sum_post_3/load sum_post_3/S ao21_6/vdd Vdd pfet w=20 l=2
++  ad=0.14n pd=54u as=0 ps=0
+M1131 sum_post_3/load sum_post_3/S ao21_6/gnd Gnd nfet w=10 l=2
++  ad=70p pd=34u as=0 ps=0
+M1132 sum_post_3/S sum_post_3/C_bar sum_post_3/P Gnd nfet w=6 l=2
++  ad=86p pd=54u as=38p ps=26u
+M1133 sum_post_3/S sum_post_3/P sum_post_3/C ao21_6/vdd pfet w=12 l=2
++  ad=0.156n pd=74u as=60p ps=34u
+M1134 sum_post_3/C_bar sum_post_3/C ao21_6/gnd Gnd nfet w=6 l=2
++  ad=60p pd=44u as=0 ps=0
+M1135 sum_post_3/S sum_post_3/C sum_post_3/P ao21_6/vdd pfet w=12 l=2
++  ad=0 pd=0 as=60p ps=34u
+M1136 sum_post_3/S sum_post_3/P sum_post_3/C_bar Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1137 sum_post_3/C_bar sum_post_3/C ao21_6/vdd ao21_6/vdd pfet w=12 l=2
++  ad=60p pd=34u as=0 ps=0
+M1138 ao21_6/gnd B3 and2_2/n1 Gnd nfet w=4 l=2
++  ad=0 pd=0 as=40p ps=28u
+M1139 and2_2/Gi and2_2/out ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1140 and2_2/n1 A3 and2_2/out Gnd nfet w=4 l=2
++  ad=0 pd=0 as=20p ps=18u
+M1141 and2_2/Gi and2_2/out ao21_6/gnd Gnd nfet w=3 l=2
++  ad=22p pd=20u as=0 ps=0
+M1142 ao21_6/vdd B3 and2_2/out ao21_6/vdd pfet w=4 l=2
++  ad=0 pd=0 as=40p ps=28u
+M1143 and2_2/out A3 ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1144 ao21_6/gnd and2_4/B and2_4/n1 Gnd nfet w=4 l=2
++  ad=0 pd=0 as=40p ps=28u
+M1145 and2_4/Gi and2_4/out ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1146 and2_4/n1 and2_4/A and2_4/out Gnd nfet w=4 l=2
++  ad=0 pd=0 as=20p ps=18u
+M1147 and2_4/Gi and2_4/out ao21_6/gnd Gnd nfet w=3 l=2
++  ad=22p pd=20u as=0 ps=0
+M1148 ao21_6/vdd and2_4/B and2_4/out ao21_6/vdd pfet w=4 l=2
++  ad=0 pd=0 as=40p ps=28u
+M1149 and2_4/out and2_4/A ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1150 ao21_6/gnd and2_3/B and2_3/n1 Gnd nfet w=4 l=2
++  ad=0 pd=0 as=40p ps=28u
+M1151 and2_3/Gi and2_3/out ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1152 and2_3/n1 and2_3/A and2_3/out Gnd nfet w=4 l=2
++  ad=0 pd=0 as=20p ps=18u
+M1153 and2_3/Gi and2_3/out ao21_6/gnd Gnd nfet w=3 l=2
++  ad=22p pd=20u as=0 ps=0
+M1154 ao21_6/vdd and2_3/B and2_3/out ao21_6/vdd pfet w=4 l=2
++  ad=0 pd=0 as=40p ps=28u
+M1155 and2_3/out and2_3/A ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1156 ao21_6/gnd and2_5/B and2_5/n1 Gnd nfet w=4 l=2
++  ad=0 pd=0 as=40p ps=28u
+M1157 and2_5/Gi and2_5/out ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1158 and2_5/n1 and2_5/A and2_5/out Gnd nfet w=4 l=2
++  ad=0 pd=0 as=20p ps=18u
+M1159 and2_5/Gi and2_5/out ao21_6/gnd Gnd nfet w=3 l=2
++  ad=22p pd=20u as=0 ps=0
+M1160 ao21_6/vdd and2_5/B and2_5/out ao21_6/vdd pfet w=4 l=2
++  ad=0 pd=0 as=40p ps=28u
+M1161 and2_5/out and2_5/A ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1162 ao21_6/gnd and2_6/B and2_6/n1 Gnd nfet w=4 l=2
++  ad=0 pd=0 as=40p ps=28u
+M1163 and2_6/Gi and2_6/out ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1164 and2_6/n1 and2_6/A and2_6/out Gnd nfet w=4 l=2
++  ad=0 pd=0 as=20p ps=18u
+M1165 and2_6/Gi and2_6/out ao21_6/gnd Gnd nfet w=3 l=2
++  ad=22p pd=20u as=0 ps=0
+M1166 ao21_6/vdd and2_6/B and2_6/out ao21_6/vdd pfet w=4 l=2
++  ad=0 pd=0 as=40p ps=28u
+M1167 and2_6/out and2_6/A ao21_6/vdd ao21_6/vdd pfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 ao21_6/vdd 0 59.82733f
+C1 A3 0 2.54714f
+C2 A2 0 2.03004f
+C3 A1 0 2.33392f
+C4 ao21_6/gnd 0 17.15164f
+C5 A0 0 2.21374f

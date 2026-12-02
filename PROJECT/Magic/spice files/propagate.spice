@@ -1,0 +1,36 @@
+* SPICE3 file created from propagate.ext - technology: scmos
+
+.option scale=90n
+
+.subckt propagate B vdd A P gnd
+M1000 P A B_bar Gnd nfet w=3 l=2
++  ad=28p pd=24u as=19p ps=18u
+M1001 P A B vdd pfet w=4 l=2
++  ad=32p pd=24u as=20p ps=18u
+M1002 P B_bar A Gnd nfet w=3 l=2
++  ad=19p pd=18u as=19p ps=18u
+M1003 P B A vdd pfet w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1004 B_bar B gnd Gnd nfet w=3 l=2
++  ad=19p pd=18u as=19p ps=18u
+M1005 B_bar B vdd vdd pfet w=4 l=2
++  ad=20p pd=18u as=32p ps=24u
+C0 B gnd 0.00145f
+C1 A P 0.33706f
+C2 B_bar gnd 0.30137f
+C3 vdd B 0.34242f
+C4 B_bar B 0.03511f
+C5 B_bar vdd 0.02007f
+C6 B A 0.03155f
+C7 vdd A 0.03118f
+C8 B_bar A 0.15077f
+C9 B P 0.05345f
+C10 vdd P 0.0167f
+C11 B_bar P 0.04844f
+C12 gnd 0 0.18988f
+C13 P 0 0.18345f
+C14 A 0 0.441f
+C15 B 0 0.31271f
+C16 vdd 0 1.92846f
+C17 B_bar 0 0.22413f **FLOATING
+.ends

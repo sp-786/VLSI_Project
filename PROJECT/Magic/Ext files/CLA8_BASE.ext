@@ -1,0 +1,41 @@
+timestamp 1796240074
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use CLA4_flat CLA4_flat_1 1 0 695 0 1 560
+use CLA4_flat CLA4_flat_0 1 0 95 0 1 560
+node "m2_67_637#" 7 7075.6 67 637 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4256 1230 0 0 0 0 0 0 0 0
+node "m1_385_49#" 7 6404.85 385 49 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 112 60 3595 1106 0 0 0 0 0 0 0 0
+node "m1_489_189#" 7 1889.84 489 189 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1531 526 336 118 1735 482 0 0 0 0 0 0
+cap "CLA4_flat_0/gnd" "CLA4_flat_0/a_14_n285#" 10.2675
+cap "CLA4_flat_1/a_14_n180#" "m1_489_189#" 9.2688
+cap "CLA4_flat_1/a_14_n180#" "CLA4_flat_1/gnd" 15.8305
+cap "CLA4_flat_1/a_14_n498#" "CLA4_flat_1/a_56_n382#" -0.0982282
+cap "m1_489_189#" "CLA4_flat_1/a_56_n382#" 4.79393
+cap "CLA4_flat_1/a_14_n180#" "m1_489_189#" 80.16
+cap "CLA4_flat_1/a_14_n498#" "CLA4_flat_1/vdd" -0.537762
+cap "CLA4_flat_1/a_14_n180#" "CLA4_flat_1/a_56_n382#" -0.0140307
+cap "m1_489_189#" "CLA4_flat_1/vdd" 87.1102
+cap "m1_489_189#" "CLA4_flat_1/vdd" 0.135636
+cap "CLA4_flat_1/a_56_n382#" "CLA4_flat_1/vdd" -0.0327361
+cap "CLA4_flat_1/a_14_n498#" "m1_489_189#" 210.834
+cap "CLA4_flat_0/Cout" "CLA4_flat_0/vdd" 0.393844
+cap "CLA4_flat_0/Cout" "CLA4_flat_0/a_325_n383#" 0.390211
+cap "CLA4_flat_0/a_200_n180#" "CLA4_flat_0/Cout" 6.79258
+cap "CLA4_flat_0/gnd" "CLA4_flat_0/Cout" 17.6402
+cap "CLA4_flat_0/vdd" "CLA4_flat_0/vdd" 0.194235
+cap "m2_67_637#" "CLA4_flat_0/vdd" 0.500922
+cap "CLA4_flat_0/vdd" "m2_67_637#" 0.306687
+cap "m2_67_637#" "CLA4_flat_0/vdd" 0.38847
+cap "m2_67_637#" "CLA4_flat_0/vdd" 0.419139
+cap "m2_67_637#" "CLA4_flat_0/vdd" 0.531591
+cap "m2_67_637#" "CLA4_flat_0/vdd" 0.276018
+cap "CLA4_flat_0/vdd" "m2_67_637#" 0.163566
+merge "CLA4_flat_0/Cout" "CLA4_flat_1/Cin" -586.437 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -525 -250 -54 -30 0 0 0 0 0 0 0 0
+merge "CLA4_flat_1/Cin" "m1_489_189#"
+merge "CLA4_flat_1/gnd" "CLA4_flat_0/gnd" -1702.79 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -116 -66 -740 -288 0 0 0 0 0 0 0 0
+merge "CLA4_flat_0/gnd" "m1_385_49#"
+merge "CLA4_flat_1/vdd" "CLA4_flat_0/vdd" -4914.52 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2898 -856 0 0 0 0 0 0 0 0
+merge "CLA4_flat_0/vdd" "m2_67_637#"

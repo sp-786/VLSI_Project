@@ -1,0 +1,86 @@
+timestamp 1796190816
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use CLA4_flat CLA4_flat_0 1 0 105 0 1 560
+use CLA4_flat CLA4_flat_1 1 0 745 0 1 560
+use inverter inverter_0 1 0 627 0 1 184
+use and2 and2_0 1 0 590 0 1 174
+node "m2_76_635#" 5 7976.96 76 635 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7128 1318 0 0 0 0 0 0 0 0
+node "m1_589_156#" 10 11109.6 589 156 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 82 56 7588 1952 0 0 0 0 0 0 0 0
+node "m1_575_139#" 3 1111.96 575 139 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 226 124 394 192 0 0 0 0 0 0 0 0
+node "m1_600_175#" 6 864.429 600 175 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 837 484 35 24 0 0 0 0 0 0 0 0
+node "m1_501_190#" 2 460.413 501 190 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 100 62 72 48 695 230 0 0 0 0 0 0
+node "w_615_179#" 4380 987.048 615 179 nw 16 16 0 0 391 104 0 0 0 0 0 0 0 0 312 164 60 44 605 252 0 0 0 0 0 0
+cap "m1_600_175#" "m1_575_139#" 42.3387
+cap "m1_501_190#" "m1_589_156#" 10.0394
+cap "m1_575_139#" "m1_589_156#" 49.1931
+cap "m1_600_175#" "m1_589_156#" 34.8059
+cap "m1_589_156#" "CLA4_flat_1/a_14_n180#" 4.73362
+cap "CLA4_flat_1/a_14_n180#" "m1_589_156#" 13.5246
+cap "m1_589_156#" "CLA4_flat_1/a_14_n180#" 26.183
+cap "CLA4_flat_1/a_200_n180#" "CLA4_flat_1/gnd" 19.597
+cap "CLA4_flat_0/Cout" "and2_0/vdd" 0.00563758
+cap "and2_0/B" "and2_0/gnd" 6.87981
+cap "CLA4_flat_0/Cout" "CLA4_flat_0/a_200_n180#" 12.2199
+cap "and2_0/Gi" "and2_0/vdd" 0.144921
+cap "and2_0/gnd" "CLA4_flat_0/a_200_n180#" 22.9015
+cap "and2_0/gnd" "and2_0/Gi" 12.666
+cap "and2_0/gnd" "and2_0/out" 0.887382
+cap "and2_0/out" "and2_0/Gi" 0.362068
+cap "CLA4_flat_1/a_14_n180#" "and2_0/Gi" 3.54483
+cap "inverter_0/out" "inverter_0/vdd" 0.171681
+cap "inverter_0/vdd" "CLA4_flat_1/a_n4_n181#" 0.0402104
+cap "and2_0/Gi" "CLA4_flat_1/a_56_n382#" 0.542617
+cap "inverter_0/in" "and2_0/Gi" 13.746
+cap "inverter_0/out" "inverter_0/gnd" 4.93317
+cap "inverter_0/vdd" "inverter_0/in" 0.0563664
+cap "inverter_0/gnd" "CLA4_flat_1/a_n4_n181#" 11.7823
+cap "inverter_0/out" "CLA4_flat_1/a_n4_n181#" 28.8462
+cap "CLA4_flat_1/a_14_n498#" "and2_0/Gi" 49.8456
+cap "CLA4_flat_1/a_56_n382#" "CLA4_flat_1/vdd" -0.0327361
+cap "CLA4_flat_1/a_14_n498#" "m1_600_175#" 124.265
+cap "CLA4_flat_1/vdd" "m1_600_175#" 0.180227
+cap "CLA4_flat_1/a_56_n382#" "m1_600_175#" 0.616842
+cap "CLA4_flat_1/a_14_n498#" "CLA4_flat_1/vdd" -0.403239
+cap "m1_600_175#" "CLA4_flat_1/vdd" 78.9866
+cap "CLA4_flat_0/a_242_n277#" "CLA4_flat_0/vdd" 0.00621989
+cap "CLA4_flat_0/a_325_n383#" "CLA4_flat_0/Cout" 0.143422
+cap "CLA4_flat_0/a_332_n356#" "CLA4_flat_0/vdd" 0.00104558
+cap "CLA4_flat_0/vdd" "CLA4_flat_0/Cout" 0.399814
+cap "CLA4_flat_0/gnd" "CLA4_flat_0/Cout" 3.18961
+cap "CLA4_flat_0/vdd" "CLA4_flat_0/a_325_n383#" 0.0433455
+cap "CLA4_flat_0/a_200_n180#" "CLA4_flat_0/Cout" 8.12065
+cap "and2_0/vdd" "and2_0/out" 0.725738
+cap "and2_0/vdd" "CLA4_flat_0/a_200_n180#" 6.79258
+cap "CLA4_flat_0/gnd" "CLA4_flat_0/Cout" 23.2208
+cap "and2_0/vdd" "CLA4_flat_0/Cout" 0.00396718
+cap "and2_0/vdd" "CLA4_flat_0/gnd" 17.6402
+cap "and2_0/Gi" "and2_0/vdd" 16.4639
+cap "inverter_0/out" "inverter_0/vdd" -2.9976e-15
+cap "inverter_0/vdd" "inverter_0/in" 0.129573
+cap "CLA4_flat_1/a_n4_n181#" "inverter_0/vdd" 11.8185
+cap "CLA4_flat_0/vdd" "CLA4_flat_0/vdd" 0.582779
+cap "CLA4_flat_0/vdd" "m2_76_635#" 0.920177
+cap "CLA4_flat_0/vdd" "m2_76_635#" 1.50296
+cap "m2_76_635#" "CLA4_flat_0/vdd" 2.42313
+cap "m2_76_635#" "CLA4_flat_0/vdd" 2.42313
+cap "CLA4_flat_0/vdd" "m2_76_635#" 0.490761
+merge "CLA4_flat_1/vdd" "CLA4_flat_0/vdd" -5717.33 0 0 0 0 -199 -88 0 0 0 0 0 0 0 0 -70 -62 -4565 -888 -190 -81 0 0 0 0 0 0
+merge "CLA4_flat_0/vdd" "m2_76_635#"
+merge "m2_76_635#" "inverter_0/vdd"
+merge "inverter_0/vdd" "inverter_0/w_n8_n5#"
+merge "inverter_0/w_n8_n5#" "and2_0/vdd"
+merge "and2_0/vdd" "w_615_179#"
+merge "inverter_0/gnd" "and2_0/gnd" -1934.85 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -34 -34 -1206 -320 0 0 0 0 0 0 0 0
+merge "and2_0/gnd" "CLA4_flat_0/gnd"
+merge "CLA4_flat_0/gnd" "CLA4_flat_1/gnd"
+merge "CLA4_flat_1/gnd" "m1_589_156#"
+merge "and2_0/A" "CLA4_flat_0/Cout" -79.6583 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -47 -40 0 0 0 0 0 0 0 0 0 0
+merge "CLA4_flat_0/Cout" "m1_501_190#"
+merge "inverter_0/out" "and2_0/B" -82.0279 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -34 0 0 0 0 0 0 0 0 0 0
+merge "and2_0/B" "m1_575_139#"
+merge "CLA4_flat_1/Cin" "and2_0/Gi" -279.592 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -133 -76 -35 -24 0 0 0 0 0 0 0 0
+merge "and2_0/Gi" "m1_600_175#"

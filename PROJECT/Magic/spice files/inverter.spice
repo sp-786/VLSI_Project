@@ -1,0 +1,10 @@
+* SPICE3 file created from inverter.ext - technology: scmos
+
+.option scale=90n
+
+.subckt inverter in gnd out vdd
+M1000 out in vdd w_n8_n5# pfet w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1001 out in gnd Gnd nfet w=3 l=2
++  ad=19p pd=18u as=19p ps=18u
+.ends
