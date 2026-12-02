@@ -1,0 +1,99 @@
+netlist for prefix carry tree
+
+.include TSMC_180nm.txt
+.param SUPPLY =1.8
+.param LAMBDA = 0.09u
+.param width_N = 180n
+.param width_P = 2*width_N
+.global gnd
+
+.subckt AO21 A B C Y VDD
+    MPA n1 A VDD VDD  CMOSP W={2*width_P} L=0.18u
++ AS={5*2*width_P*LAMBDA} PS={10*LAMBDA+2*2*width_P} AD={5*2*width_P*LAMBDA} PD={10*LAMBDA+2*2*width_P}
+
+    MPB n1 B VDD VDD CMOSP W={2*width_P} L=0.18u
++ AS={5*2*width_P*LAMBDA} PS={10*LAMBDA+2*2*width_P} AD={5*2*width_P*LAMBDA} PD={10*LAMBDA+2*2*width_P}
+
+    MPC out C n1 VDD CMOSP W={2*width_P} L=0.18u
++ AS={5*2*width_P*LAMBDA} PS={10*LAMBDA+2*2*width_P} AD={5*2*width_P*LAMBDA} PD={10*LAMBDA+2*2*width_P}
+
+    MNA out A nab gnd CMOSN W={2*width_N} L=0.18u
++ AS={5*2*width_N*LAMBDA} PS={10*LAMBDA+2*2*width_N} AD={5*2*width_N*LAMBDA} PD={10*LAMBDA+2*2*width_N}
+
+    MNB nab B gnd gnd CMOSN W={2*width_N} L=0.18u
++ AS={5*2*width_N*LAMBDA} PS={10*LAMBDA+2*2*width_N} AD={5*2*width_N*LAMBDA} PD={10*LAMBDA+2*2*width_N}
+
+    MNC out C gnd gnd CMOSN W={width_N} L=0.18u
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N} AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+ 
+MP_INV Y out VDD VDD CMOSP W={width_P} L=0.18u
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P} AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+
+MN_INV Y out gnd gnd CMOSN W={width_N} L=0.18u
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N} AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+ 
+.ends AO21
+
+.subckt AND2 A B Y VDD
+
+M_PUN1 out A VDD VDD CMOSP W={width_P} L=0.18u
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P} AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+M_PUN2 out B VDD VDD CMOSP W={width_P} L=0.18u
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P} AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+
+M_PDN1 out A n1 gnd CMOSN W={2*width_N} L=0.18u
++ AS={5*2*width_N*LAMBDA} PS={10*LAMBDA+2*2*width_N} AD={5*2*width_N*LAMBDA} PD={10*LAMBDA+2*2*width_N}
+M_PDN2 n1 B gnd gnd CMOSN W={2*width_N} L=0.18u
++ AS={5*2*width_N*LAMBDA} PS={10*LAMBDA+2*2*width_N} AD={5*2*width_N*LAMBDA} PD={10*LAMBDA+2*2*width_N}
+
+
+M1P Y  out VDD VDD CMOSP W={width_P} L=0.18u
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P} AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+M1N Y out gnd gnd CMOSN W={width_N} L=0.18u
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N} AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+
+.ends AND2
+
+.subckt prefix GH PH GL PL Gout Pout VDD 
+    XG_OUT PH GL GH Gout VDD AO21
+    XP_OUT PH PL Pout VDD AND2
+.ends prefix
+
+.subckt CLA_CARRY_TREE p0 p1 p2 p3 g0 g1 g2 g3 C0 C1 C2 C3 C4 VDD
+XPREFIX1 g1 p1 g0 p0 G10 P10 VDD prefix
+XPREFIX2 g3 p3 g2 p2 G32 P32 VDD prefix
+XPREFIX3 g2 p2 G10 P10 G20 P20 VDD prefix
+XPREFIX4 G32 P32 G10 P10 G30 P30 VDD prefix
+
+XC1 C0 p0 g0 C1 VDD AO21
+XC2 C0 P10 G10 C2 VDD AO21
+XC3 C0 P20 G20 C3 VDD AO21
+XC4 C0 P30 G30 C4 VDD AO21
+.ends CLA_CARRY_TREE
+
+VDD VDD gnd 1.8
+
+
+Vp0 p0 gnd PULSE(0 1.8 2n 50p 50p 2n 4n)
+Vp1 p1 gnd PULSE(0 1.8 4n 50p 50p 4n 8n)
+Vp2 p2 gnd PULSE(0 1.8 8n 50p 50p 8n 16n)
+Vp3 p3 gnd PULSE(0 1.8 16n 50p 50p 16n 32n)
+
+Vg0 g0 gnd PULSE(0 1.8 3n 50p 50p 3n 6n)
+Vg1 g1 gnd PULSE(0 1.8 6n 50p 50p 6n 12n)
+Vg2 g2 gnd PULSE(0 1.8 12n 50p 50p 12n 24n)
+Vg3 g3 gnd PULSE(0 1.8 24n 50p 50p 24n 48n)
+
+VC0 C0 gnd PULSE(0 1.8 5n 50p 50p 5n 10n)
+
+XTREE p0 p1 p2 p3 g0 g1 g2 g3 C0 C1 C2 C3 C4 VDD CLA_CARRY_TREE
+
+.tran 10p 30n
+
+.control 
+    run 
+    plot v(C0) v(C1)+2 v(C2)+4 v(C3)+6 v(C4)+8
+    plot v(p0) v(p1)+2 v(p2)+4 v(p3)+6 
+    plot v(g0) v(g1)+2 v(g2)+4 v(g3)+6
+.endc 
+.end

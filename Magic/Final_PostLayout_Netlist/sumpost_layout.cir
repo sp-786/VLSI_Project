@@ -1,0 +1,66 @@
+* SPICE3 file created from sum_post.ext - technology: scmos
+
+.include TSMC_180nm.txt
+.param SUPPLY = 1.8
+.option scale=90n
+.global gnd
+
+.subckt sum_postlayout vdd gnd C S P
+M1000 load S vdd Vdd  CMOSP w=20 l=2
++  ad=0.14n pd=54u as=100p ps=50u
+M1001 load S gnd gnd  CMOSN w=10 l=2
++  ad=70p pd=34u as=50p ps=30u
+M1002 S C_bar P gnd  CMOSN w=6 l=2
++  ad=38p pd=26u as=38p ps=26u
+M1003 S P C vdd  CMOSP w=12 l=2
++  ad=96p pd=40u as=60p ps=34u
+M1004 C_bar C gnd gnd  CMOSN w=6 l=2
++  ad=30p pd=22u as=30p ps=22u
+M1005 S C P vdd  CMOSP w=12 l=2
++  ad=60p pd=34u as=60p ps=34u
+M1006 S P C_bar gnd  CMOSN w=6 l=2
++  ad=48p pd=28u as=30p ps=22u
+M1007 C_bar C vdd vdd  CMOSP w=12 l=2
++  ad=60p pd=34u as=96p ps=40u
+C0 load gnd 0.03459f
+C1 vdd S 0.07921f
+C2 S gnd 0.02631f
+C3 S C_bar 0.06022f
+C4 P S 0.38936f
+C5 vdd C_bar 0.04432f
+C6 P vdd 0.03389f
+C7 C_bar gnd 0.31172f
+C8 C S 0.09458f
+C9 C vdd 0.32919f
+C10 P C_bar 0.18015f
+C11 C gnd 0.00145f
+C12 load S 0.03439f
+C13 C C_bar 0.02888f
+C14 C P 0.02621f
+C15 load vdd 0.07265f
+C16 gnd 0 0.25193f
+C17 S 0 0.4004f
+C18 P 0 0.44699f
+C19 C 0 0.33592f
+C20 vdd 0 2.64289f
+C21 load 0 0.11302f   
+C22 C_bar 0 0.20694f   
+.ends
+
+VDD VDD gnd 1.8
+VPi Pi gnd PULSE(0 1.8 0.5n 50p 50p 2n 4n)
+VCi Ci gnd PULSE(0 1.8 2n 50p 50p 4n 8n)
+
+XSUM VDD gnd Ci final_sum Pi sum_postlayout
+
+.tran 10p 20n
+
+.control
+    set hcopypscolor = 1 
+    set color0 = white 
+    set color1 = black
+    run
+    plot v(Pi) v(Ci)+2 v(final_sum)+4 title "Post-Layout Sum XOR"
+
+.endc
+.end

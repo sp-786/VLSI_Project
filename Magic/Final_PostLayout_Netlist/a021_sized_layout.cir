@@ -1,0 +1,77 @@
+* SPICE3 file created from ao21_sized.ext - technology: scmos
+.include TSMC_180nm.txt
+.param SUPPLY = 1.8
+.option scale=90n
+.global gnd
+
+.subckt ao21_sized A B gnd C Y vdd
+M1000 a_n2_7# B vdd vdd CMOSP w=11 l=2
++  ad=55p pd=32u as=55p ps=32u
+M1001 Y a_n9_n21# vdd vdd CMOSP w=6 l=2
++  ad=42p pd=26u as=30p ps=22u
+M1002 a_n9_n21# C a_n2_7# vdd CMOSP w=11 l=2
++  ad=55p pd=32u as=55p ps=32u
+M1003 gnd C a_n9_n21# gnd CMOSN w=3 l=2
++  ad=28p pd=24u as=19p ps=18u
+M1004 gnd B a_n2_n21# gnd CMOSN w=6 l=2
++  ad=38p pd=26u as=30p ps=22u
+M1005 Y a_n9_n21# gnd gnd CMOSN w=3 l=2
++  ad=25p pd=22u as=19p ps=18u
+M1006 a_n2_n21# A a_n9_n21# gnd CMOSN w=6 l=2
++  ad=30p pd=22u as=30p ps=22u
+M1007 a_n2_7# A vdd vdd CMOSP w=11 l=2
++  ad=55p pd=32u as=55p ps=32u
+C0 a_n2_7# C 0.00319f
+C1 C gnd 0.08426f
+C2 a_n9_n21# Y 0.03414f
+C3 a_n9_n21# A 0.0294f
+C4 a_n2_n21# gnd 0.01384f
+C5 a_n9_n21# C 0.03409f
+C6 a_n9_n21# a_n2_7# 0.19527f
+C7 a_n9_n21# gnd 0.07534f
+C8 a_n9_n21# a_n2_n21# 0.09814f
+C9 B a_n2_7# 0.0082f
+C10 B gnd 0.07826f
+C11 a_n2_n21# B 0.028f
+C12 a_n9_n21# B 0.008f
+C13 vdd Y 0.03179f
+C14 vdd A 0.0216f
+C15 vdd C 0.01999f
+C16 vdd a_n2_7# 0.25313f
+C17 a_n9_n21# vdd 0.08028f
+C18 Y gnd 0.01381f
+C19 vdd B 0.0216f
+C20 A a_n2_7# 0.00287f
+C21 a_n2_n21# A 0
+C22 gnd 0 0.21013f
+C23 Y 0 0.11371f
+C24 C 0 0.22515f
+C25 B 0 0.20988f
+C26 A 0 0.22729f
+C27 vdd 0 2.64705f
+C28 a_n2_n21# 0 0.02009f
+C29 a_n9_n21# 0 0.4166f
+C30 a_n2_7# 0 0.05641f 
+.ends
+
+VDD vdd gnd 1.8
+
+VA A gnd PULSE(0 1.8 0n 50p 50p 2n 4n)
+VB B gnd PULSE(0 1.8 0n 50p 50p 4n 8n)
+VC C gnd PULSE(0 1.8 0n 50p 50p 8n 16n)
+
+XAO A B gnd C Y vdd ao21_sized
+
+Cload Y gnd 5f
+
+.tran 10p 20n
+
+.control
+    set hcopypscolor = 1
+    set color0 = white
+    set color1 = black
+run
+plot v(A) v(B)+2 v(C)+4 v(Y)+6 title "Post-Layoutsized AO21"
+.endc
+
+.end

@@ -1,0 +1,1748 @@
+* SPICE3 file created from CLA8_SIMD.ext - technology: scmos
+.include TSMC_180nm.txt
+.param SUPPLY = 1.8
+.option scale=90n
+.global gnd
+
+.subckt CLA8_SIMD CLA4_flat_0/A0 CLA4_flat_0/A1 CLA4_flat_0/A2 CLA4_flat_0/A3 CLA4_flat_1/A0 CLA4_flat_1/A1 CLA4_flat_1/A2 CLA4_flat_1/A3 CLA4_flat_0/B0 CLA4_flat_0/B1 CLA4_flat_0/B2 CLA4_flat_0/B3 CLA4_flat_1/B0 CLA4_flat_1/B1 CLA4_flat_1/B2 CLA4_flat_1/B3 CLA4_flat_0/Cin inverter_0/in CLA4_flat_0/S0 CLA4_flat_0/S1 CLA4_flat_0/S2 CLA4_flat_0/S3 CLA4_flat_1/S0 CLA4_flat_1/S1 CLA4_flat_1/S2 CLA4_flat_1/S3 CLA4_flat_1/Cout  vdd gnd
+
+M1000 and2_0/B inverter_0/in  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1001 and2_0/B inverter_0/in gnd gnd CMOSN w=3 l=2
++  ad=19p pd=18u as=19p ps=18u
+M1002 CLA4_flat_0/a_2_21# CLA4_flat_0/B0 gnd gnd CMOSN w=3 l=2
++  ad=19p pd=18u as=19p ps=18u
+M1003 CLA4_flat_0/S2 CLA4_flat_0/a_14_n285# CLA4_flat_0/a_167_n382#  vdd CMOSP w=12 l=2
++  ad=96p pd=40u as=60p ps=34u
+M1004 CLA4_flat_0/a_317_n283# CLA4_flat_0/a_279_n284# gnd gnd CMOSN w=3 l=2
++  ad=22p pd=20u as=19p ps=18u
+M1005 gnd CLA4_flat_0/B3 CLA4_flat_0/a_224_n82# gnd CMOSN w=4 l=2
++  ad=28p pd=22u as=20p ps=14u
+M1006 CLA4_flat_0/a_279_n179# CLA4_flat_0/a_14_n285#  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1007 CLA4_flat_0/a_n1_n356# CLA4_flat_0/Cin  vdd  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1008 CLA4_flat_0/S3 CLA4_flat_0/a_200_n180# CLA4_flat_0/a_326_n495# gnd CMOSN w=6 l=2
++  ad=48p pd=28u as=30p ps=22u
+M1009 CLA4_flat_0/S1 CLA4_flat_0/a_14_n180# CLA4_flat_0/a_56_n382#  vdd CMOSP w=12 l=2
++  ad=96p pd=40u as=60p ps=34u
+M1010 CLA4_flat_0/a_n1_n383# CLA4_flat_0/Cin CLA4_flat_0/a_n8_n383# gnd CMOSN w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1011 CLA4_flat_0/S2 CLA4_flat_0/a_14_n285# CLA4_flat_0/a_218_n495# gnd CMOSN w=6 l=2
++  ad=48p pd=28u as=30p ps=22u
+M1012 CLA4_flat_0/a_286_n179# CLA4_flat_0/a_14_n285# CLA4_flat_0/a_279_n179# gnd CMOSN w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1013  vdd CLA4_flat_0/a_109_n318# CLA4_flat_0/a_93_n284#  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=14u
+M1014 CLA4_flat_0/a_n8_n278# CLA4_flat_0/a_34_n311# CLA4_flat_0/a_n1_n251#  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1015 gnd CLA4_flat_0/a_34_n179# CLA4_flat_0/a_n8_n174# gnd CMOSN w=3 l=2
++  ad=28p pd=24u as=19p ps=18u
+M1016 CLA4_flat_0/S1 CLA4_flat_0/a_14_n180# CLA4_flat_0/a_110_n495# gnd CMOSN w=6 l=2
++  ad=48p pd=28u as=30p ps=22u
+M1017 CLA4_flat_0/a_2_n495# CLA4_flat_0/Cin gnd gnd CMOSN w=6 l=2
++  ad=30p pd=22u as=30p ps=22u
+M1018 gnd CLA4_flat_0/a_242_n277# CLA4_flat_0/a_325_n383# gnd CMOSN w=3 l=2
++  ad=28p pd=24u as=19p ps=18u
+M1019 gnd CLA4_flat_0/a_109_n318# CLA4_flat_0/a_100_n284# gnd CMOSN w=4 l=2
++  ad=28p pd=22u as=20p ps=14u
+M1020 CLA4_flat_0/a_200_n180# CLA4_flat_0/B3 CLA4_flat_0/A3  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1021 CLA4_flat_0/a_180_21# CLA4_flat_0/B2  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=32p ps=24u
+M1022 CLA4_flat_0/a_56_n277# CLA4_flat_0/a_n8_n278# gnd gnd CMOSN w=3 l=2
++  ad=25p pd=22u as=19p ps=18u
+M1023 CLA4_flat_0/a_2_21# CLA4_flat_0/B0  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=32p ps=24u
+M1024 CLA4_flat_0/a_n8_n82# CLA4_flat_0/A0  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1025 CLA4_flat_0/a_14_n180# CLA4_flat_0/A1 CLA4_flat_0/a_91_21# gnd CMOSN w=3 l=2
++  ad=28p pd=24u as=19p ps=18u
+M1026 CLA4_flat_0/a_n1_n82# CLA4_flat_0/A0 CLA4_flat_0/a_n8_n82# gnd CMOSN w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1027 CLA4_flat_0/S0 CLA4_flat_0/a_2_n495# CLA4_flat_0/a_14_n498# gnd CMOSN w=6 l=2
++  ad=38p pd=26u as=38p ps=26u
+M1028 gnd CLA4_flat_0/a_n4_n181# CLA4_flat_0/a_n8_n383# gnd CMOSN w=3 l=2
++  ad=28p pd=24u as=19p ps=18u
+M1029 gnd CLA4_flat_0/a_14_n285# CLA4_flat_0/a_n1_n278# gnd CMOSN w=4 l=2
++  ad=28p pd=22u as=20p ps=18u
+M1030 CLA4_flat_0/a_131_n283# CLA4_flat_0/a_93_n284# gnd gnd CMOSN w=3 l=2
++  ad=22p pd=20u as=19p ps=18u
+M1031 CLA4_flat_0/a_278_n382# CLA4_flat_0/a_214_n383#  vdd  vdd CMOSP w=4 l=2
++  ad=28p pd=22u as=20p ps=18u
+M1032 CLA4_flat_0/a_185_n251# CLA4_flat_0/a_n4_n286#  vdd  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1033 CLA4_flat_0/a_214_n383# CLA4_flat_0/a_56_n277# CLA4_flat_0/a_221_n356#  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1034  vdd CLA4_flat_0/a_200_n180# CLA4_flat_0/a_279_n179#  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=14u
+M1035 CLA4_flat_0/a_178_n278# CLA4_flat_0/a_220_n312# CLA4_flat_0/a_185_n251#  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1036 gnd CLA4_flat_0/a_220_n206# CLA4_flat_0/a_178_n173# gnd CMOSN w=3 l=2
++  ad=28p pd=24u as=19p ps=18u
+M1037 gnd CLA4_flat_0/a_200_n180# CLA4_flat_0/a_286_n179# gnd CMOSN w=4 l=2
++  ad=28p pd=22u as=20p ps=14u
+M1038 CLA4_flat_0/a_67_n82# CLA4_flat_0/A1  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1039 CLA4_flat_0/a_142_n82# CLA4_flat_0/A2  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1040 CLA4_flat_0/a_14_n180# CLA4_flat_0/A1 CLA4_flat_0/B1  vdd CMOSP w=4 l=2
++  ad=32p pd=24u as=20p ps=18u
+M1041 CLA4_flat_0/a_242_n277# CLA4_flat_0/a_178_n278# gnd gnd CMOSN w=3 l=2
++  ad=25p pd=22u as=19p ps=18u
+M1042 CLA4_flat_0/a_317_n283# CLA4_flat_0/a_279_n284#  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1043 CLA4_flat_0/a_n1_n174# CLA4_flat_0/a_n4_n181# CLA4_flat_0/a_n8_n174# gnd CMOSN w=6 l=2
++  ad=30p pd=22u as=30p ps=22u
+M1044 CLA4_flat_0/S3 CLA4_flat_0/a_278_n382# CLA4_flat_0/a_200_n180#  vdd CMOSP w=12 l=2
++  ad=60p pd=34u as=60p ps=34u
+M1045 gnd CLA4_flat_0/a_200_n285# CLA4_flat_0/a_185_n278# gnd CMOSN w=4 l=2
++  ad=28p pd=22u as=20p ps=18u
+M1046 CLA4_flat_0/a_200_n285# CLA4_flat_0/a_279_n179# gnd gnd CMOSN w=3 l=2
++  ad=22p pd=20u as=19p ps=18u
+M1047 CLA4_flat_0/a_110_n356# CLA4_flat_0/a_109_n318#  vdd  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1048 CLA4_flat_0/a_200_n180# CLA4_flat_0/A3 CLA4_flat_0/a_269_21# gnd CMOSN w=3 l=2
++  ad=28p pd=24u as=19p ps=18u
+M1049 CLA4_flat_0/a_332_n356# CLA4_flat_0/Cin  vdd  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1050 CLA4_flat_0/a_167_n382# CLA4_flat_0/a_103_n383# gnd gnd CMOSN w=3 l=2
++  ad=25p pd=22u as=19p ps=18u
+M1051 CLA4_flat_0/S2 CLA4_flat_0/a_167_n382# CLA4_flat_0/a_14_n285#  vdd CMOSP w=12 l=2
++  ad=60p pd=34u as=60p ps=34u
+M1052  vdd CLA4_flat_0/B1 CLA4_flat_0/a_67_n82#  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=14u
+M1053  vdd CLA4_flat_0/B2 CLA4_flat_0/a_142_n82#  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=14u
+M1054 CLA4_flat_0/a_n4_n286# CLA4_flat_0/a_n8_n174#  vdd  vdd CMOSP w=6 l=2
++  ad=42p pd=26u as=30p ps=22u
+M1055 CLA4_flat_0/a_n1_n278# CLA4_flat_0/a_n4_n286# CLA4_flat_0/a_n8_n278# gnd CMOSN w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1056 CLA4_flat_0/a_332_n383# CLA4_flat_0/Cin CLA4_flat_0/a_325_n383# gnd CMOSN w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1057 and2_0/A CLA4_flat_0/a_325_n383#  vdd  vdd CMOSP w=4 l=2
++  ad=28p pd=22u as=20p ps=18u
+M1058 gnd CLA4_flat_0/a_109_n318# CLA4_flat_0/a_110_n383# gnd CMOSN w=4 l=2
++  ad=28p pd=22u as=20p ps=18u
+M1059 CLA4_flat_0/a_n8_n174# CLA4_flat_0/a_34_n179# CLA4_flat_0/a_n1_n146#  vdd CMOSP w=11 l=2
++  ad=55p pd=32u as=55p ps=32u
+M1060  vdd CLA4_flat_0/a_14_n180# CLA4_flat_0/a_93_n179#  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=14u
+M1061 CLA4_flat_0/S1 CLA4_flat_0/a_56_n382# CLA4_flat_0/a_14_n180#  vdd CMOSP w=12 l=2
++  ad=60p pd=34u as=60p ps=34u
+M1062 CLA4_flat_0/a_2_n495# CLA4_flat_0/Cin  vdd  vdd CMOSP w=12 l=2
++  ad=60p pd=34u as=96p ps=40u
+M1063 CLA4_flat_0/a_14_n285# CLA4_flat_0/a_180_21# CLA4_flat_0/A2 gnd CMOSN w=3 l=2
++  ad=19p pd=18u as=19p ps=18u
+M1064 CLA4_flat_0/S3 CLA4_flat_0/a_326_n495# CLA4_flat_0/a_200_n180# gnd CMOSN w=6 l=2
++  ad=38p pd=26u as=38p ps=26u
+M1065 CLA4_flat_0/a_325_n383# CLA4_flat_0/a_242_n277# CLA4_flat_0/a_332_n356#  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1066 CLA4_flat_0/S0 CLA4_flat_0/Cin CLA4_flat_0/a_14_n498#  vdd CMOSP w=12 l=2
++  ad=60p pd=34u as=60p ps=34u
+M1067 CLA4_flat_0/a_n1_n251# CLA4_flat_0/a_14_n285#  vdd  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1068 gnd CLA4_flat_0/a_14_n180# CLA4_flat_0/a_100_n179# gnd CMOSN w=4 l=2
++  ad=28p pd=22u as=20p ps=14u
+M1069 CLA4_flat_0/S2 CLA4_flat_0/a_218_n495# CLA4_flat_0/a_14_n285# gnd CMOSN w=6 l=2
++  ad=38p pd=26u as=38p ps=26u
+M1070 CLA4_flat_0/a_14_n498# CLA4_flat_0/a_2_21# CLA4_flat_0/A0 gnd CMOSN w=3 l=2
++  ad=19p pd=18u as=19p ps=18u
+M1071 CLA4_flat_0/a_56_n382# CLA4_flat_0/a_n8_n383#  vdd  vdd CMOSP w=4 l=2
++  ad=28p pd=22u as=20p ps=18u
+M1072 CLA4_flat_0/S1 CLA4_flat_0/a_110_n495# CLA4_flat_0/a_14_n180# gnd CMOSN w=6 l=2
++  ad=38p pd=26u as=38p ps=26u
+M1073 CLA4_flat_0/a_n8_n383# CLA4_flat_0/a_n4_n181# CLA4_flat_0/a_n1_n356#  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1074 gnd CLA4_flat_0/a_34_n311# CLA4_flat_0/a_n8_n278# gnd CMOSN w=3 l=2
++  ad=28p pd=24u as=19p ps=18u
+M1075 CLA4_flat_0/a_131_n283# CLA4_flat_0/a_93_n284#  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1076 CLA4_flat_0/a_200_n180# CLA4_flat_0/A3 CLA4_flat_0/B3  vdd CMOSP w=4 l=2
++  ad=32p pd=24u as=20p ps=18u
+M1077 CLA4_flat_0/a_109_n318# CLA4_flat_0/a_93_n179# gnd gnd CMOSN w=3 l=2
++  ad=22p pd=20u as=19p ps=18u
+M1078 CLA4_flat_0/a_185_n146# CLA4_flat_0/a_34_n311#  vdd  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1079 CLA4_flat_0/a_14_n285# CLA4_flat_0/B2 CLA4_flat_0/A2  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1080 CLA4_flat_0/a_185_n173# CLA4_flat_0/a_34_n311# CLA4_flat_0/a_178_n173# gnd CMOSN w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1081 CLA4_flat_0/a_220_n312# CLA4_flat_0/a_178_n173#  vdd  vdd CMOSP w=4 l=2
++  ad=28p pd=22u as=20p ps=18u
+M1082 CLA4_flat_0/a_221_n356# CLA4_flat_0/a_131_n283#  vdd  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1083 CLA4_flat_0/a_93_n284# CLA4_flat_0/a_14_n285#  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1084 CLA4_flat_0/a_278_n382# CLA4_flat_0/a_214_n383# gnd gnd CMOSN w=3 l=2
++  ad=25p pd=22u as=19p ps=18u
+M1085 CLA4_flat_0/a_14_n498# CLA4_flat_0/B0 CLA4_flat_0/A0  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1086 CLA4_flat_0/a_178_n173# CLA4_flat_0/a_220_n206# CLA4_flat_0/a_185_n146#  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1087 CLA4_flat_0/a_34_n179# CLA4_flat_0/a_67_n82#  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1088 CLA4_flat_0/a_34_n179# CLA4_flat_0/a_67_n82# gnd gnd CMOSN w=3 l=2
++  ad=22p pd=20u as=19p ps=18u
+M1089 gnd CLA4_flat_0/a_131_n283# CLA4_flat_0/a_221_n383# gnd CMOSN w=4 l=2
++  ad=28p pd=22u as=20p ps=18u
+M1090 CLA4_flat_0/a_217_n82# CLA4_flat_0/A3  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1091 CLA4_flat_0/a_100_n284# CLA4_flat_0/a_14_n285# CLA4_flat_0/a_93_n284# gnd CMOSN w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1092 CLA4_flat_0/a_185_n251# CLA4_flat_0/a_200_n285#  vdd  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1093 CLA4_flat_0/a_74_n82# CLA4_flat_0/A1 CLA4_flat_0/a_67_n82# gnd CMOSN w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1094 CLA4_flat_0/a_149_n82# CLA4_flat_0/A2 CLA4_flat_0/a_142_n82# gnd CMOSN w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1095 CLA4_flat_0/a_269_21# CLA4_flat_0/B3 gnd gnd CMOSN w=3 l=2
++  ad=19p pd=18u as=19p ps=18u
+M1096 CLA4_flat_0/a_n4_n181# CLA4_flat_0/a_n8_n82# gnd gnd CMOSN w=4 l=2
++  ad=24p pd=20u as=20p ps=18u
+M1097 CLA4_flat_0/a_386_n497# CLA4_flat_0/S3 gnd gnd CMOSN w=10 l=2
++  ad=70p pd=34u as=50p ps=30u
+M1098 CLA4_flat_0/a_n4_n181# CLA4_flat_0/a_n8_n82#  vdd  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1099 CLA4_flat_0/a_200_n285# CLA4_flat_0/a_279_n179#  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1100 CLA4_flat_0/a_62_n497# CLA4_flat_0/S0 gnd gnd CMOSN w=10 l=2
++  ad=70p pd=34u as=50p ps=30u
+M1101 CLA4_flat_0/a_278_n497# CLA4_flat_0/S2 gnd gnd CMOSN w=10 l=2
++  ad=70p pd=34u as=50p ps=30u
+M1102 CLA4_flat_0/a_n1_n251# CLA4_flat_0/a_n4_n286#  vdd  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1103 gnd CLA4_flat_0/a_220_n312# CLA4_flat_0/a_178_n278# gnd CMOSN w=3 l=2
++  ad=28p pd=24u as=19p ps=18u
+M1104 CLA4_flat_0/a_34_n311# CLA4_flat_0/a_142_n82#  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1105 CLA4_flat_0/a_34_n311# CLA4_flat_0/a_142_n82# gnd gnd CMOSN w=3 l=2
++  ad=22p pd=20u as=19p ps=18u
+M1106 CLA4_flat_0/a_326_n495# CLA4_flat_0/a_278_n382#  vdd  vdd CMOSP w=12 l=2
++  ad=60p pd=34u as=96p ps=40u
+M1107 CLA4_flat_0/a_170_n497# CLA4_flat_0/S1 gnd gnd CMOSN w=10 l=2
++  ad=70p pd=34u as=50p ps=30u
+M1108 CLA4_flat_0/a_91_21# CLA4_flat_0/B1 gnd gnd CMOSN w=3 l=2
++  ad=19p pd=18u as=19p ps=18u
+M1109  vdd CLA4_flat_0/B3 CLA4_flat_0/a_217_n82#  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=14u
+M1110 CLA4_flat_0/a_110_n356# CLA4_flat_0/Cin  vdd  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1111 gnd CLA4_flat_0/a_n4_n286# CLA4_flat_0/a_103_n383# gnd CMOSN w=3 l=2
++  ad=28p pd=24u as=19p ps=18u
+M1112 gnd CLA4_flat_0/B1 CLA4_flat_0/a_74_n82# gnd CMOSN w=4 l=2
++  ad=28p pd=22u as=20p ps=14u
+M1113 gnd CLA4_flat_0/B2 CLA4_flat_0/a_149_n82# gnd CMOSN w=4 l=2
++  ad=28p pd=22u as=20p ps=14u
+M1114 CLA4_flat_0/a_218_n495# CLA4_flat_0/a_167_n382#  vdd  vdd CMOSP w=12 l=2
++  ad=60p pd=34u as=96p ps=40u
+M1115 CLA4_flat_0/a_110_n383# CLA4_flat_0/Cin CLA4_flat_0/a_103_n383# gnd CMOSN w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1116 CLA4_flat_0/a_279_n284# CLA4_flat_0/a_200_n285#  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1117 CLA4_flat_0/a_326_n495# CLA4_flat_0/a_278_n382# gnd gnd CMOSN w=6 l=2
++  ad=30p pd=22u as=30p ps=22u
+M1118 CLA4_flat_0/a_269_21# CLA4_flat_0/B3  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=32p ps=24u
+M1119 CLA4_flat_0/a_n1_n146# CLA4_flat_0/a_14_n180#  vdd  vdd CMOSP w=11 l=2
++  ad=55p pd=32u as=55p ps=32u
+M1120 CLA4_flat_0/a_110_n495# CLA4_flat_0/a_56_n382#  vdd  vdd CMOSP w=12 l=2
++  ad=60p pd=34u as=96p ps=40u
+M1121 CLA4_flat_0/a_n4_n286# CLA4_flat_0/a_n8_n174# gnd gnd CMOSN w=3 l=2
++  ad=25p pd=22u as=19p ps=18u
+M1122 CLA4_flat_0/S0 CLA4_flat_0/a_14_n498# CLA4_flat_0/Cin  vdd CMOSP w=12 l=2
++  ad=96p pd=40u as=60p ps=34u
+M1123 CLA4_flat_0/a_14_n285# CLA4_flat_0/A2 CLA4_flat_0/a_180_21# gnd CMOSN w=3 l=2
++  ad=28p pd=24u as=19p ps=18u
+M1124 CLA4_flat_0/a_332_n356# CLA4_flat_0/a_317_n283#  vdd  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1125 CLA4_flat_0/a_14_n180# CLA4_flat_0/a_91_21# CLA4_flat_0/A1 gnd CMOSN w=3 l=2
++  ad=19p pd=18u as=19p ps=18u
+M1126 CLA4_flat_0/a_218_n495# CLA4_flat_0/a_167_n382# gnd gnd CMOSN w=6 l=2
++  ad=30p pd=22u as=30p ps=22u
+M1127 and2_0/A CLA4_flat_0/a_325_n383# gnd gnd CMOSN w=3 l=2
++  ad=25p pd=22u as=19p ps=18u
+M1128 CLA4_flat_0/a_286_n284# CLA4_flat_0/a_200_n285# CLA4_flat_0/a_279_n284# gnd CMOSN w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1129 CLA4_flat_0/a_56_n277# CLA4_flat_0/a_n8_n278#  vdd  vdd CMOSP w=4 l=2
++  ad=28p pd=22u as=20p ps=18u
+M1130 gnd CLA4_flat_0/a_14_n180# CLA4_flat_0/a_n1_n174# gnd CMOSN w=6 l=2
++  ad=38p pd=26u as=30p ps=22u
+M1131 gnd CLA4_flat_0/a_317_n283# CLA4_flat_0/a_332_n383# gnd CMOSN w=4 l=2
++  ad=28p pd=22u as=20p ps=18u
+M1132 CLA4_flat_0/a_109_n318# CLA4_flat_0/a_93_n179#  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1133 CLA4_flat_0/a_110_n495# CLA4_flat_0/a_56_n382# gnd gnd CMOSN w=6 l=2
++  ad=30p pd=22u as=30p ps=22u
+M1134 CLA4_flat_0/S0 CLA4_flat_0/a_14_n498# CLA4_flat_0/a_2_n495# gnd CMOSN w=6 l=2
++  ad=48p pd=28u as=30p ps=22u
+M1135 CLA4_flat_0/a_n1_n356# CLA4_flat_0/a_14_n498#  vdd  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1136 CLA4_flat_0/a_91_21# CLA4_flat_0/B1  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=32p ps=24u
+M1137 CLA4_flat_0/a_56_n382# CLA4_flat_0/a_n8_n383# gnd gnd CMOSN w=3 l=2
++  ad=25p pd=22u as=19p ps=18u
+M1138 CLA4_flat_0/a_14_n498# CLA4_flat_0/A0 CLA4_flat_0/a_2_21# gnd CMOSN w=3 l=2
++  ad=28p pd=24u as=19p ps=18u
+M1139 gnd CLA4_flat_0/a_14_n498# CLA4_flat_0/a_n1_n383# gnd CMOSN w=4 l=2
++  ad=28p pd=22u as=20p ps=18u
+M1140 CLA4_flat_0/a_93_n179# CLA4_flat_0/a_14_n498#  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1141 CLA4_flat_0/a_14_n180# CLA4_flat_0/B1 CLA4_flat_0/A1  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1142 CLA4_flat_0/a_14_n285# CLA4_flat_0/A2 CLA4_flat_0/B2  vdd CMOSP w=4 l=2
++  ad=32p pd=24u as=20p ps=18u
+M1143 CLA4_flat_0/a_221_n356# CLA4_flat_0/Cin  vdd  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1144 CLA4_flat_0/a_100_n179# CLA4_flat_0/a_14_n498# CLA4_flat_0/a_93_n179# gnd CMOSN w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1145 CLA4_flat_0/a_386_n497# CLA4_flat_0/S3  vdd Vdd CMOSP w=20 l=2
++  ad=0.14n pd=54u as=100p ps=50u
+M1146 gnd CLA4_flat_0/a_56_n277# CLA4_flat_0/a_214_n383# gnd CMOSN w=3 l=2
++  ad=28p pd=24u as=19p ps=18u
+M1147  vdd CLA4_flat_0/B0 CLA4_flat_0/a_n8_n82#  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=14u
+M1148 CLA4_flat_0/a_185_n146# CLA4_flat_0/a_200_n180#  vdd  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1149  vdd CLA4_flat_0/a_109_n318# CLA4_flat_0/a_279_n284#  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=14u
+M1150 CLA4_flat_0/a_220_n312# CLA4_flat_0/a_178_n173# gnd gnd CMOSN w=3 l=2
++  ad=25p pd=22u as=19p ps=18u
+M1151 CLA4_flat_0/a_62_n497# CLA4_flat_0/S0  vdd Vdd CMOSP w=20 l=2
++  ad=0.14n pd=54u as=100p ps=50u
+M1152 gnd CLA4_flat_0/B0 CLA4_flat_0/a_n1_n82# gnd CMOSN w=4 l=2
++  ad=32p pd=24u as=20p ps=14u
+M1153 CLA4_flat_0/a_224_n82# CLA4_flat_0/A3 CLA4_flat_0/a_217_n82# gnd CMOSN w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1154 CLA4_flat_0/a_221_n383# CLA4_flat_0/Cin CLA4_flat_0/a_214_n383# gnd CMOSN w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1155 CLA4_flat_0/a_185_n278# CLA4_flat_0/a_n4_n286# CLA4_flat_0/a_178_n278# gnd CMOSN w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1156 CLA4_flat_0/a_278_n497# CLA4_flat_0/S2  vdd Vdd CMOSP w=20 l=2
++  ad=0.14n pd=54u as=100p ps=50u
+M1157 CLA4_flat_0/a_242_n277# CLA4_flat_0/a_178_n278#  vdd  vdd CMOSP w=4 l=2
++  ad=28p pd=22u as=20p ps=18u
+M1158 gnd CLA4_flat_0/a_200_n180# CLA4_flat_0/a_185_n173# gnd CMOSN w=4 l=2
++  ad=28p pd=22u as=20p ps=18u
+M1159 gnd CLA4_flat_0/a_109_n318# CLA4_flat_0/a_286_n284# gnd CMOSN w=4 l=2
++  ad=28p pd=22u as=20p ps=14u
+M1160 CLA4_flat_0/a_n1_n146# CLA4_flat_0/a_n4_n181#  vdd  vdd CMOSP w=11 l=2
++  ad=55p pd=32u as=55p ps=32u
+M1161 CLA4_flat_0/a_14_n498# CLA4_flat_0/A0 CLA4_flat_0/B0  vdd CMOSP w=4 l=2
++  ad=32p pd=24u as=20p ps=18u
+M1162 CLA4_flat_0/a_170_n497# CLA4_flat_0/S1  vdd Vdd CMOSP w=20 l=2
++  ad=0.14n pd=54u as=100p ps=50u
+M1163 CLA4_flat_0/S3 CLA4_flat_0/a_200_n180# CLA4_flat_0/a_278_n382#  vdd CMOSP w=12 l=2
++  ad=96p pd=40u as=60p ps=34u
+M1164 CLA4_flat_0/a_167_n382# CLA4_flat_0/a_103_n383#  vdd  vdd CMOSP w=4 l=2
++  ad=28p pd=22u as=20p ps=18u
+M1165 CLA4_flat_0/a_220_n206# CLA4_flat_0/a_217_n82#  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1166 CLA4_flat_0/a_220_n206# CLA4_flat_0/a_217_n82# gnd gnd CMOSN w=3 l=2
++  ad=22p pd=20u as=19p ps=18u
+M1167 CLA4_flat_0/a_200_n180# CLA4_flat_0/a_269_21# CLA4_flat_0/A3 gnd CMOSN w=3 l=2
++  ad=19p pd=18u as=19p ps=18u
+M1168 CLA4_flat_0/a_103_n383# CLA4_flat_0/a_n4_n286# CLA4_flat_0/a_110_n356#  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=40p ps=26u
+M1169 CLA4_flat_0/a_180_21# CLA4_flat_0/B2 gnd gnd CMOSN w=3 l=2
++  ad=19p pd=18u as=19p ps=18u
+M1170 CLA4_flat_1/a_2_21# CLA4_flat_1/B0 gnd gnd CMOSN w=3 l=2
++  ad=38p pd=36u as=2.84n ps=2.294m
+M1171 CLA4_flat_1/S2 CLA4_flat_1/a_14_n285# CLA4_flat_1/a_167_n382#  vdd CMOSP w=12 l=2
++  ad=0.156n pd=74u as=88p ps=56u
+M1172 CLA4_flat_1/a_317_n283# CLA4_flat_1/a_279_n284# gnd gnd CMOSN w=3 l=2
++  ad=22p pd=20u as=0 ps=0
+M1173 gnd CLA4_flat_1/B3 CLA4_flat_1/a_224_n82# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=40p ps=28u
+M1174 CLA4_flat_1/a_279_n179# CLA4_flat_1/a_14_n285#  vdd  vdd CMOSP w=4 l=2
++  ad=40p pd=28u as=4.584n ps=3.016m
+M1175 CLA4_flat_1/a_n1_n356# and2_0/Gi  vdd  vdd CMOSP w=8 l=2
++  ad=0.12n pd=78u as=0 ps=0
+M1176 CLA4_flat_1/S3 CLA4_flat_1/a_200_n180# CLA4_flat_1/a_326_n495# gnd CMOSN w=6 l=2
++  ad=86p pd=54u as=60p ps=44u
+M1177 CLA4_flat_1/S1 CLA4_flat_1/a_14_n180# CLA4_flat_1/a_56_n382#  vdd CMOSP w=12 l=2
++  ad=0.156n pd=74u as=88p ps=56u
+M1178 CLA4_flat_1/a_n1_n383# and2_0/Gi CLA4_flat_1/a_n8_n383# gnd CMOSN w=4 l=2
++  ad=40p pd=36u as=39p ps=36u
+M1179 CLA4_flat_1/S2 CLA4_flat_1/a_14_n285# CLA4_flat_1/a_218_n495# gnd CMOSN w=6 l=2
++  ad=86p pd=54u as=60p ps=44u
+M1180 CLA4_flat_1/a_286_n179# CLA4_flat_1/a_14_n285# CLA4_flat_1/a_279_n179# gnd CMOSN w=4 l=2
++  ad=40p pd=28u as=20p ps=18u
+M1181  vdd CLA4_flat_1/a_109_n318# CLA4_flat_1/a_93_n284#  vdd CMOSP w=4 l=2
++  ad=0 pd=0 as=40p ps=28u
+M1182 CLA4_flat_1/a_n8_n278# CLA4_flat_1/a_34_n311# CLA4_flat_1/a_n1_n251#  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=0.12n ps=78u
+M1183 gnd CLA4_flat_1/a_34_n179# CLA4_flat_1/a_n8_n174# gnd CMOSN w=3 l=2
++  ad=0 pd=0 as=49p ps=40u
+M1184 CLA4_flat_1/S1 CLA4_flat_1/a_14_n180# CLA4_flat_1/a_110_n495# gnd CMOSN w=6 l=2
++  ad=86p pd=54u as=60p ps=44u
+M1185 CLA4_flat_1/a_2_n495# and2_0/Gi gnd gnd CMOSN w=6 l=2
++  ad=60p pd=44u as=0 ps=0
+M1186 gnd CLA4_flat_1/a_242_n277# CLA4_flat_1/a_325_n383# gnd CMOSN w=3 l=2
++  ad=0 pd=0 as=39p ps=36u
+M1187 gnd CLA4_flat_1/a_109_n318# CLA4_flat_1/a_100_n284# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=40p ps=28u
+M1188 CLA4_flat_1/a_200_n180# CLA4_flat_1/B3 CLA4_flat_1/A3  vdd CMOSP w=4 l=2
++  ad=0.112n pd=76u as=20p ps=18u
+M1189 CLA4_flat_1/a_180_21# CLA4_flat_1/B2  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1190 CLA4_flat_1/a_56_n277# CLA4_flat_1/a_n8_n278# gnd gnd CMOSN w=3 l=2
++  ad=25p pd=22u as=0 ps=0
+M1191 CLA4_flat_1/a_2_21# CLA4_flat_1/B0  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1192 CLA4_flat_1/a_n8_n82# CLA4_flat_1/A0  vdd  vdd CMOSP w=4 l=2
++  ad=40p pd=28u as=0 ps=0
+M1193 CLA4_flat_1/a_14_n180# CLA4_flat_1/A1 CLA4_flat_1/a_91_21# gnd CMOSN w=3 l=2
++  ad=85p pd=68u as=38p ps=36u
+M1194 CLA4_flat_1/a_n1_n82# CLA4_flat_1/A0 CLA4_flat_1/a_n8_n82# gnd CMOSN w=4 l=2
++  ad=40p pd=28u as=20p ps=18u
+M1195 CLA4_flat_1/S0 CLA4_flat_1/a_2_n495# CLA4_flat_1/a_14_n498# gnd CMOSN w=6 l=2
++  ad=86p pd=54u as=85p ps=68u
+M1196 gnd CLA4_flat_1/a_n4_n181# CLA4_flat_1/a_n8_n383# gnd CMOSN w=3 l=2
++  ad=0 pd=0 as=0 ps=0
+M1197 gnd CLA4_flat_1/a_14_n285# CLA4_flat_1/a_n1_n278# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=40p ps=36u
+M1198 CLA4_flat_1/a_131_n283# CLA4_flat_1/a_93_n284# gnd gnd CMOSN w=3 l=2
++  ad=22p pd=20u as=0 ps=0
+M1199 CLA4_flat_1/a_278_n382# CLA4_flat_1/a_214_n383#  vdd  vdd CMOSP w=4 l=2
++  ad=88p pd=56u as=0 ps=0
+M1200 CLA4_flat_1/a_185_n251# CLA4_flat_1/a_n4_n286#  vdd  vdd CMOSP w=8 l=2
++  ad=0.12n pd=78u as=0 ps=0
+M1201 CLA4_flat_1/a_214_n383# CLA4_flat_1/a_56_n277# CLA4_flat_1/a_221_n356#  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=0.12n ps=78u
+M1202  vdd CLA4_flat_1/a_200_n180# CLA4_flat_1/a_279_n179#  vdd CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1203 CLA4_flat_1/a_178_n278# CLA4_flat_1/a_220_n312# CLA4_flat_1/a_185_n251#  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1204 gnd CLA4_flat_1/a_220_n206# CLA4_flat_1/a_178_n173# gnd CMOSN w=3 l=2
++  ad=0 pd=0 as=39p ps=36u
+M1205 gnd CLA4_flat_1/a_200_n180# CLA4_flat_1/a_286_n179# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1206 CLA4_flat_1/a_67_n82# CLA4_flat_1/A1  vdd  vdd CMOSP w=4 l=2
++  ad=40p pd=28u as=0 ps=0
+M1207 CLA4_flat_1/a_142_n82# CLA4_flat_1/A2  vdd  vdd CMOSP w=4 l=2
++  ad=40p pd=28u as=0 ps=0
+M1208 CLA4_flat_1/a_14_n180# CLA4_flat_1/A1 CLA4_flat_1/B1  vdd CMOSP w=4 l=2
++  ad=0.112n pd=76u as=20p ps=18u
+M1209 CLA4_flat_1/a_242_n277# CLA4_flat_1/a_178_n278# gnd gnd CMOSN w=3 l=2
++  ad=25p pd=22u as=0 ps=0
+M1210 CLA4_flat_1/a_317_n283# CLA4_flat_1/a_279_n284#  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1211 CLA4_flat_1/a_n1_n174# CLA4_flat_1/a_n4_n181# CLA4_flat_1/a_n8_n174# gnd CMOSN w=6 l=2
++  ad=60p pd=44u as=0 ps=0
+M1212 CLA4_flat_1/S3 CLA4_flat_1/a_278_n382# CLA4_flat_1/a_200_n180#  vdd CMOSP w=12 l=2
++  ad=0.156n pd=74u as=0 ps=0
+M1213 gnd CLA4_flat_1/a_200_n285# CLA4_flat_1/a_185_n278# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=40p ps=36u
+M1214 CLA4_flat_1/a_200_n285# CLA4_flat_1/a_279_n179# gnd gnd CMOSN w=3 l=2
++  ad=22p pd=20u as=0 ps=0
+M1215 CLA4_flat_1/a_110_n356# CLA4_flat_1/a_109_n318#  vdd  vdd CMOSP w=8 l=2
++  ad=0.12n pd=78u as=0 ps=0
+M1216 CLA4_flat_1/a_200_n180# CLA4_flat_1/A3 CLA4_flat_1/a_269_21# gnd CMOSN w=3 l=2
++  ad=85p pd=68u as=38p ps=36u
+M1217 CLA4_flat_1/a_332_n356# and2_0/Gi  vdd  vdd CMOSP w=8 l=2
++  ad=0.12n pd=78u as=0 ps=0
+M1218 CLA4_flat_1/a_167_n382# CLA4_flat_1/a_103_n383# gnd gnd CMOSN w=3 l=2
++  ad=25p pd=22u as=0 ps=0
+M1219 CLA4_flat_1/S2 CLA4_flat_1/a_167_n382# CLA4_flat_1/a_14_n285#  vdd CMOSP w=12 l=2
++  ad=0 pd=0 as=0.112n ps=76u
+M1220  vdd CLA4_flat_1/B1 CLA4_flat_1/a_67_n82#  vdd CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1221  vdd CLA4_flat_1/B2 CLA4_flat_1/a_142_n82#  vdd CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1222 CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_n8_n174#  vdd  vdd CMOSP w=6 l=2
++  ad=42p pd=26u as=0 ps=0
+M1223 CLA4_flat_1/a_n1_n278# CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_n8_n278# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=39p ps=36u
+M1224 CLA4_flat_1/a_332_n383# and2_0/Gi CLA4_flat_1/a_325_n383# gnd CMOSN w=4 l=2
++  ad=40p pd=36u as=0 ps=0
+M1225 CLA4_flat_1/Cout CLA4_flat_1/a_325_n383#  vdd  vdd CMOSP w=4 l=2
++  ad=28p pd=22u as=0 ps=0
+M1226 gnd CLA4_flat_1/a_109_n318# CLA4_flat_1/a_110_n383# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=40p ps=36u
+M1227 CLA4_flat_1/a_n8_n174# CLA4_flat_1/a_34_n179# CLA4_flat_1/a_n1_n146#  vdd CMOSP w=11 l=2
++  ad=55p pd=32u as=0.165n ps=96u
+M1228  vdd CLA4_flat_1/a_14_n180# CLA4_flat_1/a_93_n179#  vdd CMOSP w=4 l=2
++  ad=0 pd=0 as=40p ps=28u
+M1229 CLA4_flat_1/S1 CLA4_flat_1/a_56_n382# CLA4_flat_1/a_14_n180#  vdd CMOSP w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1230 CLA4_flat_1/a_2_n495# and2_0/Gi  vdd  vdd CMOSP w=12 l=2
++  ad=60p pd=34u as=0 ps=0
+M1231 CLA4_flat_1/a_14_n285# CLA4_flat_1/a_180_21# CLA4_flat_1/A2 gnd CMOSN w=3 l=2
++  ad=85p pd=68u as=19p ps=18u
+M1232 CLA4_flat_1/S3 CLA4_flat_1/a_326_n495# CLA4_flat_1/a_200_n180# gnd CMOSN w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1233 CLA4_flat_1/a_325_n383# CLA4_flat_1/a_242_n277# CLA4_flat_1/a_332_n356#  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1234 CLA4_flat_1/S0 and2_0/Gi CLA4_flat_1/a_14_n498#  vdd CMOSP w=12 l=2
++  ad=0.156n pd=74u as=0.112n ps=76u
+M1235 CLA4_flat_1/a_n1_n251# CLA4_flat_1/a_14_n285#  vdd  vdd CMOSP w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1236 gnd CLA4_flat_1/a_14_n180# CLA4_flat_1/a_100_n179# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=40p ps=28u
+M1237 CLA4_flat_1/S2 CLA4_flat_1/a_218_n495# CLA4_flat_1/a_14_n285# gnd CMOSN w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1238 CLA4_flat_1/a_14_n498# CLA4_flat_1/a_2_21# CLA4_flat_1/A0 gnd CMOSN w=3 l=2
++  ad=0 pd=0 as=19p ps=18u
+M1239 CLA4_flat_1/a_56_n382# CLA4_flat_1/a_n8_n383#  vdd  vdd CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1240 CLA4_flat_1/S1 CLA4_flat_1/a_110_n495# CLA4_flat_1/a_14_n180# gnd CMOSN w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1241 CLA4_flat_1/a_n8_n383# CLA4_flat_1/a_n4_n181# CLA4_flat_1/a_n1_n356#  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1242 gnd CLA4_flat_1/a_34_n311# CLA4_flat_1/a_n8_n278# gnd CMOSN w=3 l=2
++  ad=0 pd=0 as=0 ps=0
+M1243 CLA4_flat_1/a_131_n283# CLA4_flat_1/a_93_n284#  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1244 CLA4_flat_1/a_200_n180# CLA4_flat_1/A3 CLA4_flat_1/B3  vdd CMOSP w=4 l=2
++  ad=0 pd=0 as=20p ps=18u
+M1245 CLA4_flat_1/a_109_n318# CLA4_flat_1/a_93_n179# gnd gnd CMOSN w=3 l=2
++  ad=22p pd=20u as=0 ps=0
+M1246 CLA4_flat_1/a_185_n146# CLA4_flat_1/a_34_n311#  vdd  vdd CMOSP w=8 l=2
++  ad=0.12n pd=78u as=0 ps=0
+M1247 CLA4_flat_1/a_14_n285# CLA4_flat_1/B2 CLA4_flat_1/A2  vdd CMOSP w=4 l=2
++  ad=0 pd=0 as=20p ps=18u
+M1248 CLA4_flat_1/a_185_n173# CLA4_flat_1/a_34_n311# CLA4_flat_1/a_178_n173# gnd CMOSN w=4 l=2
++  ad=40p pd=36u as=0 ps=0
+M1249 CLA4_flat_1/a_220_n312# CLA4_flat_1/a_178_n173#  vdd  vdd CMOSP w=4 l=2
++  ad=28p pd=22u as=0 ps=0
+M1250 CLA4_flat_1/a_221_n356# CLA4_flat_1/a_131_n283#  vdd  vdd CMOSP w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1251 CLA4_flat_1/a_93_n284# CLA4_flat_1/a_14_n285#  vdd  vdd CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1252 CLA4_flat_1/a_278_n382# CLA4_flat_1/a_214_n383# gnd gnd CMOSN w=3 l=2
++  ad=25p pd=22u as=0 ps=0
+M1253 CLA4_flat_1/a_14_n498# CLA4_flat_1/B0 CLA4_flat_1/A0  vdd CMOSP w=4 l=2
++  ad=0 pd=0 as=20p ps=18u
+M1254 CLA4_flat_1/a_178_n173# CLA4_flat_1/a_220_n206# CLA4_flat_1/a_185_n146#  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1255 CLA4_flat_1/a_34_n179# CLA4_flat_1/a_67_n82#  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1256 CLA4_flat_1/a_34_n179# CLA4_flat_1/a_67_n82# gnd gnd CMOSN w=3 l=2
++  ad=22p pd=20u as=0 ps=0
+M1257 gnd CLA4_flat_1/a_131_n283# CLA4_flat_1/a_221_n383# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=40p ps=36u
+M1258 CLA4_flat_1/a_217_n82# CLA4_flat_1/A3  vdd  vdd CMOSP w=4 l=2
++  ad=40p pd=28u as=0 ps=0
+M1259 CLA4_flat_1/a_100_n284# CLA4_flat_1/a_14_n285# CLA4_flat_1/a_93_n284# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=20p ps=18u
+M1260 CLA4_flat_1/a_185_n251# CLA4_flat_1/a_200_n285#  vdd  vdd CMOSP w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1261 CLA4_flat_1/a_74_n82# CLA4_flat_1/A1 CLA4_flat_1/a_67_n82# gnd CMOSN w=4 l=2
++  ad=40p pd=28u as=20p ps=18u
+M1262 CLA4_flat_1/a_149_n82# CLA4_flat_1/A2 CLA4_flat_1/a_142_n82# gnd CMOSN w=4 l=2
++  ad=40p pd=28u as=20p ps=18u
+M1263 CLA4_flat_1/a_269_21# CLA4_flat_1/B3 gnd gnd CMOSN w=3 l=2
++  ad=0 pd=0 as=0 ps=0
+M1264 CLA4_flat_1/a_n4_n181# CLA4_flat_1/a_n8_n82# gnd gnd CMOSN w=4 l=2
++  ad=24p pd=20u as=0 ps=0
+M1265 CLA4_flat_1/a_386_n497# CLA4_flat_1/S3 gnd gnd CMOSN w=10 l=2
++  ad=70p pd=34u as=0 ps=0
+M1266 CLA4_flat_1/a_n4_n181# CLA4_flat_1/a_n8_n82#  vdd  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1267 CLA4_flat_1/a_200_n285# CLA4_flat_1/a_279_n179#  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1268 CLA4_flat_1/a_62_n497# CLA4_flat_1/S0 gnd gnd CMOSN w=10 l=2
++  ad=70p pd=34u as=0 ps=0
+M1269 CLA4_flat_1/a_278_n497# CLA4_flat_1/S2 gnd gnd CMOSN w=10 l=2
++  ad=70p pd=34u as=0 ps=0
+M1270 CLA4_flat_1/a_n1_n251# CLA4_flat_1/a_n4_n286#  vdd  vdd CMOSP w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1271 gnd CLA4_flat_1/a_220_n312# CLA4_flat_1/a_178_n278# gnd CMOSN w=3 l=2
++  ad=0 pd=0 as=39p ps=36u
+M1272 CLA4_flat_1/a_34_n311# CLA4_flat_1/a_142_n82#  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1273 CLA4_flat_1/a_34_n311# CLA4_flat_1/a_142_n82# gnd gnd CMOSN w=3 l=2
++  ad=22p pd=20u as=0 ps=0
+M1274 CLA4_flat_1/a_326_n495# CLA4_flat_1/a_278_n382#  vdd  vdd CMOSP w=12 l=2
++  ad=60p pd=34u as=0 ps=0
+M1275 CLA4_flat_1/a_170_n497# CLA4_flat_1/S1 gnd gnd CMOSN w=10 l=2
++  ad=70p pd=34u as=0 ps=0
+M1276 CLA4_flat_1/a_91_21# CLA4_flat_1/B1 gnd gnd CMOSN w=3 l=2
++  ad=0 pd=0 as=0 ps=0
+M1277  vdd CLA4_flat_1/B3 CLA4_flat_1/a_217_n82#  vdd CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1278 CLA4_flat_1/a_110_n356# and2_0/Gi  vdd  vdd CMOSP w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1279 gnd CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_103_n383# gnd CMOSN w=3 l=2
++  ad=0 pd=0 as=39p ps=36u
+M1280 gnd CLA4_flat_1/B1 CLA4_flat_1/a_74_n82# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1281 gnd CLA4_flat_1/B2 CLA4_flat_1/a_149_n82# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1282 CLA4_flat_1/a_218_n495# CLA4_flat_1/a_167_n382#  vdd  vdd CMOSP w=12 l=2
++  ad=60p pd=34u as=0 ps=0
+M1283 CLA4_flat_1/a_110_n383# and2_0/Gi CLA4_flat_1/a_103_n383# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1284 CLA4_flat_1/a_279_n284# CLA4_flat_1/a_200_n285#  vdd  vdd CMOSP w=4 l=2
++  ad=40p pd=28u as=0 ps=0
+M1285 CLA4_flat_1/a_326_n495# CLA4_flat_1/a_278_n382# gnd gnd CMOSN w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1286 CLA4_flat_1/a_269_21# CLA4_flat_1/B3  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1287 CLA4_flat_1/a_n1_n146# CLA4_flat_1/a_14_n180#  vdd  vdd CMOSP w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1288 CLA4_flat_1/a_110_n495# CLA4_flat_1/a_56_n382#  vdd  vdd CMOSP w=12 l=2
++  ad=60p pd=34u as=0 ps=0
+M1289 CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_n8_n174# gnd gnd CMOSN w=3 l=2
++  ad=25p pd=22u as=0 ps=0
+M1290 CLA4_flat_1/S0 CLA4_flat_1/a_14_n498# and2_0/Gi  vdd CMOSP w=12 l=2
++  ad=0 pd=0 as=80p ps=52u
+M1291 CLA4_flat_1/a_14_n285# CLA4_flat_1/A2 CLA4_flat_1/a_180_21# gnd CMOSN w=3 l=2
++  ad=0 pd=0 as=38p ps=36u
+M1292 CLA4_flat_1/a_332_n356# CLA4_flat_1/a_317_n283#  vdd  vdd CMOSP w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1293 CLA4_flat_1/a_14_n180# CLA4_flat_1/a_91_21# CLA4_flat_1/A1 gnd CMOSN w=3 l=2
++  ad=0 pd=0 as=19p ps=18u
+M1294 CLA4_flat_1/a_218_n495# CLA4_flat_1/a_167_n382# gnd gnd CMOSN w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1295 CLA4_flat_1/Cout CLA4_flat_1/a_325_n383# gnd gnd CMOSN w=3 l=2
++  ad=25p pd=22u as=0 ps=0
+M1296 CLA4_flat_1/a_286_n284# CLA4_flat_1/a_200_n285# CLA4_flat_1/a_279_n284# gnd CMOSN w=4 l=2
++  ad=40p pd=28u as=20p ps=18u
+M1297 CLA4_flat_1/a_56_n277# CLA4_flat_1/a_n8_n278#  vdd  vdd CMOSP w=4 l=2
++  ad=28p pd=22u as=0 ps=0
+M1298 gnd CLA4_flat_1/a_14_n180# CLA4_flat_1/a_n1_n174# gnd CMOSN w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1299 gnd CLA4_flat_1/a_317_n283# CLA4_flat_1/a_332_n383# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1300 CLA4_flat_1/a_109_n318# CLA4_flat_1/a_93_n179#  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1301 CLA4_flat_1/a_110_n495# CLA4_flat_1/a_56_n382# gnd gnd CMOSN w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1302 CLA4_flat_1/S0 CLA4_flat_1/a_14_n498# CLA4_flat_1/a_2_n495# gnd CMOSN w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1303 CLA4_flat_1/a_n1_n356# CLA4_flat_1/a_14_n498#  vdd  vdd CMOSP w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1304 CLA4_flat_1/a_91_21# CLA4_flat_1/B1  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1305 CLA4_flat_1/a_56_n382# CLA4_flat_1/a_n8_n383# gnd gnd CMOSN w=3 l=2
++  ad=25p pd=22u as=0 ps=0
+M1306 CLA4_flat_1/a_14_n498# CLA4_flat_1/A0 CLA4_flat_1/a_2_21# gnd CMOSN w=3 l=2
++  ad=0 pd=0 as=0 ps=0
+M1307 gnd CLA4_flat_1/a_14_n498# CLA4_flat_1/a_n1_n383# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1308 CLA4_flat_1/a_93_n179# CLA4_flat_1/a_14_n498#  vdd  vdd CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1309 CLA4_flat_1/a_14_n180# CLA4_flat_1/B1 CLA4_flat_1/A1  vdd CMOSP w=4 l=2
++  ad=0 pd=0 as=20p ps=18u
+M1310 CLA4_flat_1/a_14_n285# CLA4_flat_1/A2 CLA4_flat_1/B2  vdd CMOSP w=4 l=2
++  ad=0 pd=0 as=20p ps=18u
+M1311 CLA4_flat_1/a_221_n356# and2_0/Gi  vdd  vdd CMOSP w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1312 CLA4_flat_1/a_100_n179# CLA4_flat_1/a_14_n498# CLA4_flat_1/a_93_n179# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=20p ps=18u
+M1313 CLA4_flat_1/a_386_n497# CLA4_flat_1/S3  vdd Vdd CMOSP w=20 l=2
++  ad=0.14n pd=54u as=0 ps=0
+M1314 gnd CLA4_flat_1/a_56_n277# CLA4_flat_1/a_214_n383# gnd CMOSN w=3 l=2
++  ad=0 pd=0 as=39p ps=36u
+M1315  vdd CLA4_flat_1/B0 CLA4_flat_1/a_n8_n82#  vdd CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1316 CLA4_flat_1/a_185_n146# CLA4_flat_1/a_200_n180#  vdd  vdd CMOSP w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1317  vdd CLA4_flat_1/a_109_n318# CLA4_flat_1/a_279_n284#  vdd CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1318 CLA4_flat_1/a_220_n312# CLA4_flat_1/a_178_n173# gnd gnd CMOSN w=3 l=2
++  ad=25p pd=22u as=0 ps=0
+M1319 CLA4_flat_1/a_62_n497# CLA4_flat_1/S0  vdd Vdd CMOSP w=20 l=2
++  ad=0.14n pd=54u as=0 ps=0
+M1320 gnd CLA4_flat_1/B0 CLA4_flat_1/a_n1_n82# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1321 CLA4_flat_1/a_224_n82# CLA4_flat_1/A3 CLA4_flat_1/a_217_n82# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=20p ps=18u
+M1322 CLA4_flat_1/a_221_n383# and2_0/Gi CLA4_flat_1/a_214_n383# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1323 CLA4_flat_1/a_185_n278# CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_178_n278# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1324 CLA4_flat_1/a_278_n497# CLA4_flat_1/S2  vdd Vdd CMOSP w=20 l=2
++  ad=0.14n pd=54u as=0 ps=0
+M1325 CLA4_flat_1/a_242_n277# CLA4_flat_1/a_178_n278#  vdd  vdd CMOSP w=4 l=2
++  ad=28p pd=22u as=0 ps=0
+M1326 gnd CLA4_flat_1/a_200_n180# CLA4_flat_1/a_185_n173# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1327 gnd CLA4_flat_1/a_109_n318# CLA4_flat_1/a_286_n284# gnd CMOSN w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1328 CLA4_flat_1/a_n1_n146# CLA4_flat_1/a_n4_n181#  vdd  vdd CMOSP w=11 l=2
++  ad=0 pd=0 as=0 ps=0
+M1329 CLA4_flat_1/a_14_n498# CLA4_flat_1/A0 CLA4_flat_1/B0  vdd CMOSP w=4 l=2
++  ad=0 pd=0 as=20p ps=18u
+M1330 CLA4_flat_1/a_170_n497# CLA4_flat_1/S1  vdd Vdd CMOSP w=20 l=2
++  ad=0.14n pd=54u as=0 ps=0
+M1331 CLA4_flat_1/S3 CLA4_flat_1/a_200_n180# CLA4_flat_1/a_278_n382#  vdd CMOSP w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1332 CLA4_flat_1/a_167_n382# CLA4_flat_1/a_103_n383#  vdd  vdd CMOSP w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1333 CLA4_flat_1/a_220_n206# CLA4_flat_1/a_217_n82#  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=0 ps=0
+M1334 CLA4_flat_1/a_220_n206# CLA4_flat_1/a_217_n82# gnd gnd CMOSN w=3 l=2
++  ad=22p pd=20u as=0 ps=0
+M1335 CLA4_flat_1/a_200_n180# CLA4_flat_1/a_269_21# CLA4_flat_1/A3 gnd CMOSN w=3 l=2
++  ad=0 pd=0 as=19p ps=18u
+M1336 CLA4_flat_1/a_103_n383# CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_110_n356#  vdd CMOSP w=8 l=2
++  ad=40p pd=26u as=0 ps=0
+M1337 CLA4_flat_1/a_180_21# CLA4_flat_1/B2 gnd gnd CMOSN w=3 l=2
++  ad=0 pd=0 as=0 ps=0
+M1338 gnd and2_0/B and2_0/n1 gnd CMOSN w=4 l=2
++  ad=28p pd=22u as=20p ps=14u
+M1339 and2_0/Gi and2_0/out  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=18u
+M1340 and2_0/n1 and2_0/A and2_0/out gnd CMOSN w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+M1341 and2_0/Gi and2_0/out gnd gnd CMOSN w=3 l=2
++  ad=22p pd=20u as=19p ps=18u
+M1342  vdd and2_0/B and2_0/out  vdd CMOSP w=4 l=2
++  ad=20p pd=18u as=20p ps=14u
+M1343 and2_0/out and2_0/A  vdd  vdd CMOSP w=4 l=2
++  ad=20p pd=14u as=20p ps=18u
+C0 CLA4_flat_1/a_325_n383# CLA4_flat_1/a_332_n383# 0.09803f
+C1 and2_0/Gi CLA4_flat_1/a_56_n382# 0.03239f
+C2 CLA4_flat_0/Cin CLA4_flat_0/a_278_n382# 0.02547f
+C3 CLA4_flat_0/a_180_21# gnd 0.30137f
+C4 CLA4_flat_0/a_34_n311#  vdd 0.09256f
+C5  vdd CLA4_flat_1/a_142_n82# 0.06012f
+C6 CLA4_flat_1/a_180_21# CLA4_flat_1/a_14_n285# 0.04844f
+C7 CLA4_flat_1/A0 CLA4_flat_1/a_14_n498# 0.35914f
+C8 CLA4_flat_1/a_34_n311# CLA4_flat_1/B2 0.02572f
+C9 CLA4_flat_0/a_56_n277# CLA4_flat_0/Cin 0.0419f
+C10 CLA4_flat_0/S0 CLA4_flat_0/a_56_n382# 0
+C11 CLA4_flat_0/a_200_n285# CLA4_flat_0/a_185_n278# 0.04916f
+C12 CLA4_flat_1/a_n8_n383# CLA4_flat_1/a_14_n498# 0.008f
+C13  vdd CLA4_flat_1/a_110_n356# 0.18648f
+C14 CLA4_flat_1/a_185_n251# CLA4_flat_1/a_178_n278# 0.17977f
+C15 CLA4_flat_0/a_279_n284# CLA4_flat_0/a_286_n284# 0
+C16 CLA4_flat_0/a_67_n82# gnd 0.01373f
+C17 gnd CLA4_flat_1/a_200_n180# 0.28543f
+C18 CLA4_flat_1/a_220_n312#  vdd 0.04708f
+C19 CLA4_flat_1/a_n8_n174# CLA4_flat_1/a_14_n180# 0.008f
+C20 CLA4_flat_1/a_n1_n82# CLA4_flat_1/a_n8_n82# 0
+C21 CLA4_flat_0/a_325_n383#  vdd 0.0667f
+C22 CLA4_flat_1/a_n1_n82# CLA4_flat_1/A0 0.0019f
+C23 CLA4_flat_1/a_279_n284# CLA4_flat_1/a_317_n283# 0.00533f
+C24 CLA4_flat_1/a_93_n284# gnd 0.01373f
+C25 CLA4_flat_0/S2 CLA4_flat_0/a_167_n382# 0.0948f
+C26 CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_56_n277# 0.04043f
+C27 CLA4_flat_1/a_220_n312# CLA4_flat_1/a_200_n285# 0.07309f
+C28 CLA4_flat_0/a_167_n382# CLA4_flat_0/a_214_n383# 0
+C29 CLA4_flat_1/a_n4_n286# gnd 0.14842f
+C30 CLA4_flat_1/a_326_n495# CLA4_flat_1/a_14_n285# 0.00331f
+C31 CLA4_flat_0/a_185_n146# CLA4_flat_0/a_34_n311# 0.00262f
+C32 CLA4_flat_1/a_34_n311# CLA4_flat_1/a_178_n173# 0.02953f
+C33 CLA4_flat_1/a_220_n206# CLA4_flat_1/a_185_n146# 0.00295f
+C34 CLA4_flat_0/a_200_n285# CLA4_flat_0/a_242_n277# 0.0182f
+C35 CLA4_flat_0/a_n8_n278# CLA4_flat_0/a_n1_n278# 0.09803f
+C36 CLA4_flat_0/a_n8_n278# CLA4_flat_0/a_n4_n286# 0.02975f
+C37 CLA4_flat_1/a_278_n382# CLA4_flat_1/a_214_n383# 0.03398f
+C38 CLA4_flat_1/a_110_n495# CLA4_flat_1/a_56_n382# 0.03078f
+C39 and2_0/Gi CLA4_flat_1/a_242_n277# 0.01989f
+C40 CLA4_flat_0/a_242_n277# CLA4_flat_0/a_332_n356# 0.00295f
+C41 CLA4_flat_0/a_14_n285# CLA4_flat_0/a_200_n180# 0.0139f
+C42 CLA4_flat_0/A1 CLA4_flat_0/a_91_21# 0.15904f
+C43 CLA4_flat_0/a_142_n82#  vdd 0.06012f
+C44  vdd CLA4_flat_1/a_n8_n82# 0.06365f
+C45 CLA4_flat_0/a_2_21#  vdd 0.02007f
+C46  vdd CLA4_flat_1/A0 0.07183f
+C47  vdd CLA4_flat_1/a_131_n283# 0.05608f
+C48 CLA4_flat_1/a_n8_n278# CLA4_flat_1/a_14_n285# 0.008f
+C49  vdd CLA4_flat_1/a_n8_n383# 0.06713f
+C50 CLA4_flat_1/a_103_n383# CLA4_flat_1/a_109_n318# 0.01652f
+C51 CLA4_flat_0/Cin CLA4_flat_0/a_325_n383# 0.03325f
+C52 CLA4_flat_0/a_200_n180# gnd 0.28873f
+C53 gnd CLA4_flat_1/a_180_21# 0.30137f
+C54 gnd CLA4_flat_1/S0 0.02712f
+C55 CLA4_flat_1/A1 CLA4_flat_1/a_91_21# 0.15904f
+C56 CLA4_flat_1/a_34_n311# CLA4_flat_1/a_200_n180# 0.01785f
+C57 CLA4_flat_1/a_220_n206# CLA4_flat_1/B3 0.03881f
+C58 CLA4_flat_1/a_178_n173# CLA4_flat_1/a_185_n173# 0.09803f
+C59 CLA4_flat_1/a_93_n179# CLA4_flat_1/a_109_n318# 0.00533f
+C60 CLA4_flat_0/a_200_n285# CLA4_flat_0/a_286_n284# 0
+C61 CLA4_flat_1/a_279_n284# gnd 0.01373f
+C62 CLA4_flat_0/a_56_n277# CLA4_flat_0/a_34_n311# 0.00511f
+C63 CLA4_flat_0/B0 CLA4_flat_0/a_14_n180# 0.01091f
+C64 CLA4_flat_1/A1 gnd 0.07475f
+C65 CLA4_flat_1/B2 CLA4_flat_1/A3 0.01044f
+C66 CLA4_flat_0/a_103_n383# CLA4_flat_0/a_110_n383# 0.09803f
+C67 gnd CLA4_flat_0/a_110_n383# 0.01384f
+C68 CLA4_flat_1/a_74_n82# CLA4_flat_1/A1 0
+C69 CLA4_flat_1/a_224_n82# gnd 0
+C70 CLA4_flat_0/a_n4_n286# CLA4_flat_0/a_34_n179# 0.01164f
+C71 CLA4_flat_0/a_325_n383# CLA4_flat_0/a_317_n283# 0.01777f
+C72 CLA4_flat_1/a_34_n311# CLA4_flat_1/a_n4_n286# 0.02472f
+C73 CLA4_flat_0/A3 CLA4_flat_0/a_200_n180# 0.34247f
+C74 and2_0/A gnd 0.05122f
+C75 CLA4_flat_0/a_n1_n251# CLA4_flat_0/a_n8_n278# 0.17977f
+C76 and2_0/Gi CLA4_flat_1/a_14_n180# 0.00354f
+C77 inverter_0/in and2_0/Gi 0.01375f
+C78 CLA4_flat_1/a_93_n179# CLA4_flat_1/a_34_n179# 0
+C79 CLA4_flat_1/a_103_n383# CLA4_flat_1/a_167_n382# 0.03398f
+C80 CLA4_flat_0/a_n4_n181# CLA4_flat_0/a_14_n180# 0.12216f
+C81 CLA4_flat_0/a_131_n283# CLA4_flat_0/a_221_n356# 0.00796f
+C82 CLA4_flat_0/a_2_21# CLA4_flat_0/a_14_n498# 0.05413f
+C83 CLA4_flat_1/a_326_n495# gnd 0.31172f
+C84 CLA4_flat_0/a_109_n318# CLA4_flat_0/a_110_n383# 0.06355f
+C85 CLA4_flat_0/B1 gnd 0.07462f
+C86 CLA4_flat_0/a_n8_n82#  vdd 0.06365f
+C87  vdd CLA4_flat_1/a_14_n285# 0.12769f
+C88 CLA4_flat_1/a_200_n285# CLA4_flat_1/a_14_n285# 0.0157f
+C89 CLA4_flat_1/a_185_n173# CLA4_flat_1/a_200_n180# 0.07047f
+C90  vdd CLA4_flat_1/a_178_n278# 0.0673f
+C91 CLA4_flat_1/a_n8_n278# CLA4_flat_1/a_56_n277# 0.03398f
+C92  vdd CLA4_flat_1/a_317_n283# 0.09465f
+C93 CLA4_flat_1/a_200_n285# CLA4_flat_1/a_178_n278# 0.0096f
+C94 CLA4_flat_0/A2 CLA4_flat_0/a_14_n180# 0.01434f
+C95 CLA4_flat_0/A0 CLA4_flat_0/a_2_21# 0.15761f
+C96 CLA4_flat_0/a_n4_n181# CLA4_flat_0/a_n1_n356# 0.00295f
+C97 and2_0/B CLA4_flat_1/a_n4_n181# 0.02885f
+C98 gnd CLA4_flat_1/a_14_n498# 0.08648f
+C99  vdd CLA4_flat_0/a_221_n356# 0.18648f
+C100 CLA4_flat_1/a_n1_n146#  vdd 0.25313f
+C101 CLA4_flat_0/B2 CLA4_flat_0/A2 0.05583f
+C102 CLA4_flat_1/a_n8_n278# gnd 0.07527f
+C103 CLA4_flat_0/a_131_n283# CLA4_flat_0/a_14_n285# 0.00234f
+C104 CLA4_flat_1/A2 CLA4_flat_1/a_14_n180# 0.01434f
+C105 CLA4_flat_1/a_n1_n82# gnd 0
+C106 CLA4_flat_1/A0 CLA4_flat_1/a_2_21# 0.15761f
+C107 CLA4_flat_0/a_110_n356# CLA4_flat_0/a_103_n383# 0.17977f
+C108 CLA4_flat_0/a_n1_n174# CLA4_flat_0/a_n4_n181# 0
+C109 CLA4_flat_0/a_178_n173# CLA4_flat_0/a_200_n180# 0.008f
+C110  vdd CLA4_flat_1/a_386_n497# 0.07265f
+C111 CLA4_flat_1/a_110_n495# CLA4_flat_1/a_14_n180# 0.18954f
+C112 CLA4_flat_1/a_62_n497# CLA4_flat_1/S0 0.03439f
+C113 CLA4_flat_0/a_131_n283# gnd 0.11504f
+C114 CLA4_flat_1/A3 CLA4_flat_1/a_200_n180# 0.34247f
+C115 CLA4_flat_1/a_149_n82# CLA4_flat_1/A2 0
+C116 CLA4_flat_1/a_170_n497# gnd 0.03459f
+C117 CLA4_flat_1/a_278_n497# CLA4_flat_1/S2 0.03439f
+C118 CLA4_flat_0/a_93_n179# gnd 0.01373f
+C119 CLA4_flat_0/a_109_n318# CLA4_flat_0/a_110_n356# 0.02001f
+C120 CLA4_flat_0/a_14_n285#  vdd 0.12769f
+C121 CLA4_flat_1/a_56_n382# CLA4_flat_1/S1 0.09458f
+C122  vdd CLA4_flat_1/a_91_21# 0.02007f
+C123 CLA4_flat_0/a_386_n497# gnd 0.03459f
+C124 CLA4_flat_0/B0 CLA4_flat_0/a_n1_n82# 0
+C125  vdd CLA4_flat_1/a_56_n277# 0.04929f
+C126 CLA4_flat_1/a_109_n318# CLA4_flat_1/a_242_n277# 0.04885f
+C127 CLA4_flat_0/a_131_n283# CLA4_flat_0/a_109_n318# 0.06466f
+C128 CLA4_flat_0/A0 CLA4_flat_0/a_n8_n82# 0.02148f
+C129 CLA4_flat_0/Cin CLA4_flat_0/a_221_n356# 0.00262f
+C130 CLA4_flat_1/a_286_n284# CLA4_flat_1/a_109_n318# 0
+C131 CLA4_flat_0/a_93_n179# CLA4_flat_0/a_109_n318# 0.00533f
+C132  vdd gnd 0.01887f
+C133  vdd CLA4_flat_0/a_103_n383# 0.06713f
+C134 CLA4_flat_0/a_142_n82# CLA4_flat_0/a_34_n311# 0.0052f
+C135 CLA4_flat_1/a_200_n285# gnd 0.16739f
+C136 CLA4_flat_1/a_34_n311# CLA4_flat_1/a_n8_n278# 0.01321f
+C137 CLA4_flat_0/a_100_n179# CLA4_flat_0/a_14_n180# 0
+C138 CLA4_flat_0/a_185_n173# CLA4_flat_0/a_34_n311# 0
+C139 CLA4_flat_0/B1 CLA4_flat_0/a_91_21# 0.03511f
+C140 and2_0/n1 gnd 0
+C141 gnd CLA4_flat_0/a_n8_n383# 0.07563f
+C142 CLA4_flat_0/a_149_n82# CLA4_flat_0/a_142_n82# 0
+C143 CLA4_flat_0/a_n1_n146# CLA4_flat_0/a_n4_n181# 0.00287f
+C144 CLA4_flat_1/a_278_n382# CLA4_flat_1/a_200_n180# 0.02998f
+C145 CLA4_flat_1/a_332_n356# CLA4_flat_1/a_14_n285# 0.00404f
+C146  vdd CLA4_flat_1/a_218_n495# 0.04432f
+C147 CLA4_flat_0/a_109_n318#  vdd 0.13304f
+C148 CLA4_flat_0/a_279_n179# CLA4_flat_0/a_200_n285# 0.00535f
+C149 CLA4_flat_0/A3  vdd 0.06882f
+C150 CLA4_flat_0/a_14_n285# CLA4_flat_0/a_218_n495# 0.18954f
+C151 CLA4_flat_1/a_n8_n174# CLA4_flat_1/a_34_n179# 0.03429f
+C152 CLA4_flat_1/a_332_n356# CLA4_flat_1/a_317_n283# 0.01807f
+C153 CLA4_flat_0/a_56_n277# CLA4_flat_0/a_221_n356# 0.00295f
+C154 CLA4_flat_0/a_178_n278# gnd 0.07527f
+C155 CLA4_flat_1/B1 CLA4_flat_1/a_91_21# 0.03511f
+C156 gnd CLA4_flat_1/Cout 0.01477f
+C157 CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_103_n383# 0.01321f
+C158 CLA4_flat_1/a_2_n495# gnd 0.31172f
+C159 CLA4_flat_0/S3 CLA4_flat_0/a_200_n180# 0.39679f
+C160 CLA4_flat_0/Cin CLA4_flat_0/a_14_n285# 0.00609f
+C161 CLA4_flat_0/a_218_n495# gnd 0.31172f
+C162 CLA4_flat_1/a_185_n146# CLA4_flat_1/a_178_n173# 0.17977f
+C163 CLA4_flat_1/a_109_n318# CLA4_flat_1/a_14_n180# 0.01088f
+C164 CLA4_flat_0/a_14_n498# gnd 0.08648f
+C165 CLA4_flat_1/B1 gnd 0.07462f
+C166 CLA4_flat_1/a_224_n82# CLA4_flat_1/A3 0
+C167 CLA4_flat_0/B0 CLA4_flat_0/A1 0.01735f
+C168 CLA4_flat_0/B3 CLA4_flat_0/a_200_n180# 0.08829f
+C169 CLA4_flat_0/Cin gnd 0.41316f
+C170 CLA4_flat_0/Cin CLA4_flat_0/a_103_n383# 0.02961f
+C171 CLA4_flat_0/a_14_n285# CLA4_flat_0/a_317_n283# 0.01786f
+C172 and2_0/Gi CLA4_flat_1/a_214_n383# 0.02953f
+C173 inverter_0/in and2_0/B 0.03242f
+C174  vdd CLA4_flat_0/a_56_n382# 0.39131f
+C175 CLA4_flat_1/a_34_n311#  vdd 0.09256f
+C176 and2_0/Gi CLA4_flat_1/a_332_n383# 0
+C177 CLA4_flat_0/a_200_n180# CLA4_flat_0/a_220_n206# 0.01085f
+C178 CLA4_flat_1/a_100_n179# gnd 0
+C179 gnd and2_0/out 0.01462f
+C180 CLA4_flat_0/a_14_n285# CLA4_flat_0/a_278_n382# 0.00328f
+C181 CLA4_flat_1/A0 CLA4_flat_1/a_n8_n82# 0.02148f
+C182 CLA4_flat_0/S1 CLA4_flat_0/a_14_n180# 0.39963f
+C183 CLA4_flat_0/a_56_n277# CLA4_flat_0/a_14_n285# 0.02191f
+C184 CLA4_flat_0/A0 gnd 0.00547f
+C185 CLA4_flat_0/a_242_n277#  vdd 0.0528f
+C186 CLA4_flat_1/a_n1_n356# CLA4_flat_1/a_n4_n181# 0.00295f
+C187 CLA4_flat_0/Cin CLA4_flat_0/a_109_n318# 0.01258f
+C188 CLA4_flat_0/a_178_n278# CLA4_flat_0/a_185_n278# 0.09803f
+C189 gnd CLA4_flat_0/a_317_n283# 0.21296f
+C190 CLA4_flat_0/a_n8_n383# CLA4_flat_0/a_56_n382# 0.03406f
+C191  vdd CLA4_flat_1/a_62_n497# 0.08296f
+C192 CLA4_flat_0/a_178_n173#  vdd 0.06713f
+C193 CLA4_flat_1/a_185_n146# CLA4_flat_1/a_200_n180# 0.00796f
+C194 CLA4_flat_1/a_224_n82# CLA4_flat_1/a_217_n82# 0
+C195 CLA4_flat_0/a_278_n382# gnd 0.01874f
+C196 CLA4_flat_0/a_278_n497#  vdd 0.08296f
+C197 CLA4_flat_1/B0 CLA4_flat_1/A1 0.01735f
+C198 CLA4_flat_1/a_220_n312# CLA4_flat_1/a_178_n278# 0.01321f
+C199 and2_0/Gi CLA4_flat_1/a_109_n318# 0.01258f
+C200 CLA4_flat_0/a_56_n277# gnd 0.14739f
+C201 CLA4_flat_1/S1 CLA4_flat_1/a_14_n180# 0.39963f
+C202 CLA4_flat_0/a_91_21#  vdd 0.02007f
+C203 gnd CLA4_flat_1/a_2_21# 0.30137f
+C204 CLA4_flat_1/a_110_n383# gnd 0.01384f
+C205 CLA4_flat_0/a_n8_n174# gnd 0.0753f
+C206 CLA4_flat_0/a_n4_n286# CLA4_flat_0/a_110_n356# 0.00295f
+C207 CLA4_flat_0/a_62_n497# gnd 0.03459f
+C208 and2_0/B and2_0/Gi 0.04234f
+C209 CLA4_flat_0/a_178_n278# CLA4_flat_0/a_242_n277# 0.03404f
+C210 CLA4_flat_1/S3 CLA4_flat_1/a_200_n180# 0.39679f
+C211 CLA4_flat_0/a_14_n498# CLA4_flat_0/a_56_n382# 0.01151f
+C212 CLA4_flat_0/a_131_n283# CLA4_flat_0/a_n4_n286# 0.02828f
+C213 CLA4_flat_0/a_185_n251# CLA4_flat_0/a_220_n312# 0.00295f
+C214 CLA4_flat_0/Cin CLA4_flat_0/a_56_n382# 0.03123f
+C215 CLA4_flat_1/a_278_n382# CLA4_flat_1/a_326_n495# 0.02888f
+C216 CLA4_flat_0/a_185_n146# CLA4_flat_0/a_178_n173# 0.17977f
+C217 and2_0/Gi CLA4_flat_1/a_167_n382# 0.01288f
+C218 CLA4_flat_1/a_100_n284# CLA4_flat_1/a_14_n285# 0
+C219 and2_0/Gi CLA4_flat_1/a_221_n383# 0
+C220 CLA4_flat_0/a_14_n285# CLA4_flat_0/a_34_n311# 0
+C221 CLA4_flat_0/S1 CLA4_flat_0/a_170_n497# 0.03439f
+C222 CLA4_flat_1/a_269_21# CLA4_flat_1/a_200_n180# 0.04844f
+C223 CLA4_flat_1/B3 CLA4_flat_1/a_200_n180# 0.08829f
+C224 CLA4_flat_1/B0 CLA4_flat_1/a_14_n498# 0.0826f
+C225 CLA4_flat_0/a_242_n277# CLA4_flat_0/Cin 0.01989f
+C226 CLA4_flat_0/a_n1_n174# CLA4_flat_0/a_14_n180# 0.06345f
+C227 CLA4_flat_1/a_131_n283# CLA4_flat_1/a_14_n285# 0.00234f
+C228 CLA4_flat_0/A2 CLA4_flat_0/a_180_21# 0.15904f
+C229 CLA4_flat_0/a_286_n179# CLA4_flat_0/a_14_n285# 0
+C230 CLA4_flat_0/a_279_n179# CLA4_flat_0/a_200_n180# 0.01504f
+C231 CLA4_flat_1/a_56_n382# CLA4_flat_1/S0 0
+C232  vdd CLA4_flat_1/a_221_n356# 0.18648f
+C233  vdd CLA4_flat_1/a_325_n383# 0.06665f
+C234 CLA4_flat_0/S3 CLA4_flat_0/a_386_n497# 0.03439f
+C235 CLA4_flat_0/a_n4_n286#  vdd 0.15657f
+C236 CLA4_flat_0/a_34_n311# gnd 0.70069f
+C237 gnd CLA4_flat_1/a_142_n82# 0.01373f
+C238 CLA4_flat_0/a_14_n285# CLA4_flat_0/a_325_n383# 0.00205f
+C239 CLA4_flat_1/a_93_n179# CLA4_flat_1/a_14_n498# 0.0103f
+C240 CLA4_flat_0/a_110_n495#  vdd 0.04432f
+C241 CLA4_flat_1/a_n1_n82# CLA4_flat_1/B0 0
+C242 CLA4_flat_0/a_286_n179# gnd 0
+C243 CLA4_flat_0/a_56_n277# CLA4_flat_0/a_56_n382# 0.05254f
+C244 CLA4_flat_1/a_167_n382# CLA4_flat_1/S2 0.0948f
+C245  vdd CLA4_flat_1/A3 0.06882f
+C246 CLA4_flat_0/a_149_n82# gnd 0
+C247 CLA4_flat_0/S3  vdd 0.07913f
+C248 CLA4_flat_0/a_242_n277# CLA4_flat_0/a_278_n382# 0.20082f
+C249 CLA4_flat_1/a_220_n312# gnd 0.24121f
+C250 CLA4_flat_0/a_109_n318# CLA4_flat_0/a_34_n311# 0.22336f
+C251 CLA4_flat_0/a_325_n383# gnd 0.07563f
+C252 CLA4_flat_0/a_62_n497# CLA4_flat_0/a_56_n382# 0
+C253 CLA4_flat_1/a_n8_n174# CLA4_flat_1/a_n4_n286# 0.03414f
+C254 CLA4_flat_1/a_325_n383# CLA4_flat_1/Cout 0.03398f
+C255 CLA4_flat_0/a_178_n278# CLA4_flat_0/a_n4_n286# 0.0314f
+C256 CLA4_flat_0/B3  vdd 0.40417f
+C257 and2_0/Gi CLA4_flat_1/a_n1_n383# 0
+C258 CLA4_flat_0/a_220_n206#  vdd 0.05128f
+C259 CLA4_flat_1/a_14_n498# CLA4_flat_1/a_n4_n181# 0.08218f
+C260  vdd CLA4_flat_1/a_217_n82# 0.05955f
+C261 CLA4_flat_1/a_110_n495# CLA4_flat_1/S1 0.06022f
+C262  vdd CLA4_flat_1/B0 0.5129f
+C263 CLA4_flat_0/a_n1_n146# CLA4_flat_0/a_14_n180# 0.0082f
+C264 CLA4_flat_0/a_n4_n286# CLA4_flat_0/a_14_n498# 0.0117f
+C265 CLA4_flat_0/a_n1_n251#  vdd 0.18648f
+C266 CLA4_flat_1/a_56_n382# CLA4_flat_1/a_14_n498# 0.01151f
+C267 CLA4_flat_1/a_100_n284# gnd 0
+C268 CLA4_flat_1/a_317_n283# CLA4_flat_1/a_14_n285# 0.01786f
+C269  vdd CLA4_flat_1/a_103_n383# 0.06713f
+C270 CLA4_flat_0/Cin CLA4_flat_0/a_n4_n286# 0.00468f
+C271  vdd CLA4_flat_1/a_278_n382# 0.45853f
+C272 CLA4_flat_1/a_279_n284# CLA4_flat_1/a_242_n277# 0.00215f
+C273 CLA4_flat_0/a_142_n82# gnd 0.01373f
+C274 gnd CLA4_flat_1/a_n8_n82# 0.01362f
+C275 CLA4_flat_0/a_2_21# gnd 0.30137f
+C276 CLA4_flat_1/a_93_n179#  vdd 0.05955f
+C277 CLA4_flat_1/B2 CLA4_flat_1/A2 0.05583f
+C278 CLA4_flat_1/A0 gnd 0.00547f
+C279 CLA4_flat_1/a_34_n311# CLA4_flat_1/a_142_n82# 0.0052f
+C280 CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_14_n180# 0.00713f
+C281 CLA4_flat_1/a_279_n284# CLA4_flat_1/a_286_n284# 0
+C282 CLA4_flat_1/a_326_n495# CLA4_flat_1/S3 0.06022f
+C283 CLA4_flat_1/a_131_n283# gnd 0.11504f
+C284 CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_n1_n278# 0
+C285 CLA4_flat_0/a_185_n173# gnd 0.01384f
+C286 CLA4_flat_1/a_n8_n383# gnd 0.07563f
+C287 CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_185_n278# 0
+C288 CLA4_flat_1/a_n1_n174# gnd 0.01384f
+C289 CLA4_flat_0/a_178_n173# CLA4_flat_0/a_34_n311# 0.02953f
+C290 CLA4_flat_0/a_185_n146# CLA4_flat_0/a_220_n206# 0.00295f
+C291 CLA4_flat_1/a_220_n206# CLA4_flat_1/a_178_n173# 0.01321f
+C292 CLA4_flat_1/a_167_n382# CLA4_flat_1/a_214_n383# 0
+C293 CLA4_flat_0/a_56_n277# CLA4_flat_0/a_n4_n286# 0.04043f
+C294 CLA4_flat_0/a_200_n285# CLA4_flat_0/a_220_n312# 0.07309f
+C295 CLA4_flat_1/a_221_n383# CLA4_flat_1/a_214_n383# 0.09803f
+C296 CLA4_flat_1/a_332_n356# CLA4_flat_1/a_325_n383# 0.17977f
+C297 CLA4_flat_0/a_131_n283# CLA4_flat_0/a_221_n383# 0.05032f
+C298 CLA4_flat_0/a_242_n277# CLA4_flat_0/a_325_n383# 0.01321f
+C299 CLA4_flat_0/a_n8_n174# CLA4_flat_0/a_n4_n286# 0.03414f
+C300 and2_0/Gi CLA4_flat_1/a_n1_n356# 0.00262f
+C301 CLA4_flat_0/A1 CLA4_flat_0/a_14_n180# 0.35867f
+C302 CLA4_flat_0/a_269_21# CLA4_flat_0/a_200_n180# 0.04844f
+C303 CLA4_flat_0/S3 CLA4_flat_0/a_278_n382# 0.12313f
+C304 CLA4_flat_0/a_217_n82#  vdd 0.05955f
+C305  vdd CLA4_flat_1/a_n4_n181# 0.18805f
+C306 CLA4_flat_1/a_n4_n286# and2_0/Gi 0.00468f
+C307 CLA4_flat_0/B1 CLA4_flat_0/A2 0.00678f
+C308 CLA4_flat_1/a_56_n277# CLA4_flat_1/a_14_n285# 0.02191f
+C309 CLA4_flat_0/a_279_n179#  vdd 0.05955f
+C310  vdd CLA4_flat_1/a_56_n382# 0.39128f
+C311 CLA4_flat_0/Cin CLA4_flat_0/a_332_n383# 0
+C312 CLA4_flat_0/a_n8_n82# gnd 0.01362f
+C313 gnd CLA4_flat_1/a_14_n285# 0.29344f
+C314 CLA4_flat_1/A1 CLA4_flat_1/a_14_n180# 0.35867f
+C315 CLA4_flat_1/a_220_n206# CLA4_flat_1/a_200_n180# 0.01085f
+C316 CLA4_flat_1/a_185_n146#  vdd 0.18648f
+C317 CLA4_flat_1/a_178_n278# gnd 0.07527f
+C318 CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_n1_n251# 0.00262f
+C319 CLA4_flat_1/a_34_n311# CLA4_flat_1/a_131_n283# 0.03631f
+C320 CLA4_flat_1/a_93_n179# CLA4_flat_1/a_100_n179# 0
+C321 CLA4_flat_1/a_317_n283# gnd 0.21296f
+C322 CLA4_flat_0/a_332_n383# CLA4_flat_0/a_317_n283# 0.0637f
+C323 CLA4_flat_0/a_n4_n286# CLA4_flat_0/a_34_n311# 0.02472f
+C324 CLA4_flat_1/a_218_n495# CLA4_flat_1/a_14_n285# 0.18954f
+C325 CLA4_flat_1/B0 CLA4_flat_1/a_2_21# 0.03511f
+C326 CLA4_flat_0/B2 CLA4_flat_0/a_180_21# 0.03511f
+C327 CLA4_flat_0/a_200_n285# CLA4_flat_0/a_185_n251# 0.00796f
+C328 CLA4_flat_0/B0  vdd 0.5129f
+C329  vdd CLA4_flat_1/S3 0.07913f
+C330 and2_0/Gi CLA4_flat_1/S0 0.08727f
+C331 CLA4_flat_1/a_103_n383# CLA4_flat_1/a_110_n383# 0.09803f
+C332 CLA4_flat_0/a_185_n173# CLA4_flat_0/a_178_n173# 0.09803f
+C333 CLA4_flat_0/a_131_n283# CLA4_flat_0/a_214_n383# 0.00847f
+C334 CLA4_flat_1/a_386_n497# gnd 0.03459f
+C335 CLA4_flat_0/a_n4_n181#  vdd 0.17619f
+C336  vdd CLA4_flat_1/a_269_21# 0.02007f
+C337  vdd CLA4_flat_1/B3 0.40417f
+C338 CLA4_flat_1/a_14_n498# CLA4_flat_1/a_14_n180# 0.05014f
+C339 CLA4_flat_1/a_286_n179# CLA4_flat_1/a_14_n285# 0
+C340  vdd CLA4_flat_1/a_242_n277# 0.0528f
+C341 CLA4_flat_1/a_279_n179# CLA4_flat_1/a_200_n180# 0.01504f
+C342 CLA4_flat_0/S2  vdd 0.07929f
+C343 CLA4_flat_1/a_200_n285# CLA4_flat_1/a_242_n277# 0.0182f
+C344 CLA4_flat_1/a_n8_n278# CLA4_flat_1/a_n1_n278# 0.09803f
+C345 CLA4_flat_1/a_286_n284# CLA4_flat_1/a_200_n285# 0
+C346 CLA4_flat_0/Cin CLA4_flat_0/a_221_n383# 0
+C347 CLA4_flat_0/a_n4_n181# CLA4_flat_0/a_n8_n383# 0.01321f
+C348 CLA4_flat_0/a_14_n285# gnd 0.29344f
+C349 gnd CLA4_flat_1/a_91_21# 0.30137f
+C350  vdd CLA4_flat_0/a_214_n383# 0.06713f
+C351 CLA4_flat_1/a_n8_n174#  vdd 0.08077f
+C352 CLA4_flat_1/a_34_n311# CLA4_flat_1/a_14_n285# 0
+C353 CLA4_flat_1/a_56_n277# gnd 0.14739f
+C354 CLA4_flat_0/A2  vdd 0.0684f
+C355 CLA4_flat_1/a_67_n82# CLA4_flat_1/a_34_n179# 0.00508f
+C356 CLA4_flat_0/a_200_n285# CLA4_flat_0/a_279_n284# 0.03094f
+C357 CLA4_flat_0/S0 CLA4_flat_0/a_2_n495# 0.06022f
+C358 CLA4_flat_0/B0 CLA4_flat_0/a_14_n498# 0.0826f
+C359 CLA4_flat_0/a_100_n284# CLA4_flat_0/a_14_n285# 0
+C360 CLA4_flat_0/a_n1_n251# CLA4_flat_0/a_34_n311# 0.00295f
+C361 CLA4_flat_1/A2 CLA4_flat_1/a_180_21# 0.15904f
+C362 gnd CLA4_flat_0/a_103_n383# 0.07563f
+C363 CLA4_flat_1/a_74_n82# gnd 0
+C364 CLA4_flat_0/a_220_n312# CLA4_flat_0/a_200_n180# 0.00827f
+C365 CLA4_flat_0/a_109_n318# CLA4_flat_0/a_14_n285# 0.10531f
+C366 CLA4_flat_0/a_n1_n146# CLA4_flat_0/a_34_n179# 0.00319f
+C367 CLA4_flat_0/A3 CLA4_flat_0/a_14_n285# 0.01402f
+C368 CLA4_flat_1/a_221_n356# CLA4_flat_1/a_131_n283# 0.00796f
+C369 CLA4_flat_0/a_200_n180# CLA4_flat_0/a_326_n495# 0.19004f
+C370 and2_0/Gi CLA4_flat_1/a_14_n498# 0.23496f
+C371 CLA4_flat_1/a_110_n356# CLA4_flat_1/a_103_n383# 0.17977f
+C372 CLA4_flat_0/S2 CLA4_flat_0/a_218_n495# 0.06022f
+C373 CLA4_flat_0/a_n4_n181# CLA4_flat_0/a_14_n498# 0.08218f
+C374 CLA4_flat_0/a_100_n284# gnd 0
+C375 CLA4_flat_0/a_131_n283# CLA4_flat_0/a_167_n382# 0.03285f
+C376 CLA4_flat_1/a_218_n495# gnd 0.31172f
+C377 CLA4_flat_0/Cin CLA4_flat_0/a_n4_n181# 0.01283f
+C378 CLA4_flat_0/a_109_n318# CLA4_flat_0/a_103_n383# 0.01652f
+C379 CLA4_flat_0/B0 CLA4_flat_0/A0 0.04284f
+C380 CLA4_flat_0/a_109_n318# gnd 0.22217f
+C381 CLA4_flat_0/A3 gnd 0.07444f
+C382 CLA4_flat_0/a_269_21#  vdd 0.02007f
+C383  vdd CLA4_flat_1/a_14_n180# 0.14256f
+C384 inverter_0/in  vdd 0.02361f
+C385 CLA4_flat_0/a_325_n383# CLA4_flat_0/a_332_n383# 0.09803f
+C386 CLA4_flat_1/a_109_n318# CLA4_flat_1/a_93_n284# 0.01504f
+C387 CLA4_flat_1/a_n1_n251# CLA4_flat_1/a_n8_n278# 0.17977f
+C388 CLA4_flat_0/A0 CLA4_flat_0/a_n4_n181# 0.00117f
+C389 CLA4_flat_0/Cin CLA4_flat_0/a_214_n383# 0.02953f
+C390 CLA4_flat_1/a_185_n278# CLA4_flat_1/a_200_n285# 0.04916f
+C391 CLA4_flat_0/a_93_n179# CLA4_flat_0/a_100_n179# 0
+C392  vdd CLA4_flat_0/a_167_n382# 0.378f
+C393 gnd CLA4_flat_0/a_185_n278# 0.01384f
+C394 CLA4_flat_1/a_286_n179# gnd 0
+C395 CLA4_flat_1/a_34_n311# CLA4_flat_1/a_56_n277# 0.00511f
+C396 CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_109_n318# 0.0169f
+C397 CLA4_flat_1/B0 CLA4_flat_1/a_n8_n82# 0.01552f
+C398 CLA4_flat_1/B0 CLA4_flat_1/A0 0.04284f
+C399 CLA4_flat_0/B1 CLA4_flat_0/a_14_n180# 0.1273f
+C400 CLA4_flat_0/a_242_n277# CLA4_flat_0/a_14_n285# 0.00479f
+C401 gnd CLA4_flat_0/a_56_n382# 0.01712f
+C402 CLA4_flat_1/a_34_n311# gnd 0.70069f
+C403 CLA4_flat_0/a_n8_n174# CLA4_flat_0/a_n4_n181# 0.09527f
+C404  vdd CLA4_flat_1/a_278_n497# 0.08296f
+C405 CLA4_flat_1/a_325_n383# CLA4_flat_1/a_14_n285# 0.00205f
+C406 CLA4_flat_0/a_279_n179# CLA4_flat_0/a_286_n179# 0
+C407 CLA4_flat_1/a_332_n356# CLA4_flat_1/a_242_n277# 0.00295f
+C408 CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_34_n179# 0.01164f
+C409  vdd and2_0/Gi 0.69117f
+C410 CLA4_flat_0/a_278_n382# CLA4_flat_0/a_214_n383# 0.03398f
+C411 CLA4_flat_0/A1 CLA4_flat_0/a_74_n82# 0
+C412 CLA4_flat_1/a_325_n383# CLA4_flat_1/a_317_n283# 0.01777f
+C413 CLA4_flat_0/a_242_n277# gnd 0.27959f
+C414 CLA4_flat_0/a_56_n277# CLA4_flat_0/a_214_n383# 0.03415f
+C415 CLA4_flat_1/A3 CLA4_flat_1/a_14_n285# 0.01402f
+C416 CLA4_flat_1/B1 CLA4_flat_1/a_14_n180# 0.1273f
+C417 CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_167_n382# 0.00298f
+C418 CLA4_flat_1/a_62_n497# gnd 0.03459f
+C419 CLA4_flat_0/a_178_n173# gnd 0.07527f
+C420 CLA4_flat_0/a_218_n495# CLA4_flat_0/a_167_n382# 0.03078f
+C421 CLA4_flat_0/a_278_n497# gnd 0.03459f
+C422 CLA4_flat_0/a_93_n284# CLA4_flat_0/a_131_n283# 0.0052f
+C423  vdd CLA4_flat_1/a_n1_n251# 0.18648f
+C424 CLA4_flat_1/a_100_n179# CLA4_flat_1/a_14_n180# 0
+C425 CLA4_flat_0/a_91_21# gnd 0.30137f
+C426 CLA4_flat_0/a_242_n277# CLA4_flat_0/a_109_n318# 0.04885f
+C427 CLA4_flat_0/Cin CLA4_flat_0/a_167_n382# 0.01288f
+C428 CLA4_flat_1/a_279_n284# CLA4_flat_1/a_109_n318# 0.01504f
+C429  vdd CLA4_flat_1/S2 0.07929f
+C430 CLA4_flat_1/a_220_n206#  vdd 0.05128f
+C431 and2_0/Gi CLA4_flat_1/a_2_n495# 0.02474f
+C432 CLA4_flat_0/a_67_n82# CLA4_flat_0/a_34_n179# 0.00508f
+C433 CLA4_flat_1/a_185_n173# gnd 0.01384f
+C434 CLA4_flat_1/a_n8_n82# CLA4_flat_1/a_n4_n181# 0.00517f
+C435 CLA4_flat_1/A0 CLA4_flat_1/a_n4_n181# 0.00117f
+C436 CLA4_flat_0/A1 CLA4_flat_0/a_67_n82# 0.05179f
+C437 CLA4_flat_0/a_93_n179# CLA4_flat_0/a_14_n180# 0.01507f
+C438 CLA4_flat_0/a_n1_n278# CLA4_flat_0/a_14_n285# 0.08298f
+C439 CLA4_flat_0/a_93_n284#  vdd 0.05955f
+C440  vdd CLA4_flat_1/A2 0.0684f
+C441 CLA4_flat_1/a_n8_n383# CLA4_flat_1/a_n4_n181# 0.01321f
+C442 gnd CLA4_flat_0/a_286_n284# 0
+C443 CLA4_flat_0/a_n8_n383# CLA4_flat_0/a_n1_n383# 0.09803f
+C444 CLA4_flat_0/a_74_n82# CLA4_flat_0/a_67_n82# 0
+C445 CLA4_flat_0/a_n4_n286# CLA4_flat_0/a_14_n285# 0.03784f
+C446 CLA4_flat_1/a_278_n382# CLA4_flat_1/a_14_n285# 0.00328f
+C447  vdd CLA4_flat_1/a_110_n495# 0.04432f
+C448 CLA4_flat_1/a_221_n356# CLA4_flat_1/a_56_n277# 0.00295f
+C449 CLA4_flat_0/a_220_n312#  vdd 0.04708f
+C450 CLA4_flat_0/S1  vdd 0.07929f
+C451 CLA4_flat_1/a_n1_n174# CLA4_flat_1/a_n4_n181# 0
+C452 CLA4_flat_1/a_178_n173# CLA4_flat_1/a_200_n180# 0.008f
+C453 CLA4_flat_0/a_326_n495#  vdd 0.04432f
+C454 CLA4_flat_1/a_n8_n383# CLA4_flat_1/a_56_n382# 0.03406f
+C455 CLA4_flat_1/a_220_n312# CLA4_flat_1/a_242_n277# 0.05836f
+C456 CLA4_flat_0/a_n1_n278# gnd 0.01384f
+C457 CLA4_flat_0/a_56_n277# CLA4_flat_0/a_167_n382# 0.02101f
+C458 and2_0/Gi and2_0/out 0.00508f
+C459 CLA4_flat_0/a_14_n180#  vdd 0.14256f
+C460 CLA4_flat_1/a_325_n383# gnd 0.07563f
+C461 CLA4_flat_0/a_n4_n286# CLA4_flat_0/a_103_n383# 0.01321f
+C462 CLA4_flat_0/a_109_n318# CLA4_flat_0/a_286_n284# 0
+C463 CLA4_flat_0/a_n4_n286# gnd 0.14842f
+C464 CLA4_flat_0/B2  vdd 0.50735f
+C465 CLA4_flat_0/a_110_n495# gnd 0.31172f
+C466 CLA4_flat_0/A2 CLA4_flat_0/a_149_n82# 0
+C467  vdd CLA4_flat_1/a_279_n179# 0.05955f
+C468 CLA4_flat_0/B0 CLA4_flat_0/a_2_21# 0.03511f
+C469 CLA4_flat_1/A3 gnd 0.07444f
+C470 CLA4_flat_1/B2 CLA4_flat_1/a_180_21# 0.03511f
+C471 CLA4_flat_0/a_14_n498# CLA4_flat_0/a_n1_n383# 0.07699f
+C472 CLA4_flat_0/a_178_n278# CLA4_flat_0/a_220_n312# 0.01321f
+C473 CLA4_flat_1/a_279_n179# CLA4_flat_1/a_200_n285# 0.00535f
+C474 CLA4_flat_0/S3 gnd 0.02712f
+C475 CLA4_flat_0/B3 CLA4_flat_0/a_14_n285# 0.06125f
+C476 CLA4_flat_0/Cin CLA4_flat_0/a_n1_n383# 0
+C477 CLA4_flat_1/a_278_n382# CLA4_flat_1/a_386_n497# 0.00101f
+C478 CLA4_flat_0/a_n4_n286# CLA4_flat_0/a_109_n318# 0.0169f
+C479 and2_0/Gi CLA4_flat_1/a_110_n383# 0
+C480  vdd CLA4_flat_0/a_n1_n356# 0.18648f
+C481 and2_0/Gi CLA4_flat_1/a_332_n356# 0.00262f
+C482 CLA4_flat_0/a_14_n285# CLA4_flat_0/a_220_n206# 0.00351f
+C483 CLA4_flat_1/a_34_n311# CLA4_flat_1/a_185_n173# 0
+C484 CLA4_flat_1/a_14_n180# CLA4_flat_1/a_142_n82# 0
+C485 CLA4_flat_1/a_14_n498# CLA4_flat_1/a_34_n179# 0
+C486 CLA4_flat_1/B1 CLA4_flat_1/A2 0.00678f
+C487 CLA4_flat_0/B3 gnd 0.16928f
+C488 CLA4_flat_0/a_n1_n251# CLA4_flat_0/a_14_n285# 0.00796f
+C489 CLA4_flat_0/a_200_n285# CLA4_flat_0/a_200_n180# 0.05935f
+C490 CLA4_flat_0/a_185_n251#  vdd 0.18648f
+C491  vdd CLA4_flat_1/a_214_n383# 0.06713f
+C492 CLA4_flat_0/a_n1_n356# CLA4_flat_0/a_n8_n383# 0.17977f
+C493 CLA4_flat_0/a_220_n206# gnd 0.21177f
+C494 CLA4_flat_0/a_n4_n286# CLA4_flat_0/a_185_n278# 0
+C495 gnd CLA4_flat_1/a_217_n82# 0.01373f
+C496 CLA4_flat_0/a_14_n498# CLA4_flat_0/a_14_n180# 0.05014f
+C497 CLA4_flat_1/A1 CLA4_flat_1/a_67_n82# 0.05179f
+C498 CLA4_flat_0/a_14_n285# CLA4_flat_0/a_332_n383# 0.00161f
+C499 CLA4_flat_1/a_149_n82# CLA4_flat_1/a_142_n82# 0
+C500 CLA4_flat_1/a_n1_n146# CLA4_flat_1/a_n4_n181# 0.00287f
+C501 CLA4_flat_0/a_170_n497#  vdd 0.08296f
+C502 CLA4_flat_1/B0 gnd 0.11566f
+C503 CLA4_flat_0/A2 CLA4_flat_0/a_142_n82# 0.04381f
+C504 CLA4_flat_1/a_103_n383# gnd 0.07563f
+C505 CLA4_flat_0/B3 CLA4_flat_0/A3 0.03495f
+C506 CLA4_flat_1/a_278_n382# gnd 0.01874f
+C507 CLA4_flat_0/a_224_n82# gnd 0
+C508 CLA4_flat_1/a_93_n179# gnd 0.01373f
+C509 CLA4_flat_0/a_332_n383# gnd 0.01384f
+C510 CLA4_flat_0/a_110_n495# CLA4_flat_0/a_56_n382# 0.03078f
+C511 CLA4_flat_1/a_n8_n174# CLA4_flat_1/a_n1_n174# 0.09814f
+C512 CLA4_flat_0/B0 CLA4_flat_0/a_n8_n82# 0.01552f
+C513 CLA4_flat_0/B1 CLA4_flat_0/a_34_n179# 0.01976f
+C514 CLA4_flat_0/a_185_n251# CLA4_flat_0/a_178_n278# 0.17977f
+C515 CLA4_flat_0/A0 CLA4_flat_0/a_14_n180# 0.01055f
+C516  vdd CLA4_flat_1/a_109_n318# 0.13304f
+C517 CLA4_flat_0/a_14_n498# CLA4_flat_0/a_n1_n356# 0.00796f
+C518 CLA4_flat_0/a_278_n382# CLA4_flat_0/a_326_n495# 0.02888f
+C519 CLA4_flat_1/a_109_n318# CLA4_flat_1/a_200_n285# 0.02126f
+C520 CLA4_flat_0/B1 CLA4_flat_0/A1 0.03495f
+C521 CLA4_flat_0/Cin CLA4_flat_0/a_n1_n356# 0.00262f
+C522 and2_0/Gi CLA4_flat_1/a_110_n356# 0.00262f
+C523  vdd CLA4_flat_0/a_279_n284# 0.05955f
+C524 CLA4_flat_0/A3 CLA4_flat_0/a_224_n82# 0
+C525  vdd and2_0/B 0.07139f
+C526 CLA4_flat_0/a_n8_n82# CLA4_flat_0/a_n4_n181# 0.00517f
+C527 CLA4_flat_1/B3 CLA4_flat_1/a_14_n285# 0.06125f
+C528  vdd CLA4_flat_1/a_34_n179# 0.0636f
+C529 CLA4_flat_1/A0 CLA4_flat_1/a_14_n180# 0.01055f
+C530 CLA4_flat_1/a_170_n497# CLA4_flat_1/S1 0.03439f
+C531 CLA4_flat_0/a_n8_n174# CLA4_flat_0/a_14_n180# 0.008f
+C532 CLA4_flat_1/a_242_n277# CLA4_flat_1/a_14_n285# 0.00479f
+C533 CLA4_flat_0/a_279_n179# CLA4_flat_0/a_14_n285# 0.03782f
+C534 CLA4_flat_0/a_n8_n278#  vdd 0.0673f
+C535 CLA4_flat_1/a_178_n278# CLA4_flat_1/a_242_n277# 0.03404f
+C536  vdd CLA4_flat_1/a_167_n382# 0.378f
+C537 CLA4_flat_1/a_n1_n383# CLA4_flat_1/a_14_n498# 0.07699f
+C538 and2_0/n1 and2_0/B 0
+C539 CLA4_flat_1/a_56_n382# CLA4_flat_1/a_56_n277# 0.05254f
+C540 CLA4_flat_0/a_n1_n146#  vdd 0.25313f
+C541 CLA4_flat_0/a_217_n82# gnd 0.01373f
+C542 gnd CLA4_flat_1/a_n4_n181# 0.07135f
+C543 CLA4_flat_1/a_n1_n174# CLA4_flat_1/a_14_n180# 0.06345f
+C544 CLA4_flat_0/a_2_n495#  vdd 0.04434f
+C545 CLA4_flat_1/a_386_n497# CLA4_flat_1/S3 0.03439f
+C546 CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_185_n251# 0.00262f
+C547 CLA4_flat_0/a_279_n179# gnd 0.01373f
+C548 CLA4_flat_1/a_56_n382# gnd 0.01712f
+C549  vdd CLA4_flat_1/S1 0.07929f
+C550 CLA4_flat_1/A2 CLA4_flat_1/a_142_n82# 0.04381f
+C551 CLA4_flat_0/a_221_n356# CLA4_flat_0/a_214_n383# 0.17977f
+C552 CLA4_flat_0/a_221_n383# gnd 0.01384f
+C553 CLA4_flat_1/a_326_n495# CLA4_flat_1/a_200_n180# 0.19004f
+C554 CLA4_flat_1/a_220_n206# CLA4_flat_1/a_220_n312# 0.05721f
+C555 CLA4_flat_1/a_n1_n146# CLA4_flat_1/a_n8_n174# 0.19527f
+C556 CLA4_flat_0/a_178_n173# CLA4_flat_0/a_220_n206# 0.01321f
+C557 CLA4_flat_0/a_93_n179# CLA4_flat_0/a_34_n179# 0
+C558 CLA4_flat_0/A3 CLA4_flat_0/a_217_n82# 0.04213f
+C559 CLA4_flat_0/B1 CLA4_flat_0/a_67_n82# 0.01504f
+C560  vdd CLA4_flat_1/B2 0.50735f
+C561 CLA4_flat_0/a_n1_n278# CLA4_flat_0/a_n4_n286# 0
+C562 and2_0/Gi CLA4_flat_1/a_131_n283# 0.02931f
+C563 CLA4_flat_0/S0  vdd 0.08075f
+C564 CLA4_flat_1/B1 CLA4_flat_1/a_34_n179# 0.01976f
+C565 CLA4_flat_0/a_n8_n174# CLA4_flat_0/a_n1_n174# 0.09814f
+C566 and2_0/Gi CLA4_flat_1/a_n8_n383# 0.02953f
+C567 CLA4_flat_0/B2 CLA4_flat_0/a_34_n311# 0.02572f
+C568 CLA4_flat_0/B0 gnd 0.11566f
+C569 CLA4_flat_0/a_34_n179#  vdd 0.0636f
+C570 gnd CLA4_flat_1/S3 0.02712f
+C571 and2_0/B and2_0/out 0.01504f
+C572  vdd CLA4_flat_1/a_67_n82# 0.06012f
+C573 CLA4_flat_0/S2 CLA4_flat_0/a_14_n285# 0.39963f
+C574 CLA4_flat_1/a_n1_n278# CLA4_flat_1/a_14_n285# 0.08298f
+C575 CLA4_flat_0/A1  vdd 0.0684f
+C576 CLA4_flat_0/a_14_n498# CLA4_flat_0/a_2_n495# 0.18845f
+C577 CLA4_flat_0/a_200_n285#  vdd 0.27882f
+C578 CLA4_flat_1/a_n1_n356# CLA4_flat_1/a_14_n498# 0.00796f
+C579 CLA4_flat_0/a_279_n284# CLA4_flat_0/a_317_n283# 0.00533f
+C580 CLA4_flat_0/A0 CLA4_flat_0/a_n1_n82# 0.0019f
+C581 CLA4_flat_1/a_185_n278# CLA4_flat_1/a_178_n278# 0.09803f
+C582 CLA4_flat_1/a_110_n383# CLA4_flat_1/a_109_n318# 0.06355f
+C583 CLA4_flat_0/Cin CLA4_flat_0/a_2_n495# 0.02474f
+C584 CLA4_flat_0/a_n4_n181# gnd 0.05956f
+C585 gnd CLA4_flat_1/a_269_21# 0.30137f
+C586 CLA4_flat_1/B3 gnd 0.16928f
+C587 CLA4_flat_1/a_n1_n146# CLA4_flat_1/a_14_n180# 0.0082f
+C588 CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_14_n498# 0.0117f
+C589 CLA4_flat_1/a_178_n173#  vdd 0.06713f
+C590 CLA4_flat_0/a_332_n356#  vdd 0.18648f
+C591 and2_0/A CLA4_flat_0/a_200_n180# 0.02034f
+C592 CLA4_flat_1/a_242_n277# gnd 0.27959f
+C593 CLA4_flat_0/S2 gnd 0.02712f
+C594 CLA4_flat_0/A2 CLA4_flat_0/a_14_n285# 0.34031f
+C595 CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_n8_n278# 0.02975f
+C596 CLA4_flat_1/a_286_n284# gnd 0
+C597 gnd CLA4_flat_0/a_214_n383# 0.07563f
+C598 CLA4_flat_1/a_n8_n174# gnd 0.0753f
+C599 CLA4_flat_1/a_34_n311# CLA4_flat_1/a_185_n146# 0.00262f
+C600 CLA4_flat_0/S0 CLA4_flat_0/a_14_n498# 0.39467f
+C601 CLA4_flat_0/A2 gnd 0.06238f
+C602 CLA4_flat_0/a_n8_n278# CLA4_flat_0/a_56_n277# 0.03398f
+C603 CLA4_flat_0/a_200_n285# CLA4_flat_0/a_178_n278# 0.0096f
+C604 CLA4_flat_0/a_180_21#  vdd 0.02007f
+C605 and2_0/Gi CLA4_flat_1/a_14_n285# 0.00609f
+C606 CLA4_flat_0/Cin CLA4_flat_0/S0 0.08727f
+C607 CLA4_flat_1/a_62_n497# CLA4_flat_1/a_56_n382# 0
+C608 CLA4_flat_0/a_n1_n251# CLA4_flat_0/a_n4_n286# 0.00262f
+C609 CLA4_flat_0/a_142_n82# CLA4_flat_0/a_14_n180# 0
+C610 CLA4_flat_0/a_34_n179# CLA4_flat_0/a_14_n498# 0
+C611 CLA4_flat_1/A3 CLA4_flat_1/a_217_n82# 0.04213f
+C612 CLA4_flat_1/B1 CLA4_flat_1/a_67_n82# 0.01504f
+C613 and2_0/Gi CLA4_flat_1/a_317_n283# 0.01202f
+C614 CLA4_flat_0/a_n1_n146# CLA4_flat_0/a_n8_n174# 0.19527f
+C615 CLA4_flat_0/B2 CLA4_flat_0/a_142_n82# 0.01504f
+C616 CLA4_flat_0/a_67_n82#  vdd 0.06012f
+C617 CLA4_flat_1/S0 CLA4_flat_1/a_14_n498# 0.39467f
+C618 CLA4_flat_1/a_91_21# CLA4_flat_1/a_14_n180# 0.04844f
+C619  vdd CLA4_flat_1/a_200_n180# 0.09164f
+C620  vdd CLA4_flat_1/a_93_n284# 0.05955f
+C621 CLA4_flat_1/a_n1_n251# CLA4_flat_1/a_14_n285# 0.00796f
+C622 CLA4_flat_1/a_200_n285# CLA4_flat_1/a_200_n180# 0.05935f
+C623  vdd CLA4_flat_1/a_n1_n356# 0.18648f
+C624 CLA4_flat_0/B3 CLA4_flat_0/a_220_n206# 0.03881f
+C625 CLA4_flat_1/a_110_n356# CLA4_flat_1/a_109_n318# 0.02001f
+C626 CLA4_flat_0/a_269_21# gnd 0.30137f
+C627 CLA4_flat_0/Cin CLA4_flat_0/a_332_n356# 0.00262f
+C628 CLA4_flat_0/a_n4_n181# CLA4_flat_0/a_56_n382# 0.01208f
+C629 CLA4_flat_0/a_14_n285# CLA4_flat_0/a_167_n382# 0.02658f
+C630 CLA4_flat_1/S2 CLA4_flat_1/a_14_n285# 0.39963f
+C631 inverter_0/in gnd 0.03021f
+C632 gnd CLA4_flat_1/a_14_n180# 0.22687f
+C633 CLA4_flat_1/a_n4_n286#  vdd 0.15657f
+C634 CLA4_flat_1/a_220_n206# CLA4_flat_1/a_14_n285# 0.00351f
+C635 CLA4_flat_1/a_n1_n278# gnd 0.01384f
+C636 CLA4_flat_1/a_220_n312# CLA4_flat_1/a_109_n318# 0.0153f
+C637 CLA4_flat_1/a_185_n278# gnd 0.01384f
+C638 CLA4_flat_0/a_n8_n278# CLA4_flat_0/a_34_n311# 0.01321f
+C639 CLA4_flat_0/S0 CLA4_flat_0/a_62_n497# 0.03439f
+C640 CLA4_flat_1/A2 CLA4_flat_1/a_14_n285# 0.34031f
+C641 gnd CLA4_flat_0/a_167_n382# 0.0191f
+C642 CLA4_flat_0/a_103_n383# CLA4_flat_0/a_167_n382# 0.03398f
+C643 CLA4_flat_1/a_149_n82# gnd 0
+C644 CLA4_flat_0/a_332_n356# CLA4_flat_0/a_317_n283# 0.01807f
+C645 CLA4_flat_0/a_n8_n174# CLA4_flat_0/a_34_n179# 0.03429f
+C646 CLA4_flat_0/A3 CLA4_flat_0/a_269_21# 0.1604f
+C647 CLA4_flat_1/a_214_n383# CLA4_flat_1/a_131_n283# 0.00847f
+C648 and2_0/Gi CLA4_flat_1/a_56_n277# 0.0419f
+C649 CLA4_flat_0/S2 CLA4_flat_0/a_278_n497# 0.03439f
+C650 CLA4_flat_1/a_278_n497# gnd 0.03459f
+C651 CLA4_flat_0/a_100_n179# gnd 0
+C652 CLA4_flat_0/a_200_n180#  vdd 0.09843f
+C653 and2_0/Gi gnd 0.47717f
+C654  vdd CLA4_flat_1/a_180_21# 0.02007f
+C655  vdd CLA4_flat_1/S0 0.08075f
+C656 CLA4_flat_1/a_279_n179# CLA4_flat_1/a_14_n285# 0.03782f
+C657  vdd CLA4_flat_1/a_185_n251# 0.18648f
+C658 CLA4_flat_1/B2 CLA4_flat_1/a_142_n82# 0.01504f
+C659 CLA4_flat_1/a_200_n285# CLA4_flat_1/a_185_n251# 0.00796f
+C660 CLA4_flat_1/a_109_n318# CLA4_flat_1/a_131_n283# 0.06466f
+C661  vdd CLA4_flat_1/a_279_n284# 0.05955f
+C662 CLA4_flat_0/B3 CLA4_flat_0/a_217_n82# 0.01504f
+C663 CLA4_flat_1/a_279_n284# CLA4_flat_1/a_200_n285# 0.03094f
+C664  vdd CLA4_flat_1/A1 0.0684f
+C665 CLA4_flat_0/a_217_n82# CLA4_flat_0/a_220_n206# 0.00545f
+C666 and2_0/A  vdd 0.04551f
+C667 CLA4_flat_1/B0 CLA4_flat_1/a_n4_n181# 0.02172f
+C668 CLA4_flat_0/a_93_n284# CLA4_flat_0/a_14_n285# 0.03782f
+C669 gnd CLA4_flat_1/S2 0.02712f
+C670 gnd CLA4_flat_0/a_n1_n383# 0.01384f
+C671 CLA4_flat_1/a_220_n206# gnd 0.21177f
+C672 CLA4_flat_1/a_2_n495# CLA4_flat_1/S0 0.06022f
+C673 CLA4_flat_1/a_332_n383# CLA4_flat_1/a_14_n285# 0.00161f
+C674 CLA4_flat_0/a_185_n146# CLA4_flat_0/a_200_n180# 0.00796f
+C675 CLA4_flat_0/a_224_n82# CLA4_flat_0/a_217_n82# 0
+C676  vdd CLA4_flat_1/a_326_n495# 0.04432f
+C677 CLA4_flat_1/a_167_n382# CLA4_flat_1/a_131_n283# 0.03285f
+C678 and2_0/A and2_0/n1 0
+C679 CLA4_flat_0/B1  vdd 0.519f
+C680 CLA4_flat_0/a_14_n285# CLA4_flat_0/a_326_n495# 0.00331f
+C681 CLA4_flat_1/a_221_n383# CLA4_flat_1/a_131_n283# 0.05032f
+C682 CLA4_flat_1/a_325_n383# CLA4_flat_1/a_242_n277# 0.01321f
+C683 CLA4_flat_1/a_332_n383# CLA4_flat_1/a_317_n283# 0.0637f
+C684 CLA4_flat_0/a_93_n284# gnd 0.01373f
+C685 CLA4_flat_1/A2 gnd 0.06238f
+C686 CLA4_flat_1/B3 CLA4_flat_1/A3 0.03495f
+C687 CLA4_flat_1/A3 CLA4_flat_1/a_269_21# 0.1604f
+C688 CLA4_flat_1/a_218_n495# CLA4_flat_1/S2 0.06022f
+C689 CLA4_flat_1/a_110_n495# gnd 0.31172f
+C690 CLA4_flat_0/B2 CLA4_flat_0/a_14_n285# 0.10379f
+C691 CLA4_flat_0/a_220_n312# gnd 0.24121f
+C692 CLA4_flat_0/S1 gnd 0.02712f
+C693 CLA4_flat_0/a_326_n495# gnd 0.31172f
+C694  vdd CLA4_flat_1/a_14_n498# 0.15046f
+C695 CLA4_flat_1/a_178_n173# CLA4_flat_1/a_220_n312# 0.03406f
+C696 CLA4_flat_0/a_332_n356# CLA4_flat_0/a_325_n383# 0.17977f
+C697 CLA4_flat_0/a_93_n284# CLA4_flat_0/a_100_n284# 0
+C698  vdd CLA4_flat_1/a_n8_n278# 0.0673f
+C699 CLA4_flat_1/a_109_n318# CLA4_flat_1/a_14_n285# 0.10531f
+C700 CLA4_flat_0/a_14_n180# gnd 0.18243f
+C701 CLA4_flat_1/B1 CLA4_flat_1/A1 0.03495f
+C702 CLA4_flat_0/a_93_n284# CLA4_flat_0/a_109_n318# 0.01504f
+C703 CLA4_flat_0/Cin CLA4_flat_0/a_110_n383# 0
+C704 CLA4_flat_0/B2 gnd 0.17768f
+C705 CLA4_flat_0/a_220_n312# CLA4_flat_0/a_109_n318# 0.0153f
+C706 CLA4_flat_0/a_200_n180# CLA4_flat_0/a_317_n283# 0.00982f
+C707  vdd CLA4_flat_0/a_110_n356# 0.18648f
+C708 CLA4_flat_1/a_278_n382# CLA4_flat_1/S3 0.12313f
+C709 CLA4_flat_0/a_n8_n82# CLA4_flat_0/a_n1_n82# 0
+C710 CLA4_flat_1/a_279_n179# gnd 0.01373f
+C711 CLA4_flat_1/B3 CLA4_flat_1/a_217_n82# 0.01504f
+C712 CLA4_flat_1/a_34_n311# CLA4_flat_1/a_n1_n251# 0.00295f
+C713 CLA4_flat_0/a_200_n180# CLA4_flat_0/a_278_n382# 0.02998f
+C714 CLA4_flat_0/a_109_n318# CLA4_flat_0/a_14_n180# 0.01088f
+C715 and2_0/A and2_0/out 0.01032f
+C716 CLA4_flat_0/a_131_n283#  vdd 0.05608f
+C717 CLA4_flat_1/a_56_n382# CLA4_flat_1/a_n4_n181# 0.01208f
+C718 CLA4_flat_1/a_167_n382# CLA4_flat_1/a_14_n285# 0.02658f
+C719 CLA4_flat_0/B2 CLA4_flat_0/A3 0.01044f
+C720  vdd CLA4_flat_1/a_170_n497# 0.08296f
+C721 CLA4_flat_1/a_2_n495# CLA4_flat_1/a_14_n498# 0.18845f
+C722 CLA4_flat_1/a_214_n383# CLA4_flat_1/a_56_n277# 0.03415f
+C723 CLA4_flat_0/a_93_n179#  vdd 0.05955f
+C724 CLA4_flat_1/a_278_n382# CLA4_flat_1/a_242_n277# 0.20082f
+C725 CLA4_flat_1/a_220_n312# CLA4_flat_1/a_200_n180# 0.00827f
+C726 CLA4_flat_1/a_n1_n146# CLA4_flat_1/a_34_n179# 0.00319f
+C727 CLA4_flat_1/a_n8_n383# CLA4_flat_1/a_n1_n383# 0.09803f
+C728 CLA4_flat_0/a_386_n497#  vdd 0.07265f
+C729 CLA4_flat_1/a_214_n383# gnd 0.07563f
+C730 CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_110_n356# 0.00295f
+C731 CLA4_flat_1/a_332_n383# gnd 0.01384f
+C732 CLA4_flat_0/a_n1_n174# gnd 0.01384f
+C733 CLA4_flat_0/a_n4_n286# CLA4_flat_0/a_167_n382# 0.00298f
+C734 CLA4_flat_0/S1 CLA4_flat_0/a_56_n382# 0.09458f
+C735 CLA4_flat_0/a_170_n497# gnd 0.03459f
+C736  vdd CLA4_flat_1/a_200_n285# 0.27882f
+C737 CLA4_flat_1/B2 CLA4_flat_1/a_14_n285# 0.10379f
+C738 CLA4_flat_0/a_14_n180# CLA4_flat_0/a_56_n382# 0.03074f
+C739 CLA4_flat_1/a_279_n179# CLA4_flat_1/a_286_n179# 0
+C740 CLA4_flat_0/a_242_n277# CLA4_flat_0/a_220_n312# 0.05836f
+C741 CLA4_flat_0/B3 CLA4_flat_0/a_269_21# 0.03511f
+C742 CLA4_flat_0/Cin CLA4_flat_0/a_110_n356# 0.00262f
+C743 CLA4_flat_0/a_178_n173# CLA4_flat_0/a_220_n312# 0.03406f
+C744 and2_0/Gi CLA4_flat_1/a_221_n356# 0.00262f
+C745  vdd CLA4_flat_0/a_n8_n383# 0.06713f
+C746 and2_0/Gi CLA4_flat_1/a_325_n383# 0.03325f
+C747 CLA4_flat_0/a_200_n180# CLA4_flat_0/a_34_n311# 0.01785f
+C748 CLA4_flat_1/a_100_n284# CLA4_flat_1/a_93_n284# 0
+C749 CLA4_flat_1/a_109_n318# gnd 0.22217f
+C750 CLA4_flat_1/B0 CLA4_flat_1/a_14_n180# 0.01091f
+C751 CLA4_flat_0/a_93_n179# CLA4_flat_0/a_14_n498# 0.0103f
+C752 CLA4_flat_0/a_131_n283# CLA4_flat_0/Cin 0.02931f
+C753 CLA4_flat_0/a_n8_n278# CLA4_flat_0/a_14_n285# 0.008f
+C754 CLA4_flat_0/a_178_n278#  vdd 0.0673f
+C755 CLA4_flat_1/a_93_n284# CLA4_flat_1/a_131_n283# 0.0052f
+C756  vdd CLA4_flat_1/Cout 0.02478f
+C757 CLA4_flat_1/a_2_21# CLA4_flat_1/a_14_n498# 0.05413f
+C758 gnd CLA4_flat_0/a_279_n284# 0.01373f
+C759 and2_0/B gnd 0.13138f
+C760  vdd CLA4_flat_1/a_2_n495# 0.04434f
+C761 CLA4_flat_1/a_167_n382# CLA4_flat_1/a_56_n277# 0.02101f
+C762 CLA4_flat_0/a_185_n146#  vdd 0.18648f
+C763 CLA4_flat_0/a_n1_n82# gnd 0
+C764 CLA4_flat_0/a_91_21# CLA4_flat_0/a_14_n180# 0.04844f
+C765 gnd CLA4_flat_1/a_34_n179# 0.15048f
+C766 CLA4_flat_1/a_93_n179# CLA4_flat_1/a_14_n180# 0.01507f
+C767 CLA4_flat_1/a_n8_n174# CLA4_flat_1/a_n4_n181# 0.09527f
+C768 CLA4_flat_1/a_n1_n356# CLA4_flat_1/a_n8_n383# 0.17977f
+C769 CLA4_flat_0/a_218_n495#  vdd 0.04432f
+C770 CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_131_n283# 0.02828f
+C771 CLA4_flat_1/a_220_n312# CLA4_flat_1/a_185_n251# 0.00295f
+C772 CLA4_flat_0/a_n8_n278# gnd 0.07527f
+C773 CLA4_flat_1/a_167_n382# gnd 0.0191f
+C774 CLA4_flat_0/a_14_n498#  vdd 0.15086f
+C775  vdd CLA4_flat_1/B1 0.519f
+C776 CLA4_flat_1/a_221_n383# gnd 0.01384f
+C777 CLA4_flat_0/a_109_n318# CLA4_flat_0/a_279_n284# 0.01504f
+C778 CLA4_flat_0/Cin  vdd 0.56844f
+C779 CLA4_flat_0/a_221_n383# CLA4_flat_0/a_214_n383# 0.09803f
+C780 CLA4_flat_0/a_2_n495# gnd 0.31172f
+C781 CLA4_flat_0/B0 CLA4_flat_0/a_n4_n181# 0.02172f
+C782 and2_0/A CLA4_flat_0/a_325_n383# 0.03413f
+C783  vdd and2_0/out 0.06028f
+C784 gnd CLA4_flat_1/S1 0.02712f
+C785 CLA4_flat_0/a_14_n498# CLA4_flat_0/a_n8_n383# 0.008f
+C786 CLA4_flat_0/a_278_n382# CLA4_flat_0/a_386_n497# 0.00101f
+C787 CLA4_flat_1/a_218_n495# CLA4_flat_1/a_167_n382# 0.03078f
+C788 CLA4_flat_0/Cin CLA4_flat_0/a_n8_n383# 0.02953f
+C789 CLA4_flat_0/A0  vdd 0.07183f
+C790 and2_0/Gi CLA4_flat_1/a_103_n383# 0.02961f
+C791  vdd CLA4_flat_0/a_317_n283# 0.09465f
+C792 and2_0/Gi CLA4_flat_1/a_278_n382# 0.02547f
+C793 CLA4_flat_0/S1 CLA4_flat_0/a_110_n495# 0.06022f
+C794 CLA4_flat_1/a_14_n180# CLA4_flat_1/a_n4_n181# 0.12216f
+C795 CLA4_flat_1/a_34_n311# CLA4_flat_1/a_109_n318# 0.22336f
+C796 CLA4_flat_1/a_14_n285# CLA4_flat_1/a_200_n180# 0.0139f
+C797 and2_0/n1 and2_0/out 0
+C798 CLA4_flat_1/B2 gnd 0.17768f
+C799 CLA4_flat_1/B3 CLA4_flat_1/a_269_21# 0.03511f
+C800 CLA4_flat_0/a_278_n382#  vdd 0.45853f
+C801 CLA4_flat_0/a_n4_n286# CLA4_flat_0/a_14_n180# 0.00713f
+C802 CLA4_flat_1/a_93_n284# CLA4_flat_1/a_14_n285# 0.03782f
+C803 CLA4_flat_0/S0 gnd 0.02712f
+C804 CLA4_flat_0/a_200_n285# CLA4_flat_0/a_14_n285# 0.0157f
+C805 CLA4_flat_0/a_185_n173# CLA4_flat_0/a_200_n180# 0.07047f
+C806 CLA4_flat_0/a_56_n277#  vdd 0.04929f
+C807 CLA4_flat_0/a_14_n180# CLA4_flat_0/a_110_n495# 0.18954f
+C808 CLA4_flat_1/a_56_n382# CLA4_flat_1/a_14_n180# 0.03074f
+C809  vdd CLA4_flat_1/a_2_21# 0.02007f
+C810 CLA4_flat_1/a_317_n283# CLA4_flat_1/a_200_n180# 0.00982f
+C811  vdd CLA4_flat_1/a_332_n356# 0.18648f
+C812 CLA4_flat_0/a_n8_n174#  vdd 0.08077f
+C813 CLA4_flat_0/S3 CLA4_flat_0/a_326_n495# 0.06022f
+C814 CLA4_flat_0/a_34_n179# gnd 0.15048f
+C815 gnd CLA4_flat_1/a_67_n82# 0.01373f
+C816 CLA4_flat_0/a_14_n285# CLA4_flat_0/a_332_n356# 0.00404f
+C817 CLA4_flat_1/a_74_n82# CLA4_flat_1/a_67_n82# 0
+C818 CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_14_n285# 0.03784f
+C819 CLA4_flat_1/a_220_n206# CLA4_flat_1/a_217_n82# 0.00545f
+C820 CLA4_flat_0/a_62_n497#  vdd 0.08296f
+C821 CLA4_flat_0/Cin CLA4_flat_0/a_14_n498# 0.06085f
+C822 CLA4_flat_1/a_n4_n286# CLA4_flat_1/a_178_n278# 0.0314f
+C823 CLA4_flat_0/A1 gnd 0.07475f
+C824 CLA4_flat_0/a_200_n285# gnd 0.16739f
+C825 CLA4_flat_0/a_242_n277# CLA4_flat_0/a_279_n284# 0.00215f
+C826 CLA4_flat_1/a_n1_n383# gnd 0.01384f
+C827 CLA4_flat_0/a_74_n82# gnd 0
+C828 CLA4_flat_0/a_131_n283# CLA4_flat_0/a_34_n311# 0.03631f
+C829 CLA4_flat_1/a_178_n173# gnd 0.07527f
+C830 CLA4_flat_0/a_220_n312# CLA4_flat_0/a_220_n206# 0.05721f
+C831 CLA4_flat_0/A0 CLA4_flat_0/a_14_n498# 0.35914f
+C832 CLA4_flat_0/a_180_21# CLA4_flat_0/a_14_n285# 0.04844f
+C833 and2_0/Gi CLA4_flat_1/a_n4_n181# 0.01283f
+C834 CLA4_flat_1/a_221_n356# CLA4_flat_1/a_214_n383# 0.17977f
+C835 CLA4_flat_0/a_185_n251# CLA4_flat_0/a_n4_n286# 0.00262f
+C836 CLA4_flat_0/a_200_n285# CLA4_flat_0/a_109_n318# 0.02126f
+C837 CLA4_flat_0/Cin CLA4_flat_0/a_317_n283# 0.01202f
+C838 and2_0/Gi 0 7.62319f
+C839 and2_0/B 0 1.27512f
+C840  vdd 0 0.12199p
+C841 and2_0/out 0 0.33399f  
+C842 CLA4_flat_1/S3 0 0.39653f
+C843 CLA4_flat_1/S2 0 0.4004f
+C844 CLA4_flat_1/S1 0 0.4004f
+C845 CLA4_flat_1/S0 0 0.39766f
+C846 CLA4_flat_1/Cout 0 0.11176f
+C847 gnd 0 41.85715f
+C848 CLA4_flat_1/A3 0 2.7032f
+C849 CLA4_flat_1/B3 0 3.36247f
+C850 CLA4_flat_1/A2 0 2.42697f
+C851 CLA4_flat_1/B2 0 2.82992f
+C852 CLA4_flat_1/A1 0 2.40289f
+C853 CLA4_flat_1/B1 0 3.32097f
+C854 CLA4_flat_1/A0 0 2.58988f
+C855 CLA4_flat_1/B0 0 2.84998f
+C856 CLA4_flat_1/a_386_n497# 0 0.11302f  
+C857 CLA4_flat_1/a_326_n495# 0 0.20694f  
+C858 CLA4_flat_1/a_278_n497# 0 0.11009f  
+C859 CLA4_flat_1/a_218_n495# 0 0.20694f  
+C860 CLA4_flat_1/a_170_n497# 0 0.11009f  
+C861 CLA4_flat_1/a_110_n495# 0 0.20694f  
+C862 CLA4_flat_1/a_62_n497# 0 0.11009f  
+C863 CLA4_flat_1/a_2_n495# 0 0.20465f  
+C864 CLA4_flat_1/a_332_n383# 0 0.0162f  
+C865 CLA4_flat_1/a_325_n383# 0 0.42958f  
+C866 CLA4_flat_1/a_332_n356# 0 0.05641f  
+C867 CLA4_flat_1/a_221_n383# 0 0.01719f  
+C868 CLA4_flat_1/a_278_n382# 0 1.45091f  
+C869 CLA4_flat_1/a_214_n383# 0 0.42564f  
+C870 CLA4_flat_1/a_221_n356# 0 0.05641f  
+C871 CLA4_flat_1/a_110_n383# 0 0.0162f  
+C872 CLA4_flat_1/a_167_n382# 0 1.44363f  
+C873 CLA4_flat_1/a_103_n383# 0 0.42958f  
+C874 CLA4_flat_1/a_110_n356# 0 0.05641f  
+C875 CLA4_flat_1/a_n1_n383# 0 0.01323f  
+C876 CLA4_flat_1/a_56_n382# 0 1.02856f  
+C877 CLA4_flat_1/a_n8_n383# 0 0.42958f  
+C878 CLA4_flat_1/a_n1_n356# 0 0.05641f  
+C879 CLA4_flat_1/a_317_n283# 0 1.57273f  
+C880 CLA4_flat_1/a_279_n284# 0 0.33005f  
+C881 CLA4_flat_1/a_185_n278# 0 0.01719f  
+C882 CLA4_flat_1/a_131_n283# 0 1.93006f  
+C883 CLA4_flat_1/a_93_n284# 0 0.33003f  
+C884 CLA4_flat_1/a_242_n277# 0 2.0289f  
+C885 CLA4_flat_1/a_178_n278# 0 0.42958f  
+C886 CLA4_flat_1/a_185_n251# 0 0.05641f  
+C887 CLA4_flat_1/a_n1_n278# 0 0.01224f  
+C888 CLA4_flat_1/a_56_n277# 0 1.03991f  
+C889 CLA4_flat_1/a_n8_n278# 0 0.42958f  
+C890 CLA4_flat_1/a_n1_n251# 0 0.05641f  
+C891 CLA4_flat_1/a_200_n285# 0 2.55673f  
+C892 CLA4_flat_1/a_279_n179# 0 0.33003f  
+C893 CLA4_flat_1/a_185_n173# 0 0.01422f  
+C894 CLA4_flat_1/a_109_n318# 0 5.68403f  
+C895 CLA4_flat_1/a_93_n179# 0 0.33399f  
+C896 CLA4_flat_1/a_220_n312# 0 1.00171f  
+C897 CLA4_flat_1/a_178_n173# 0 0.42958f  
+C898 CLA4_flat_1/a_185_n146# 0 0.05641f  
+C899 CLA4_flat_1/a_n1_n174# 0 0.01514f  
+C900 CLA4_flat_1/a_n4_n286# 0 3.17001f  
+C901 CLA4_flat_1/a_n8_n174# 0 0.40573f  
+C902 CLA4_flat_1/a_n1_n146# 0 0.05641f  
+C903 CLA4_flat_1/a_220_n206# 0 1.13953f  
+C904 CLA4_flat_1/a_34_n311# 0 2.26401f  
+C905 CLA4_flat_1/a_34_n179# 0 0.81995f  
+C906 CLA4_flat_1/a_217_n82# 0 0.33005f  
+C907 CLA4_flat_1/a_142_n82# 0 0.33004f  
+C908 CLA4_flat_1/a_67_n82# 0 0.33003f  
+C909 CLA4_flat_1/a_n4_n181# 0 4.55696f  
+C910 CLA4_flat_1/a_n8_n82# 0 0.33985f  
+C911 CLA4_flat_1/a_200_n180# 0 7.33545f  
+C912 CLA4_flat_1/a_269_21# 0 0.22413f  
+C913 CLA4_flat_1/a_14_n285# 0 4.91074f  
+C914 CLA4_flat_1/a_180_21# 0 0.22413f  
+C915 CLA4_flat_1/a_14_n180# 0 4.54613f  
+C916 CLA4_flat_1/a_91_21# 0 0.22413f  
+C917 CLA4_flat_1/a_14_n498# 0 11.8917f  
+C918 CLA4_flat_1/a_2_21# 0 0.22413f  
+C919 CLA4_flat_0/S3 0 0.39653f
+C920 CLA4_flat_0/S2 0 0.4004f
+C921 CLA4_flat_0/S1 0 0.4004f
+C922 CLA4_flat_0/S0 0 0.39766f
+C923 and2_0/A 0 0.67639f
+C924 CLA4_flat_0/Cin 0 6.97654f
+C925 CLA4_flat_0/A3 0 2.7032f
+C926 CLA4_flat_0/B3 0 3.36247f
+C927 CLA4_flat_0/A2 0 2.42697f
+C928 CLA4_flat_0/B2 0 2.82992f
+C929 CLA4_flat_0/A1 0 2.40289f
+C930 CLA4_flat_0/B1 0 3.32097f
+C931 CLA4_flat_0/A0 0 2.58988f
+C932 CLA4_flat_0/B0 0 2.84998f
+C933 CLA4_flat_0/a_386_n497# 0 0.11302f  
+C934 CLA4_flat_0/a_326_n495# 0 0.20694f  
+C935 CLA4_flat_0/a_278_n497# 0 0.11009f  
+C936 CLA4_flat_0/a_218_n495# 0 0.20694f  
+C937 CLA4_flat_0/a_170_n497# 0 0.11009f  
+C938 CLA4_flat_0/a_110_n495# 0 0.20694f  
+C939 CLA4_flat_0/a_62_n497# 0 0.11009f  
+C940 CLA4_flat_0/a_2_n495# 0 0.20465f  
+C941 CLA4_flat_0/a_332_n383# 0 0.0162f  
+C942 CLA4_flat_0/a_325_n383# 0 0.42958f  
+C943 CLA4_flat_0/a_332_n356# 0 0.05641f  
+C944 CLA4_flat_0/a_221_n383# 0 0.01719f  
+C945 CLA4_flat_0/a_278_n382# 0 1.45091f  
+C946 CLA4_flat_0/a_214_n383# 0 0.42564f  
+C947 CLA4_flat_0/a_221_n356# 0 0.05641f  
+C948 CLA4_flat_0/a_110_n383# 0 0.0162f  
+C949 CLA4_flat_0/a_167_n382# 0 1.44363f  
+C950 CLA4_flat_0/a_103_n383# 0 0.42958f  
+C951 CLA4_flat_0/a_110_n356# 0 0.05641f  
+C952 CLA4_flat_0/a_n1_n383# 0 0.01323f  
+C953 CLA4_flat_0/a_56_n382# 0 1.02856f  
+C954 CLA4_flat_0/a_n8_n383# 0 0.42958f  
+C955 CLA4_flat_0/a_n1_n356# 0 0.05641f  
+C956 CLA4_flat_0/a_317_n283# 0 1.57273f  
+C957 CLA4_flat_0/a_279_n284# 0 0.33005f  
+C958 CLA4_flat_0/a_185_n278# 0 0.01719f  
+C959 CLA4_flat_0/a_131_n283# 0 1.93006f  
+C960 CLA4_flat_0/a_93_n284# 0 0.33003f  
+C961 CLA4_flat_0/a_242_n277# 0 2.0289f  
+C962 CLA4_flat_0/a_178_n278# 0 0.42958f  
+C963 CLA4_flat_0/a_185_n251# 0 0.05641f  
+C964 CLA4_flat_0/a_n1_n278# 0 0.01224f  
+C965 CLA4_flat_0/a_56_n277# 0 1.03991f  
+C966 CLA4_flat_0/a_n8_n278# 0 0.42958f  
+C967 CLA4_flat_0/a_n1_n251# 0 0.05641f  
+C968 CLA4_flat_0/a_200_n285# 0 2.55673f  
+C969 CLA4_flat_0/a_279_n179# 0 0.33003f  
+C970 CLA4_flat_0/a_185_n173# 0 0.01422f  
+C971 CLA4_flat_0/a_109_n318# 0 5.68403f  
+C972 CLA4_flat_0/a_93_n179# 0 0.33399f  
+C973 CLA4_flat_0/a_220_n312# 0 1.00171f  
+C974 CLA4_flat_0/a_178_n173# 0 0.42958f  
+C975 CLA4_flat_0/a_185_n146# 0 0.05641f  
+C976 CLA4_flat_0/a_n1_n174# 0 0.01514f  
+C977 CLA4_flat_0/a_n4_n286# 0 3.17001f  
+C978 CLA4_flat_0/a_n8_n174# 0 0.40573f  
+C979 CLA4_flat_0/a_n1_n146# 0 0.05641f  
+C980 CLA4_flat_0/a_220_n206# 0 1.13953f  
+C981 CLA4_flat_0/a_34_n311# 0 2.26401f  
+C982 CLA4_flat_0/a_34_n179# 0 0.81995f  
+C983 CLA4_flat_0/a_217_n82# 0 0.33005f  
+C984 CLA4_flat_0/a_142_n82# 0 0.33004f  
+C985 CLA4_flat_0/a_67_n82# 0 0.33003f  
+C986 CLA4_flat_0/a_n4_n181# 0 4.55696f  
+C987 CLA4_flat_0/a_n8_n82# 0 0.33985f  
+C988 CLA4_flat_0/a_200_n180# 0 7.33545f  
+C989 CLA4_flat_0/a_269_21# 0 0.22413f  
+C990 CLA4_flat_0/a_14_n285# 0 4.91074f  
+C991 CLA4_flat_0/a_180_21# 0 0.22413f  
+C992 CLA4_flat_0/a_14_n180# 0 4.54613f  
+C993 CLA4_flat_0/a_91_21# 0 0.22413f  
+C994 CLA4_flat_0/a_14_n498# 0 11.8917f  
+C995 CLA4_flat_0/a_2_21# 0 0.22413f  
+C996 inverter_0/in 0 0.18585f
+.ends
+
+VDD vdd 0 1.8
+
+VA0 A0 0 1.8
+VA1 A1 0 1.8
+VA2 A2 0 1.8
+VA3 A3 0 1.8
+VA4 A4 0 1.8
+VA5 A5 0 1.8
+VA6 A6 0 1.8
+VA7 A7 0 1.8
+
+VB0 B0 0 0
+VB4 B4 0 PULSE(0 1.8 2n 50p 50p 4n 8n)
+VCIN Cin 0 0
+VB1 B1 0 0
+VB2 B2 0 0
+VB3 B3 0 0
+VB5 B5 0 0
+VB6 B6 0 0
+VB7 B7 0 0
+
+VMODE SIMD_MODE 0 1.8
+
+XCLA8 A0 A1 A2 A3 A4 A5 A6 A7 B0 B1 B2 B3 B4 B5 B6 B7 Cin SIMD_MODE S0 S1 S2 S3 S4 S5 S6 S7 Cout vdd gnd CLA8_SIMD
+
+* VCIN Cin 0 PULSE(0 1.8 2n 50p 50p 4n 8n)
+
+
+.tran 1p 14n
+
+.control
+run
+meas tran tpd_hl TRIG v(b4) VAL=0.9 RISE=1 TD=1n TARG v(s7) VAL=0.9 FALL=1 TD=1n
+meas tran tpd_lh TRIG v(b4) VAL=0.9 FALL=1 TD=6n TARG v(s7) VAL=0.9 RISE=1 TD=6n
+plot v(b4) v(s3)+2 v(s7)+4
+* let power = -v(vdd)*i(VDD)
+* meas tran Pavg AVG power FROM=2n TO=12n
+* let Pavg_uW = Pavg*1e6
+* print Pavg_uW
+* plot power
+
+* plot v(cin) v(s3)+2 v(s7)+4 v(cout)+6
+
+* meas tran tpd_hl TRIG v(b0) VAL=0.9 RISE=1 TD=1n TARG v(s3) VAL=0.9 FALL=1 TD=1n
+* meas tran tpd_lh TRIG v(b0) VAL=0.9 FALL=1 TD=6n TARG v(s3) VAL=0.9 RISE=1 TD=6n
+* plot v(b0) v(s3)+2 v(s7)+4
+
+* meas tran tpd_hl TRIG v(cin) VAL=0.9 RISE=1 TD=1n TARG v(s7) VAL=0.9 FALL=1 TD=1n
+
+* meas tran tpd_lh TRIG v(cin) VAL=0.9 FALL=1 TD=6n TARG v(s7) VAL=0.9 RISE=1 TD=6n
+
+.endc
+.end

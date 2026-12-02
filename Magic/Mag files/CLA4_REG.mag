@@ -1,0 +1,68 @@
+magic
+tech scmos
+timestamp 1796179027
+use CLA4_flat  CLA4_flat_0
+timestamp 1796177347
+transform 1 0 95 0 1 560
+box -95 -560 438 85
+use dff_post  dff_post_0
+timestamp 1796110016
+transform 1 0 -58 0 1 783
+box -28 -29 88 39
+use dff_post  dff_post_1
+timestamp 1796110016
+transform 1 0 92 0 1 783
+box -28 -29 88 39
+use dff_post  dff_post_2
+timestamp 1796110016
+transform 1 0 242 0 1 783
+box -28 -29 88 39
+use dff_post  dff_post_3
+timestamp 1796110016
+transform 1 0 392 0 1 783
+box -28 -29 88 39
+use dff_post  dff_post_4
+timestamp 1796110016
+transform 1 0 542 0 1 783
+box -28 -29 88 39
+use dff_post  dff_post_5
+timestamp 1796110016
+transform 1 0 -58 0 1 695
+box -28 -29 88 39
+use dff_post  dff_post_6
+timestamp 1796110016
+transform 1 0 92 0 1 695
+box -28 -29 88 39
+use dff_post  dff_post_7
+timestamp 1796110016
+transform 1 0 242 0 1 695
+box -28 -29 88 39
+use dff_post  dff_post_8
+timestamp 1796110016
+transform 1 0 392 0 1 695
+box -28 -29 88 39
+use dff_post  dff_post_9
+timestamp 1796110016
+transform 1 0 542 0 1 695
+box -28 -29 88 39
+use dff_post  dff_post_10
+timestamp 1796110016
+transform 1 0 -66 0 1 -68
+box -28 -29 88 39
+use dff_post  dff_post_11
+timestamp 1796110016
+transform 1 0 84 0 1 -68
+box -28 -29 88 39
+use dff_post  dff_post_12
+timestamp 1796110016
+transform 1 0 234 0 1 -68
+box -28 -29 88 39
+use dff_post  dff_post_13
+timestamp 1796110016
+transform 1 0 384 0 1 -68
+box -28 -29 88 39
+use dff_post  dff_post_14
+timestamp 1796110016
+transform 1 0 534 0 1 -68
+box -28 -29 88 39
+<< end >>
